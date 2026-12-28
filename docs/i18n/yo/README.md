@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# DSH Reasoning Effort Slider (ìṣòro àtọwọdá ní irú Codes)
+# DSH Reasoning Effort Slider (Codex-style standalone) Àkọlé àwòrán Àwọn ohun èlò tí ó wà ní ìpamọ́
 
-Fi awọn awọ, star dust ati ipele ti a ṣaju tẹle bọtini bi o ṣe fa, ati nikan ni ipele ti a fihan lo lori igbasilẹ. Tẹ ọwọ ọtun lati ṣe atunto awọn akori, awọn patikulu ati irisi fifọ.
+A fi àlẹmọ ìfèròwérò tí ó dàbí Codex kún àlẹmọ DeepSeek Harness model menu. Àwọn àlàfo, ìdọ̀tí ìràwọ̀ àti ìpele tí a ti ṣàyẹ̀wò tẹ̀lé ọ̀pá náà bí o ṣe ń fà á, àti pé ìpele tí ó hàn ni a máa lò nígbà tí o bá tú u sílẹ̀. Kíkí-ọ́tún láti yí àwọn àkòrí, àwọn èròjà àti ìrírí fàá padà.
 
 ## Àwọn Àmì
 
-- Ipo, awọ, awọn patikulu ati ipele iṣaju ṣe imudojuiwọn papọ lakoko gbigbe; o ṣeeṣe nikan ni ifisilẹ, pẹlu yiyi pada ti a ba fagile iṣẹ naa
-- Nígbà tí a bá yan Auto, fífi ẹ̀rọ fà ni ohun ìṣàpẹẹrẹ nìkan, kò sì ní yí Auto tó wà nínú awoṣe náà padà; fífi kóòtù kan ṣe àtúnṣe sí ìdarí ọwọ
-- 4 ríra fà (ìyára / ìmọ́tótó / àgbá/ìyára), 3 awọ gradients, 4 awọn apẹrẹ patikulu ati 4 stackable ipa
-- Kíbótẹ́rọ̀ tó ṣeé ṣe fún (ìpín, Àkọlé/Òpin); àwọn àtúntẹ ìkànnì ọ̀tún ń ṣiṣẹ lẹ́sẹ̀kẹsẹ̀, ó sì wà nínú oníṣe tó ń lọ báyìí
+- Ipo, awọ, awọn patikulu ati imudojuiwọn ipele awotẹlẹ papọ lakoko fifọ; nikan ṣe adehun lori idasilẹ, pẹlu yiyi pada ti ifarahan ba fagile
+- Nigbati a ba yan Auto, fifọ jẹ ohun ọṣọ nikan ati pe ko ṣe atunṣe awoṣe ti a pese pẹlu Auto; yiyan ipele kan pato pada iṣakoso ọwọ
+- 4 fàájì ri (iyara / mọtoto / kikun / dan), 3-awọ gradients, 4 patikulu awọn apẹrẹ ati 4 stackable ipa
+- Keyboard accessible (arrows, Home/End); ìtòlẹ́sẹẹsẹ fífa ọ̀tún lo lẹ́sẹ̀kẹsẹ̀ ó sì máa wà títí di àkókò yìí
 
 ## Ẹsẹ̀kẹsẹ̀ Yí Iṣẹ́ Dání
 
-DSH Desktop: Ìṣètò → Plugins → Fi Ohun elo Ṣafikun, tẹ `dsh-codex-effort-slider`, lẹhinna yọkuro patapata ki o si tun ṣii DSH.
-Windows ZIP: yọ ZIP ìtọ́jú sí àlàfo tí ó wà láàyè, ṣiṣẹ `install.cmd`, lẹhinna ṣí DSH padà.
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; awọn idanwo: `npm test` (Node 22+).
-Tẹ ọwọ ọtun lori slider fun awọn eto; tẹ pẹ lori ifọwọkan tabi Shift + F10 pẹlu bọtini itanna tun ṣiṣẹ.
+DSH Desktop: Ìtòlẹ́sẹẹsẹ → Àwọn àfikún → Fi Àfikún kún, tẹ `dsh-codex-effort-slider`, lẹ́yìn náà jáde pátápátá kí o sì tún DSH ṣí.
+Windows ZIP: yọ ZIP ìfilọ̀ náà sínú àpamọ́ kan tí ó wà láàyè, ṣe `install.cmd`, lẹ́yìn náà ṣí DSH padà.
+CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; àwọn ìdánwò: `npm test` (Node 22+).
+Tẹ ọtun-tẹ onigbọwọ fun awọn eto; tẹ gigun lori ifọwọkan tabi Shift+F10 pẹlu idojukọ bọtini itẹwe tun ṣiṣẹ.
 
 ## Àwọn Ohun Tí A Nílò
 
-DeepSeek Harness (Desktop tabi profaili miiran) pẹlu awoṣe ti o ṣe atilẹyin awọn igbiyanju idiju; Node.js 22+ fun idagbasoke.
+DeepSeek Harness (Desktop tabi profaili miiran) pẹlu awoṣe ti o ṣe atilẹyin awọn igbiyanju iṣaro; Node.js 22+ fun idagbasoke.
 
 ## Àwọn àlàyé
 
-- Fúnpá òpin àti ṣí DSH padà lẹ́yìn tí a bá ti fi í lélẹ̀; àtẹ̀sílẹ̀ náà fara hàn lábẹ́ àwọn awoṣe tó ń ṣètìlẹ́yìn fún ìsapá láti ronú.
-- Àkọlé yìí jẹ àdàkọ funfun / ti ara ẹni ti Microqian2th/dsh-codex-effort-slider (MIT).
+- Pa DSH patapata ki o tun ṣii lẹhin fifi sori ẹrọ; agbọnrin naa han labẹ awọn awoṣe ti o ṣe atilẹyin igbiyanju iṣaro.
+- Ibi ìpamọ́ yìí jẹ́ àlàfo/ìyàtọ̀ tí ó wà fún Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Ètò àti Àǹfààní
 
-[MIT](../../../LICENSE); ìsàlẹ̀ Microqian2th/dsh-codex-effort-slider tún jẹ MIT, wo CONTRIBUTORS.md.
+[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider tun jẹ MIT, wo CONTRIBUTORS.md.
 
 ---
 

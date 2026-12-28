@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# DSH Reasoning Effort Slider (bi şêweya Codex)
+# DSH Reasoning Effort Slider (Codex-style standalone)
 
-Di menuya modela DeepSeek Harness de, şêwekareke xebatên ragihandiyê ya bi rengê Codex tê zêde kirin. Reng, toz a stardust û asta pêşî li pey guleyan di dema ku hûn digirin, û tenê asta nîşanî tê bikaranîn di derxistina de. Ji bo sazkirina tema, parçeyên û hestên drag-an, klîk bike rast. Ev repo ji dsh-think-speed ve cuda ye.
+Ji bo guherandina modela DeepSeek Harness, li ser mêjûya modela Deepseek hewldanên hişmendî yên bi şêweyê Codex-ê têne zêde kirin. Reng, stardust û asta pêşbînkirinê di dema ku hûn kişînin de peywirdikevin, û tenê asta nîşanî di serbestberdana xwe de tê sepandin. Bi klikeya rastê temaşeyan, parçeyên û hîskirina kişandinan saz bikin. Ev repo ji dsh-think-speed veqetîna standalone digire.
 
 ## Taybetî
 
-- Rûken, reng, parçeyên û asta pêşbînî bi hev re di dema rakirina de nûçeya; tenê li ser serbestberdanê pêk tê, bi paşvebirina ger ji ber danîna destan bê betalkirin
-- Dema Auto tê hilbijartin, drag tenê dekoratif e û tu carî ji Auto-ê ya ku modelê peyda kiriye re derbas nake; hilbijartina asta betonê kontrola destanî vegerîne
-- 4 senses drag (ûçîr / paqij / full / smooth snap), gradients 3-color, 4 particle shape û 4 bandorên stackable
-- Keyboard (arrows, Home/End) diçe; mîhengên Right-click bi cih de cîh bigirin û li ser milkê niha berdewam
+- Position, color, particle û preview level update bi hev re di dema drag; tenê li ser serbestberdana pêkanîn, bi rollback eger ku gesture hatiye betalkirin
+- Dema ku Auto hilbijartî ye, drag bi tenê decorative e û tu carî li ser modela pêşkêşkirî ya otomatîk; hilbijartina asta betonê kontrolkirina destan vegerîne
+- 4 drag hest (fast / paqij / full / snap nerm), 3 gradients color, 4 şeklên particle û 4 bandorên stackable
+- Klavyeya têkeliyî (tîrên, Home / End); settings rastê-click bi cih de û di muwekîlê niha de dimînin
 
 ## Destpêkirina Zû
 
-Desktop DSH: Settings → Plugins → Add Plugin, enter `dsh-codex-effort-slider`, paşê bi temamî derxîne û dîsa vekirina DSH.
-Windows ZIP: ji bo vekirina zIP a release to a peldanka domdar, run `install.cmd`, paşê dîsa vekirî DSH.
+DSH Desktop: Settings → Plugins → Add Plugin, enter `dsh-codex-effort-slider`, paşê bi temamî derkeve û jinûve vekirina DSH.
+Windows ZIP: ZIP-a berdanê ji peldankek daîmî derxîne, `install.cmd` biafirîne, paşê DSH jinûve veke.
 CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; testên: `npm test` (Node 22+).
-Li ser slide ji bo mîhengên; dirêj-pisk touch an Shift + F10 bi keyboard focus jî dixebite.
+Ji bo mîhengan bi klîka rastê li ser slideyê bitikîne; li ser touch an Shift + F10 bi balkêşkirina klavyeyê de jî dirêj bike.
 
 ## Pêdiviyên
 
-DeepSeek Harness (Desktop an profile din) bi modelê ku piştgiriya xebatên ragihandinê; Node.js 22+ ji bo pêşketinê.
+DeepSeek Harness (Desktop an profîlek din) bi modelek ku piştgiriya hewldanên ramanê; Node.js 22+ ji bo pêşveçûnê.
 
 ## Notên
 
-- Bi temamî bişkînin û piştî sazkirinê DSH dîsa vekirin; slider di bin modelan de tê xuya kirin ku piştgiriya xebatên ragihiştinê dikin.
-- Ev depoya fork / standalone split ji Microqian2th/dsh-codex-effort-slider (MIT) e.
+- Bi temamî dev ji DSH berdin û piştî sazkirinê jinûve vekin; lîstikvan di bin modelan de xuya dibe ku hewldanên ramanê piştgiriya dikin.
+- Ev depokirin ji Microqian2th/dsh-codex-effort-slider (MIT) pêk hatiye.
 
 ## License & Credits
 
-[MIT](../../../LICENSE); Upstream Microqian2th/dsh-codex-effort-slider jî MIT e, dibînin CONTRIBUTORS.md.
+[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider jî MIT e, bibînin CONTRIBUTORS.md.
 
 ---
 

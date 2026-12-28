@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# DSH Diidmada dadaalka macquulka ah (Codex style standalone)
+# DSH Saadaasha Isticmaalka Slider (Codex-style standalone)
 
-Ku darayaa barta isku dayga fikirka ee qaabka Codex-ka ah ee ku jirta menu-ka moodalka DeepSeek Harness. Midabada, boodhka xiddigaha iyo heerka hore loo arkay waxay raacaan qanjirka markaad jiidato, oo kaliya heerka la muujiyey ayaa lagu dabaqi doonaa marka la sii daayo. Riix midig si aad u habeysid mawduucyada, walxaha iyo dareenka jiidashada. Repo Tani waxay ka dhigtaa kala go'ida madaxbanaan dsh-think-speed.
+Waxa uu ku darayaa lifaaqa taxanaha ah ee loo yaqaan 'Codex-style reasoning effort slider' ee DeepSeek Harness model menu. Midabada, boodhka xiddigaha iyo heerka horudhaca ah waxay raacaan badhanka markaad jiidato, oo kaliya heerka la soo bandhigay ayaa lagu dabaqaa marka la sii daayo. Riix midig si aad u habeyso mawduucyada, walxaha iyo dareenka jiidashada.
 
 ## Muuqaalada
 
-- Meel, midab, walxaha iyo heerka aragtida hore si wadajir ah u cusbooneysiiya inta lagu jiro jiidashada; kaliya waa la sameeyaa marka la sii daayo, iyadoo dib loo celinayo haddii dhaqdhaqaaqa la joojiyo
-- Marka Auto la doorto, jiidashada waa qurxinta kaliya mana aha mid ka baxsan Auto-ka lagu bixiyo qaabka; doorashada heerka taabanaya ayaa soo celisa gacanta gacanta
-- 4 dareemayaasha jiidashada (dhaw / nadiif ah / buuxda / siman), 3-midab oo kala duwan, 4 qaab-dhismeedka walxaha iyo 4 saameynada la isku dhejiyo
-- Keyboard la heli karo (fiilooyinka, Home/End); goobaha saxda ah ee guji isla markiiba oo ku sii jira macmiilka hadda
+- Booska, midabka, walxaha iyo heerarka horudhaca ah ayaa la cusbooneysiiyaa inta lagu jiro jiidista; kaliya waxaa loo ballanqaaday sii deynta, iyadoo dib loo celinayo haddii dhaqdhaqaaqa la joojiyo
+- Marka Auto la doorto, jiidista waa qurxin oo keliya marnaba ma dhaafi karto Auto-ka lagu bixiyay qaabka; xulashada heer gaar ah waxay soo celineysaa gacanta gacanta
+- 4 dareemayaasha jiidista (si dhakhso leh / nadiif ah / buuxa / si siman u dhaqaaq), 3 midab kala duwanaansho, 4 qaababka walxaha iyo 4 saameyn la isku dari karo
+- Keyboard la heli karo (arrows, Home/End); goobaha guji midig si degdeg ah loo isticmaalo oo sii joogo in macmiilka hadda
 
 ## Bilowga degdegga ah
 
-Desktop DSH: Settings → Plugins → Add Plugin, geli `dsh-codex-effort-slider`, ka dibna si buuxda u jooji oo dib u fur DSH.
-Windows ZIP: ka saar ZIP-ka sii deynta gal joogto ah, ku shaqee `install.cmd`, ka dibna dib u fur DSH.
+DSH Desktop: Settings → Plugins → Add Plugin, ku qor `dsh-codex-effort-slider`, ka dibna si buuxda uga bax oo dib u fur DSH.
+Windows ZIP: ka soo saar ZIP-ka sii deynta oo u gudbi galka joogtada ah, ku dhaji `install.cmd`, kadibna dib u fur DSH.
 CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; tijaabooyinka: `npm test` (Node 22+).
-Guji midig ee barta dhaqaaqida si aad u hesho goobaha; guji taabashada ama Shift + F10 oo leh diiradda kumbuyuutarka ayaa sidoo kale shaqeynaya.
+Riix midig-guji liiska si aad u hesho goobaha; riix dheer taabashada ama Shift + F10 oo leh diiradda keyboard sidoo kale way shaqeysaa.
 
 ## Shuruudaha
 
-DeepSeek Harness (Desktop ama profile kale) oo leh qaab taageera dadaallada fikirka; Node.js 22+ ee horumarinta.
+DeepSeek Harness (Desktop ama muuqaal kale) oo leh moodel taageera dadaallada sababaynta; Node.js 22+ horumarinta.
 
 ## Xogta
 
-- Si buuxda u jooji oo dib u fur DSH ka dib rakibidda; slider-ka ayaa ku muuqda moodooyinka taageeraya dadaalka fikirka.
-- Kaydkani waa qayb ka mid ah Microqian2th / dsh-codex-effort-slider (MIT).
+- Si buuxda u jooji oo dib u furo DSH ka dib rakibidda; lifaaqgu wuxuu ka muuqanayaa moodooyinka taageeraya dadaalka sababaynta.
+- Keydkani waa qeyb ka mid ah Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Liisanka & Lacagta
 
-[MIT](../../../LICENSE); kor u socota Microqian2th/dsh-codex-effort-slider sidoo kale waa MIT, arag CONTRIBUTORS.md.
+[MIT](../../../LICENSE); korka Microqian2th/dsh-codex-effort-slider sidoo kale waa MIT, eeg CONTRIBUTORS.md.
 
 ---
 
