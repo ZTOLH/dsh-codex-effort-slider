@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Slajder za djelovanje razmišljanja DSH (stil Codex)
+# U skladu s člankom 3. stavkom 1. točka 4.
 
-Dodaje slajder za djelovanje razmišljanja u stilu Codex u meniju modela DeepSeek Harness. Boje, zvijezde i prikazani nivo slijede kazaljku dok je pritisnuti, a samo prikazani nivo se primjenjuje pri izlasku. Desno-klik za prilagođavanje tema, čestica i osjećaja pomicanja. Ovaj repozitorij sadrži samostalni dio iz dsh-think-speed.
+Dodaje slider razumavanja u stilu Kodeksa u meniju modela DeepSeek Harness. Boje, zvijezdana prašina i predviđeni nivo slijede dugme dok se povlači, a samo prikazan nivo se primjenjuje prilikom oslobađanja. Desno kliknite kako biste prilagodili teme, čestice i osjećaj povlačenja. Ova repo drži samostalan razdvajanje od dsh-think-brzine.
 
 ## Označenja
 
-- Posisija, boja, čestice i prikazani nivo se ažuriraju zajedno dok je pritisnut; ažuriranje se vrši samo pri izlasku, s povratkom ako se gesto prekinuo
-- Ako je odabran Automatski, pomicanje je samo vizuelno i nikad ne mijenja automatski nivo koji je dostupan modelom; odabir konkretnog nivoa vraća ručni kontrolu
-- 4 osjećaja pomicanja (brzo/cijeli/potpun/široki snop), 3 bojne gradijente, 4 oblika čestica i 4 skladištena efekta
-- Dostupno preko ključnice (strelice, Home/End); postavke s desno-klikom se odmah primjenjuju i održavaju u trenutnom korisniku
+- U slučaju da se ne može primijeniti, u skladu s člankom 4. stavkom 1. točka 3.
+- Kada se Auto izabere, povlačenje je samo dekorativno i nikada ne preuzima model-provideno Auto; odabir betonske razine vraća ručno upravljanje
+- 4 osjetila otpornosti (brzi/čisti/pun/slatki prikazi), 3 boje gradijenta, 4 oblika čestica i 4 efekta koji se mogu uklopiti
+- Dostupna tastatura (stroke, početni/krajnji); postavke desnog klikova se odmah primjenjuju i zadržavaju se u trenutnom klijentu
 
 ## Brz početak
 
-DSH Desktop: Postavke → Plugini → Dodaj plugin, unesite `dsh-codex-effort-slider`, zatvori potpuno i ponovo otvori DSH.
-Windows ZIP: izvučite izdanje ZIP u trajnu mapu, pokrenite `install.cmd`, zatim ponovno otvori DSH.
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; testiranja: `npm test` (Node.js 22+).
-Desetite kliknite na slajder za postavke; dugmalo pritisnite na dodir ili Shift+F10 s fokusom na tastaturi također funkcioniše.
+DSH Desktop: Nastavnice → Plugini → Dodajte plugin, unesite `dsh-codex-effort-slider`, zatim potpuno prekinite i ponovno otvorite DSH.
+Windows ZIP: izvlači izlaz ZIP u stalnu mapi, pokrenite `install.cmd`, a zatim ponovno otvorite DSH.
+U slučaju da se ne može utvrditi, u skladu s člankom 4. stavkom 1.
+Desno kliknite na gledalac za postavke; dugotrajni pritisak na dodir ili Shift+F10 s fokusom na tastatur također radi.
 
 ## Zahtjevi
 
-DeepSeek Harness (stolac ili druga profil) sa modelom koji podržava razmišljanje; Node.js 22+ za razvoj.
+DeepSeek Harness (Desktop ili drugi profil) s modelom koji podržava razumne napore; Node.js 22+ za razvoj.
 
 ## Unimka
 
-- Potpuno izuzmite i ponovno otvorite DSH nakon instalacije; slajder se pojavljuje ispod modela koji podržava razmišljanje.
-- Ovaj repozitorij je fork / odvojena verzija Microqian2th/dsh-codex-effort-slider (MIT).
+- Potpuno isključite i ponovno otvorite DSH nakon instalacije; gledalac se pojavljuje pod modelima koji podržavaju raspravljanje.
+- Ovaj repozitorij je forklić / samostalni dijeljenje Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Licencje i krediti
 
-[MIT](../../../LICENSE); izvorni Microqian2th/dsh-codex-effort-slider također ima MIT, pogledajte CONTRIBUTORS.md.
+[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider je također MIT, gledajte CONTRIBUTORS.md.
 
 ---
 

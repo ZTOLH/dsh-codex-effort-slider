@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# DSH Uso އުން އުން (Codex-style standalone)
+# DSH ހީކުރުމާއި މަސައްކަތްކުރުމުގެ ސްލައިޑަރު (ކޮޑެކްސް-ސްޓައިލްގެ ވަކިންހުންނަ)
 
-Codex kee ālī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kā
+ދިގުހޯދުންގެ ހަރުފަތުގެ ވައްތަރުތަކުގެ މެނުއަށް ކޮޑެކްސް-ސްޓައިލްގެ ވިސްނުމުގެ މަސައްކަތްކުރާ ސްލައިޑަރެއް އިތުރުކުރެއެވެ. ކުލަތައް، ތަރިދައްކުޅުމާއި އަދި ކުރިންފެންނަފައިވާ ފެންވަރު ތިޔައުޅެނިކޮށް ނިޝާނާއެކު ހިނގައިގަނެތެވެ، އަދި ނެރުމުގައި ދައްކައިދޭ ފެންވަރެއް އެކަނި ބޭނުންކުރެވެއެވެ. ތީމްތަކާއި، ބައިތައް އަދި ދަމައިގަތުމަށް އިހުސާސްވުން އަމިއްލަ އަށް ބަދަލުކުރުމަށްޓަކައި ކަނާތްބުރީ ޓަޗް ކުރާށެވެ. މި ރިޕޯރޓްގައި dsh-think-speed އިން ވަކިން އޮންނަ ބައި ހިމެނިގެންވެއެވެ.
 
 ## ސިފަތައް
 
-- Uso, kala, kudhunni ina kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu k
-- އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމ
-- 4 drag feels (fast/clean/full/smooth snap), 3-color gradients, 4 particle shapes u 4 stackable effects
-- Kebi̱d̲a̱n kārā (kārā, Home/End); kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā
+- ކުރުނބާއަޅާއިރު، އެއްފަހަރާ މަންޒަރު ފެންނަ މިންވަރު އަދި ކުދިކުދި ބައިތައް އާއްމުކުރުން؛ ދޫކޮށްލުމުން އެކަން ބަދަލުކޮށްލުން ފިޔަވައި އެހެން އެއްވެސް ކަމެއް ނުކުރެވެއެވެ.
+- އަތްޕުޅުގައި ހިންގުން ހޮވާއިރު، ކުރުނބާ ޖެހުމަކީ ޒީނަތްތެރިކުރުމަށްޓަކައި ބޭނުންކުރާ އެއްޗެއް ކަމުގައި ވާނެއެވެ. އަދި މިސާލުތަކުން ލިބޭ އަތްފަތުގައި ހިންގުމުގެ ނިޒާމު ބަދަލުނުކުރާނެތެވެ. ކޮންކްރިޓްގެ ފެންވަރެއް ހޮވިއްޖެނަމަ އަމިއްލަޔަށް ހިންގާ ނިޒާމް އަނބުރާ ގެނެވޭނީ
+- 4 ދަމައިގަތުމުގެ އިހުސާސް (ފުރަތަމަ/ތޮށިގަނޑު/ފުރިހަމަ/ފަސޭހަކޮށް ޖަހާ)،3ކުލައިން ހުންނަ ކުލަ ބަދަލުވުން،4ބަލިކަށިތަކުގެ ސިފައާއި4ހަރުކުރެވިދާނެ އަސަރުތައް
+- ކީބޯޑުން ބޭނުންކުރެވޭނެ (ތަކުރު، ހޯމް/އެންޑް)؛ ކަނާތްބުރިއަށް ފިޔަވައި ހުރިހާ ތަނެއްގައި މިވަގުތުގެ ކްލައަންޓުގައި ހުރި އެސެޓްތައް ވަގުތުން ގެންގުޅެވޭނެ
 
 ## އަވަސް ފެށުން
 
-DSH އުންނު: Sotu → Plugin → Plugin iya, `dsh-codex-effort-slider` iya, pīn އުންނު މުން މިން DSH iya.
-Windows ZIP: އުމުން ރާއް އުމުން އުމުން އުމުން އުމުން `install.cmd`, މިން DSH އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އ
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; tests: `npm test` (Node 22+).
-އުރާން ސޫ މިން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މ
+DSH ޑޭސްކްޓޮޕް: އިމްޕޯޓްތައް → ޕްލެގްއިންތައް → އިތުރު ޕްލޭގުއިން، `dsh-codex-effort-slider` އަށް ވަންނާށެވެ. ދެން ފުރިހަމައަށް ނުކުމެގެން ގޮސް DSH އަލުން ހުޅުވާށެވެ.
+ވައިންޑޯޒް ZIP: ދެމިހުންނަނިވި ފޮތްގަނޑަކަށް ރިލީސް ZIP ނެގުން، `install.cmd` ހިންގުން، ދެން DSH އަލުން ހުޅުވުމެވެ.
+CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; ޓެސްޓުތައް: ZPT1Z (ނޯޑް 22+).
+ސްލައިޑަރުގައި ކަނާތްފަރާތުން ިކްކޮށް އެއަށް އިމްޕޯޓް ކުރާށެވެ. ނުވަތަ ކިބްލިޑާ ފޯކަސްކޮށްފައި ހުންނައިރު، Shift+F10 ވެސް ބޭނުންކުރެވެއެވެ.
 
 ## ބޭނުންތެރިކަން
 
-DeepSeek Harness (ދިވެހި މި މު މި މު) 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000
+ދިރާސާކުރުމުގެ މަސައްކަތްތަކަށް އެހީތެރިވެދޭ މަންޒަރެއްގެ ގޮތުގައި DeepSeek Harness (ޑޭސްޓޮޕް ނުވަތަ އެހެން ޕްރޮފައިލް)؛ ތަރައްގީ ކުރުމަށް Node.js 22+
 
 ## ލިއުންތައް
 
-- އުރިއް އުރިއް DSH އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އު
-- Kudhunni kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī k
+- ހަރުކުރުމަށްފަހު DSH ފުލްކޮށް ބަންދުކޮށް އަލުން ހުޅުވާށެވެ. ވިސްނުމުގެ މަސައްކަތްތަކަށް އެހީތެރިވެދޭ މަންޒަރުތަކުގެ ދަށުން ސްލައިޑަރ ފެންނަން ހުންނާނެއެވެ.
+- މި ރިޕޯރޓްއަކީ Microqian2th/dsh-codex-effort-slider (MIT) ގެ ފަރުނީޗަރެއް ނުވަތަ ވަކިންހުރި ބައިއެކެވެ.
 
 ## ހުއްދައާއި، ޘަވާބު
 
-[MIT](../../../LICENSE); udu އުން Microqian2th/dsh-codex-effort-slider iyo MIT, hadda CONTRIBUTORS.md.
+[MIT](../../../LICENSE); މި ސްލައިޑަރ އަކީވެސް MIT ގެ އައުޓްސްޓްރީމް މައިކްރޯކިއަން2ވަނަ/ޑީއެސްއެޗް-ކޮޑިކްސް-ފޯކަސް، CONTRIBUTORS.md އަށް ބަލާށެވެ.
 
 ---
 

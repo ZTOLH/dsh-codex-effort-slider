@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# DSH Hverfið Effort Slider (Codex-stíl stóra)
+# DSH rökstuðningsreynd (Stýri í kódexstílu)
 
-Bætir við Codex-stíl hvernfið efforða slider á DeepSeek Harness málmeny. Fárr, stardust og nákvæm hlutur gefa sér fyrir að dragja, en aðeins nákvæm hlutur er ákveðinn á útvarp. Hægt er að nota hægri klára til að tilgreina thema, partíkla og dragfjöldi. Þessi lýsingar hefur hægt að bæta við frá dsh-think-speed.
+Við leggjum á það aðgerðaþróunarsláttar í Codex-stíli í DeepSeek Harness líknimennuna. Litir, stjörnufum og fyrirsjáanlegt stig fylgja hnappinu þegar þú sleppur, og aðeins sýnt er stigin á því þegar þú gefur út. hægri smelltu til að sérsniðna þema, partikla og slepptu tilfinningu. Þessi repo heldur sjálfstætt skiptum frá dsh-hugsa hraði.
 
 ## Líkleikar
 
-- Stillingar, fárr, partíkla og nákvæm hlutur uppfylla sér saman á drag; aðeins skráðar á útvarp, með afgangi ef drag er afhjálpað
-- Ægisk er vald, drag er eftir því og ekki skilur modlum-gefða Auto; vald af einhverri nákvæm hlutum gengur til að hafa handvirkan styrk
-- 4 dragfjöldi (hjarta/þræði/full/smooth snap), 3 fárr gráður, 4 formar partíkla og 4 stackable efra
-- Tengt við kóða (hægri, Húð/End); hægt er að nota hægri klára til að setja inn og hafa í samband við núverandi kliði
+- Staða, litur, partiklar og formyndastöðu uppfærast saman meðan slegið er á; aðeins gert þegar það er gefið út, með tilbakinn ef hreyfingin er aflýst
+- Þegar Auto er valið, sleppun er aðeins skreytingarlegt og aldrei yfirsjá fyrirmyndinni Auto; val á betónniviði endurheimtar handstjórn
+- 4 drag-hrif (hrað/klár/fullur/mjúkur snjalls), 3 litastig, 4 partikulform og 4 staflabar áhrif
+- Tölvufjarn (pyllar, Home/End); Réttsprengja stillingar gilda strax og halda áfram í núverandi viðskiptavininum
 
 ## Hraða byrjun
 
-DSH Desktop: Stillingar → Plugin → Bæta við Plugin, sláðu inn `dsh-codex-effort-slider`, svo fullt hæfðu og opnaðu DSH aftur.
-Windows ZIP: hlaða út release ZIP í staða fyrir ákveðnu mál, keyra `install.cmd`, svo opna DSH aftur.
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; testar: `npm test` (Node 22+).
-Hlaupa á slidinu fyrir stillingar; langt hlaupa á skjá eða Shift+F10 með kláða í hlutverki er líklega.
+DSH skrifborð: Stillingar → Plugins → Til viðbótarplugin, slá inn `dsh-codex-effort-slider`, svo hætta alveg og opna DSH aftur.
+Windows ZIP: Fjarlægðu útgáfu ZIP í fasta möppu, keyrið `install.cmd` og opnið síðan DSH aftur.
+Fjárhæð: Fjárhættur: Fjárhlutfall
+Smelltu hægri smellunni á sleifara fyrir stillingar; þrýsti langur á snertingu eða Shift+F10 með lyklaborð áherslu virkar líka.
 
 ## Þörf
 
-DeepSeek Harness (stýri á dæmi eða annað profíl) með mál sem stýrir reikningar; Node.js 22+ fyrir úrval.
+DeepSeek Harness (Desktop eða annað prófíll) með módeli sem styður rökstuðningarefni; Node.js 22+ fyrir þróun.
 
 ## Viðskiptablaði
 
-- Hlaupa fullt og opna DSH aftur eftir úrval; slidin verður undir málum sem stýrir reikningar.
-- Þessi skrá er einhverjum af Microqian2th/dsh-codex-effort-slider (MIT).
+- Fylgdu alveg upp og opnuðu DSH aftur eftir uppsetningu; sleifinn birtist undir módelum sem styðja við rökstörf.
+- Þessi geymsla er forki / sjálfstætt skipting Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Leyfingar og lán
 
-[MIT](../../../LICENSE); upplýsinga Microqian2th/dsh-codex-effort-slider er líklega MIT, séð CONTRIBUTORS.md.
+[MIT](../../../LICENSE); uppström Microqian2th/dsh-codex-effort-slider er einnig MIT, sjá CONTRIBUTORS.md.
 
 ---
 

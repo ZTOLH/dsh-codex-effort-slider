@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# DSH Eze Ọrịkwe Ebe Ọmụ (Eze ọrịkwe na Codex)
+# DSH Reasoning Effort Slider (Codex-style standalone)
 
-Iri eze ọrịkwe ebe ọmụ na DeepSeek Harness ebe ọmụ. Oma, stardust, na level ebe ọmụ ezi na ọrịkwe ebe ọmụ, na ọrịkwe ebe ọmụ na ọrịkwe ebe ọmụ. Iri ọrịkwe ebe ọmụ na ọrịkwe ebe ọmụ. Iri ọrịkwe ebe ọmụ na ọrịkwe ebe ọmụ. Ezi ebe ọmụ na dsh-think-speed.
+Na-agbakwunye a Codex-style arụmụka mgbalị mmịfe ka DeepSeek Harness nlereanya menu. Agba, stardust na previewed larịị eso bọtịnụ dị ka ị dọrọ, na naanị gosiri larịị na-etinyere na ntọhapụ. Right-pịa iji hazie themes, ụmụ irighiri ihe na dọrọ mmetụta. Nke a repo esetịpụ standalone kewaa si dsh-eche-ọsọ.
 
 ## Ihe Ndị Dị Mkpa
 
-- Position, color, particles, na level ebe ọmụ ezi na ọrịkwe ebe ọmụ; ọrịkwe ebe ọmụ na ọrịkwe ebe ọmụ, na ọrịkwe ebe ọmụ na ọrịkwe ebe ọmụ.
-- Na Auto ebe ọmụ, ọrịkwe ebe ọmụ ezi na ọrịkwe ebe ọmụ, na ọrịkwe ebe ọmụ na ọrịkwe ebe ọmụ; ọrịkwe ebe ọmụ na ọrịkwe ebe ọmụ ezi na ọrịkwe ebe ọmụ.
-- 4 ọrịkwe ebe ọmụ (fast/clean/full/smooth snap), 3 gradient, 4 shape, 4 effect
-- Iri ọrịkwe ebe ọmụ (arrows, Home/End); ọrịkwe ebe ọmụ na ọrịkwe ebe ọmụ ezi na ọrịkwe ebe ọmụ, na ọrịkwe ebe ọmụ na ọrịkwe ebe ọmụ.
+- Ọnọdụ, agba, ụmụ irighiri ihe na ọkwa nlele ọhụụ na-emelite ọnụ mgbe ị na-adọkpụ; naanị ekwenye na ntọhapụ, na rollback ma ọ bụrụ na a kagbuola mmegharị ahụ
+- Mgbe ahọpụtara Auto, ịdọrọ bụ ihe ịchọ mma naanị ma ọ dịghị mgbe ọ na-eme ka ụdị ahụ nyere Auto; ịhọrọ ọkwa nkenke weghachite njikwa aka
+- 4 na-adọkpụ mmetụta (ngwa ngwa / dị ọcha / zuru ezu / dị nro), 3-agba gradients, 4 particle shapes na 4 stackable mmetụta
+- Keyboard nwere ike ịnweta (arrows, Home/End); ntọala nri-pịa na-emetụta ozugbo ma nọgide na onye ahịa ugbu a
 
 ## Malite Ngwa ngwa
 
-DSH Desktop: Settings → Plugins → Add Plugin, enter `dsh-codex-effort-slider`, then fully quit and reopen DSH.
-Windows ZIP: extract the release ZIP to a permanent folder, run `install.cmd`, then reopen DSH.
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; tests: `npm test` (Node 22+).
-Ezi-ebi na-ala na-ala na-ebi, ezi-ebi na-ala na-ala na-ala na-ebi, ezi-ebi na-ala na-ala na-ebi.
+DSH Desktọpụ: Ntọala → Ntinye → Tinye Ntinye, tinye `dsh-codex-effort-slider`, wee kwụsị kpamkpam ma mepee DSH.
+Windows ZIP: wepụta mbipụta ZIP na folda na-adịgide adịgide, gbanye `install.cmd`, wee mepee DSH ọzọ.
+CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; ule: `npm test` (Node 22+).
+Pịa aka nri na ihe mmịfe maka ntọala; pịa ogologo oge na aka ma ọ bụ Mgbanwe + F10 na igodo igodo na-arụkwa ọrụ.
 
 ## Ihe Ndị A Chọrọ
 
-DeepSeek Harness (Igbo na ete ya profile) na model na eze na-ala na-ala; Node.js 22+ na ekwu.
+DeepSeek Harness (Desktop ma ọ bụ profaịlụ ọzọ) na ihe nlereanya nke na-akwado mgbalị ezi uche; Node.js 22+ maka mmepe.
 
 ## Ihe odide
 
-- Ezi-ebi na-ala na-ala na-ala na-ala, ezi-ebi na-ala na-ala na-ala na-ala na-ala.
-- Iwe na-ala na-ala na-ala na-ala na-ala na-ala na-ala na-ala na-ala na-ala na-ala na-ala.
+- Kwụsị kpamkpam ma mepee DSH mgbe arụnyere ya; ihe mmịfe ahụ na-apụta n'okpuru ụdị ndị na-akwado mgbalị ezi uche.
+- Ebe nchekwa a bụ mpempe akwụkwọ / nkewa nke Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Akwụkwọ ikike & Ebe E Si Nweta
 
-[MIT](../../../LICENSE); Iwe na-ala na-ala na-ala na-ala na-ala na-ala na-ala na-ala na-ala, ezi-ebi na-ala na-ala na-ala na-ala na-ala.
+[MIT](../../../LICENSE); elu Microqian2th/dsh-codex-effort-slider bụkwa MIT, lee CONTRIBUTORS.md.
 
 ---
 
