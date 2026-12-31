@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# DSH Reasoning Effort Slider (koodeksi stiilis eraldiseisev)
+# DSH põhjustatud arvutamise võimekuse sissejuhtum (Codexi tüüpiline täitmine)
 
-Lisab DeepSeek Harnessi mudelimenüüsse Codex-stiilis arutluskäigu liuguri. Värvid, tähetolm ja eelvaate tase järgivad lohistamisel nuppu ning vabastamisel rakendatakse ainult näidatud taset. Teemade, osakeste ja lohistamistunde kohandamiseks paremklõpsake. See repo sisaldab eraldiseisvat jaotust dsh-think-speedist.
+Lisab Codexi tüüpilise arvutamise võimekuse sissejuhtum DeepSeek Harnessi mõõtmete menüüs. Värvused, tundlikud ja nähtav level järgivad külma kui liigutad, ning ainult nähtav level on rakendatud väljastamisel. Kliki parem külma, et kohandada teemaid, partikule ja liikumise tundlikkust. See repo sisaldab täisvõimekust dsh-think-speed-stiilist.
 
 ## Eesmärgid
 
-- Asukoht, värv, osakesed ja eelvaate tase värskendatakse koos lohistamise ajal; tehakse ainult vabastamisel, tagasivõtmine, kui žest tühistatakse
-- Kui on valitud Automaatne, on lohistamine ainult dekoratiivne ega alista kunagi mudeli pakutavat automaatset; betooni taseme valimine taastab käsitsi juhtimise
-- 4 lohistamistunnet (kiire/puhas/täielik/sujuv klõps), 3-värviline gradient, 4 osakeste kuju ja 4 virnastatavat efekti
-- Klaviatuurile juurdepääsetav (nooled, avaleht/lõpp); paremklõpsu sätted rakenduvad kohe ja jäävad praeguses kliendis alles
+- Asukoht, värv, partiklid ja nähtav level uuenduvad ühendatud viimel; kui liigutatakse, on see kohustuslikult kohandatud, kui liikumise käsk on tühistatud, toimub tagasivõtmine.
+- Kui valitakse "Auto", siis liikumine on ainult dekoratiivne ja ei ületa modeli eelnevalt esitatud Auto; konkreetse leveli valiku kaudu tagasi saab manuaalset kontrolli.
+- 4 liikumise tundlikkust (kiire, tühjus, täielik, lõhutav), 3 värvivahelus, 4 partikli vorm ja 4 kogu effekti
+- Käsi kättesaadav (pildid, Home/End); parem külma seadete rakendamine toimub hetkel ja säilitab praeguse klienti.
 
 ## Kiire algus
 
-DSH töölaud: Seaded → Pluginad → Lisa plugin, sisestage `dsh-codex-effort-slider`, seejärel sulgege täielikult ja avage DSH uuesti.
-Windows ZIP: ekstraheerige väljalaske ZIP püsivasse kausta, käivitage `install.cmd`, seejärel avage uuesti DSH.
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; testid: `npm test` (sõlm 22+).
-Seadete kuvamiseks paremklõpsake liugurit; toimib ka pikalt puutevajutusega või klaviatuuri fookusega Shift+F10.
+DSH Desktop: Seaded → Pluginid → Lisada plugin, sisesta `dsh-codex-effort-slider`, siis täielikult sulge ja ava DSH uuesti.
+Windows ZIP: väljastatud ZIP-t kohandatakse kohaliku kataloogi, käivita `install.cmd`, siis ava DSH uuesti.
+Kliendil: `dsh plugin --profile tui add dsh-codex-effort-slider`; testid: `npm test` (Node 22+).
+Kliki kursori sõltuvate seadete slideri; pikas vahetuses kõvasti või Shift+F10 klaviatuuri fookusiga toimib ka.
 
 ## Nõuded
 
-DeepSeek Harness (töölaua või muu profiil) mudeliga, mis toetab arutluskäike; Node.js 22+ arendamiseks.
+DeepSeek Harness (põhivärvus või teine profiil), millel on toetust toetavate mõjudega; Node.js 22+ arendamiseks.
 
 ## Märkused
 
-- Lõpetage täielikult ja avage DSH pärast installimist uuesti; liugur kuvatakse arutlustööd toetavate mudelite all.
-- See hoidla on Microqian2th/dsh-codex-effort-slider (MIT) kahvel / eraldiseisev pool.
+- Lõpeta täielikult DSH ja avada uuesti; slider ilmneb modelide hulgas, mis toetavad mõjusid.
+- See repous on kohustuslik / tõhus põhjendus Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Litsents ja krediidid
 
-[MIT](../../../LICENSE); ülesvoolu Microqian2th/dsh-codex-effort-slider on samuti MIT, vt CONTRIBUTORS.md.
+[MIT](../../../LICENSE); üleminekuv Microqian2th/dsh-codex-effort-slider on ka MIT, vaata CONTRIBUTORS.md.
 
 ---
 

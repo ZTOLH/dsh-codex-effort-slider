@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# DSH-тиң дүгжүлгезинге күш-ажыл слайдер (Codex-style standalone)
+#  ⁇ DSH Reasoning Effort Slider (Codex style standalone)
 
-Кодекс-типтиг чаңчылга күш-ажыл слайдерни DeepSeek Harness модель менюже өстүрет. Түстер, одуруглар болгаш алдыныыр девизи шилчиткениңер соонда, а ол үеде көргүскен девистин-даа ажыглаттынар. Уяа чүктедирге темаларны, бөлүкчелерни база шилчидиишкиннерни өскертир. Бо репозиториде dsh-think-speed деп автономнуг бөлүк бар.
+ ⁇ Add a Codex-style reasoning effort slider to the DeepSeek Harness model menu. Colors, stardust and the previewed level follow the knob as you drag, and only the shown level is applied on release. Right-click to customize themes, particles and drag feel. This repo holds the standalone split from dsh-think-speed.
 
 ## Функциялар
 
-- Байнал, үстүкү хевири, күжүрелдер болгаш алдыныыр деңнелин шилчиткен үеде чаартып турар; ол-ла үеде чүткүп каан болза, доостурар.
-- Эгерде Auto деп параметрни чыып алган болза, сунуп алгаш шилчидери декоративтиг эвес болгаш амгы үеде автоматтыг кылдыр бергени-биле кады чок; конкреттиг деңнелди чалап алырда, кол контроллерни катап тургузар
-- 4-кү сөөртүп кааны (даанчыг/чамдык/тода/чаагай), 3-ки хевирлиг градиенттер, 4 янзы шынарлыг болгаш 4 катаптажыр эффект
-- Клавиатурага чеде бээр (шай, Дому/Энд); хоочун чүъктү кадарып алгаш, амгы клиентке шынны ажыглап болур
+-  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ ♀️ ⁇ ️
+-  ⁇ When Auto is selected, dragging is decorative only and never overrides the model-provided Auto; choosing a concrete level restores manual control. When Auto is chosen, drag is decorative alone and never overrides the model-supplied Auto; selecting a concrete level restores manual control.
+-  ⁇ ️ 4 drag feels (fast/clean/full/smooth snap), 3-color gradients, 4 particle shapes and 4 stackable effects
+-  ⁇ ️ Keyboard accessible (arrows, Home/End); right-click settings apply instantly and persist in the current client
 
 ## Шынжыры-биле эгелей бээр
 
-2014 чылдан тура, «Спутник» телеканалы база-ла «Точка доступа» `dsh-codex-effort-slider`, «Планета» деп программаларны эфирге үндүрер.
-Windows ZIP: релизин ZIP деп папкага чыып алгаш, `install.cmd`-ни чорупкаш, DSH-ни катап ажыдар.
-1982: `dsh plugin --profile tui add dsh-codex-effort-slider` «Спутник» ( `npm test` К-70) — К-71 база К-80.
-Оң талакы шилчиктиң үжүүн түре чаап алгаш, чамдык хемчеглерни ап болур. Ынакшаар болза, узун чүрек-биле чыып кааны азы Shift+F10 клавиатураның фокусу-биле база ажылдап турар.
+ ⁇ DSH Desktop: Settings → Plugins → Add Plugin, enter `dsh-codex-effort-slider`, then fully quit and reopen DSH.
+ ⁇ Windows ZIP: extract the release ZIP to a permanent folder, run `install.cmd`, then reopen DSH.
+ ⁇ CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; tests: `npm test` (Node 22+).
+ ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ 🏼 ⁇ 🏼 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 💪 ⁇ 🇪 ⁇ 
 
 ## Негелделер
 
-DeepSeek Harness (Desktop or another profile) with a model that supports reasoning efforts; Node.js 22+ for development. (Тыва дылда: «DeepSeek Харнес») деп программаны 1998 чылдан бээр ажылдап эгелээн.
+ ⁇ DeepSeek Harness (Desktop or other profile) with a model that supports reasoning efforts; Node.js 22+ for development.
 
 ## _Чаа
 
-- Бодуң-даа чаңчылчаан, амгы үеде ажыглаттынып турар хевирлери: Слайдшоу — видеону көргүзери.
-- Бо репозиторий бир-ле микрочиин2th/dsh-codex-effort-slider (MIT)-ниң бөлүү.
+-  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ 🏼 ⁇ 🏼 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 
+-  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ 🏼 ⁇ ️ ⁇ 🏼 ⁇ 🏼 ⁇ ♀️ ⁇ 🏼
 
 ## Лицензия
 
-[MIT](../../../LICENSE); Microqian2th/dsh-codex-effort-slider үнүшкүзи база MIT, CONTRIBUTORS.md деп сайтты көөргеңер.
+ ⁇ LICENSE); upstream Microqian2th/dsh-codex-effort-slider is also MIT, see CONTRIBUTORS.md.
 
 ---
 

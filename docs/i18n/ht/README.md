@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# DSH Reasoning Effort Slider (Kòdèk-style otonòm)
+# Slidèr pou lòt fòs DSH (style Codex)
 
-Ajoute yon koulisan efò rezònman ak stil Codex nan meni modèl DeepSeek Harness la. Koulè, stardust ak nivo preview la swiv bouton an pandan w ap trennen, epi sèlman nivo yo montre yo aplike sou liberasyon an. Dwa-klike sou yo Customize tèm, patikil ak santi trennen. Repo sa a kenbe divize otonòm nan dsh-think-speed.
+Aji slidèl pou lòt fòs Codex sou menu model DeepSeek Harness. Kòl, stardust ak nivo prèvye sèl kote ou draje, ak mwa nivo se aplike lè lanse. Klik direk yo pou kounye a thèm, partikl ak sens draje. Repozitòr yo gen yon fòs anpil kote li te kounye a dsh-think-speed.
 
 ## Karakteristik
 
-- Pozisyon, koulè, patikil ak nivo aperçu aktyalizasyon ansanm pandan y ap trennen; sèlman komèt sou lage, ak rollback si jès la anile
-- Lè yo chwazi Auto, trennen se dekoratif sèlman epi li pa janm pase sou pouvwa modèl-bay Auto a; chwazi yon nivo konkrè retabli kontwòl manyèl
-- 4 santiman trennen (vit / pwòp / plen / lis menen), gradyan 3 koulè, 4 fòm patikil ak 4 efè anpile
-- Klavye aksesib (flèch, Kay/Fen); anviwònman klike sou dwa aplike imedyatman epi pèsiste nan kliyan aktyèl la
+- Pozisyon, kòl, partikl ak nivo prèvye te mete mwa lè draje; se komite lè lanse, ak retans si geste se annul.
+- Lè "Auto" se selek, draje se sèl pou fè koupe ak mwa kote li se pas kote model yo gen "Auto"; si nivo konkrèt se selek, kontre mwa se rekonstru.
+- 4 sens draje (rapit/klean/pas/rapit snap), 3 gradyen kòl, 4 form partikl ak 4 efek pou stak
+- Akseble ak klav (fèk, Home/End); paramet yo aplye imediatman ak gen kote lè kote li se.
 
 ## Kòmanse rapid
 
-DSH Desktop: Anviwònman → Plugins → Ajoute Plugin, antre `dsh-codex-effort-slider`, Lè sa a, konplètman kite epi relouvri DSH.
-Windows ZIP: ekstrè ZIP lage a nan yon katab pèmanan, kouri `install.cmd`, apresa relouvri DSH.
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; tès: `npm test` (Ne 22+).
-Dwa-klike sou kurseur la pou anviwònman; long peze sou manyen oswa Shift + F10 ak konsantre klavye tou travay.
+DSH Desktop: Parametr → Pligin → Ajoute Pligin, entre `dsh-codex-effort-slider`, apreki tout kote ak reouvre DSH.
+ZIP Windows: dekoule ZIP liyèl sou fòs permenan, lanse `install.cmd`, apreki reouvre DSH.
+CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; test: `npm test` (Node 22+).
+Klik ak moun kote sou l pou genyen parametr; moun long kote sou tou oswa Shift+F10 ak fokus klav yo te fonse.
 
 ## Rechèch
 
-DeepSeek Harness (Desktop oswa yon lòt pwofil) ak yon modèl ki sipòte efò rezònman; Node.js 22+ pou devlopman.
+DeepSeek Harness (Desktop oswa profil lòt) avèk mòdèl ki pèmèt konsèy la; Node.js 22+ pou developman.
 
 ## Nòt
 
-- Kite konplètman epi relouvri DSH apre enstalasyon; kurseur a parèt anba modèl ki sipòte efò rezònman.
-- Repozitwa sa a se yon fann fouchèt / otonòm nan Microqian2th/dsh-codex-effort-slider (MIT).
+- Kote tout ak reouvre DSH apre instale; slider te genyen sou mòdèl ki pèmèt konsèy la.
+- Repozitòr yo a se fork / separasyon anpil moun Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Lisans & Kredi
 
-[MIT](../../../LICENSE); en Microqian2th/dsh-codex-effort-slider se tou MIT, gade CONTRIBUTORS.md.
+[MIT](../../../LICENSE); moun Microqian2th/dsh-codex-effort-slider te genyen MIT tou, jwenn nan CONTRIBUTORS.md.
 
 ---
 

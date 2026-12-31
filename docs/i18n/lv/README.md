@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# DSH Reasoning Effort Slider (atsevišķs Codex stilam)
+# DSH izteikšanās spēku slīdētājs (Codex stilā)
 
-DeepSeek Harness modeļa izvēlnei pievieno Codex stila argumentācijas piepūles slīdni. Krāsas, zvaigžņu putekļi un priekšskatītais līmenis seko kloķim, velkot, un tikai parādītais līmenis tiek piemērots atlaišanas laikā. Ar peles labo pogu noklikšķiniet, lai pielāgotu motīvus, daļiņas un vilkšanas sajūtu. Šis repo satur savrupu sadalījumu no dsh-think-speed.
+Pievieno Codex stilā izteikšanās spēku slīdētāju Dsh-think-speed modela menu. Krāsas, zvaigznītes un parādītā līmenis seko slīdētāja kustībai, un tikai parādītā līmenis tiek pievienots izdāļā. Klikšķiniet ar pašu kā iestatījumu, partīcu un slīdēšanas jutību. Šis repozitūrs satur atsevišķo daļu no dsh-think-speed.
 
 ## Īpaši
 
-- Pozīcija, krāsa, daļiņas un priekšskatījuma līmenis tiek atjaunināti kopā, velkot; tiek veikta tikai atbrīvošanas brīdī, ar atcelšanu, ja žests tiek atcelts
-- Ja atlasīts Automātiski, vilkšana ir tikai dekoratīva un nekad neaizstāj modeļa nodrošināto automātisko; izvēloties betona līmeni, tiek atjaunota manuālā vadība
-- 4 vilkšanas sajūtas (ātrs/tīrs/pilns/gluds), 3 krāsu gradienti, 4 daļiņu formas un 4 sakraujami efekti
-- Pieejama tastatūra (bultiņas, Sākums/Beigas); ar peles labo pogu noklikšķiniet uz iestatījumiem, kas tiek piemēroti uzreiz un tiek saglabāti pašreizējā klientā
+- Pozīcija, krāsa, partīcas un parādītā līmenis atjaunojas kopā, kad slīdējot; tiek saglabāts tikai izdāļā, ar atgriešanu, ja veiksmīgi izveidojums tika atcelts
+- Kad tiek izvēlēts Automatiski, slīdēšana ir tikai dekoratīva un nekad nepārņem automātiski nodrošināto līmeni modela; izvēlējot konkrētu līmeni, atjaunojas roknieku kontrolē
+- 4 slīdēšanas jutības (sākotnēja, tīra, pilna, gluda atskaite), 3 krāsu grādus, 4 partīcu formu un 4 uzstādāmo efektu
+- Pieejama ar klaviatūru (vienkārši, sākums/Bezgala); klikšķināt ar pašu iestatījumu tiek piešķirta un saglabāta pašreizējā klienta
 
 ## Spiediet ātri
 
-DSH darbvirsma: Iestatījumi → Spraudņi → Pievienot spraudni, ievadiet `dsh-codex-effort-slider`, pēc tam pilnībā aizveriet un atkārtoti atveriet DSH.
-Windows ZIP: izņemiet izlaiduma ZIP failu pastāvīgā mapē, palaidiet `install.cmd` un pēc tam atkārtoti atveriet DSH.
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; testi: `npm test` (Node 22+).
-Ar peles labo pogu noklikšķiniet uz slīdņa iestatījumiem; darbojas arī ilgi nospiežot pieskārienu vai Shift+F10 ar tastatūras fokusu.
+DSH Desktop: Iestatījumi → Plugins → Pievienot pluginu, ievadiet `dsh-codex-effort-slider`, tad pilnīgi izslēdziet un atvērt DSH.
+Windows ZIP: izņemiet izdāļa ZIP uz mazgājamu kārti, izpildiet `install.cmd`, tad atvērt DSH.
+Komandlinijas (CLI): `dsh plugin --profile tui add dsh-codex-effort-slider`; testi: `npm test` (Node 22+).
+Klikšķi pa slīdēju ar pašu kārtību; ilgstošs spiediens uz ekrāna vai Shift+F10 ar klaviatūras fokusu arī darbojas.
 
 ## Prasības
 
-DeepSeek Harness (darbvirsma vai cits profils) ar modeli, kas atbalsta argumentācijas centienus; Node.js 22+ izstrādei.
+DeepSeek Harness (Desktop vai citu profila) ar modeli, kas atbalsta izpratnes darbības; Node.js 22+ izstrādāšanai.
 
 ## Piezīmes
 
-- Pēc instalēšanas pilnībā aizveriet un atkārtoti atveriet DSH; slīdnis parādās zem modeļiem, kas atbalsta argumentācijas centienus.
-- Šī repozitorija ir Microqian2th/dsh-codex-effort-slider (MIT) dakša/atsevišķs sadalījums.
+- Pilnīgi aizvērt un atvērt DSH pēc instalācijas; slīdējs parādās modelu sarakstā, kas atbalsta izpratnes darbības.
+- Šis repozitors ir izdalījums / nepieņemamais izdalījums Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Licences & Kredīti
 
-[MIT](../../../LICENSE); augšpus Microqian2th/dsh-codex-effort-slider ir arī MIT, skatiet CONTRIBUTORS.md.
+[MIT](../../../LICENSE); augšējais Microqian2th/dsh-codex-effort-slider arī ir MIT, skatīt CONTRIBUTORS.md.
 
 ---
 

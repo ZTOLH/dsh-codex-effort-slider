@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# DSH Reasoning Effort Slider (Codex-style standalone)
+# DSH Reasoning Effort Slider (Codex-style) moom boppam
 
-Yëggat na ab jëfekaay bu ñuy wax "Codex"-style reasoning effort slider ci DeepSeek Harness model menu. Màndarga yi, stardust ak tas bi ñu def ba noppi topp ko ci butub bi ngay dawal, te rekk tas bi ñu wonee lañuy jëfandikoo ci release. Jëf-jël-luwaay ngir soppi ay téeme, ay particules ak feel bi ñuy dawal.
+Dafa yokk ab jëfekaay bu ñuy wax "Codex" ngir jëfandikoo ay jëfekaay yuy wàññi ci DeepSeek Harness model menu. Màndarga yi, stardust ak tas bi ñu jëkka gis di topp butub bi ngay daaneel, te rekk tas bi ñu wonee lañuy jëfandikoo bi nga koy bàyyi. Jëfandikukat bii dafay soppi ci jubluwaay ngir soppi tema yi, particules yi ak feel bi ñuy daaneel.
 
 ## Xët yi ci wàll gi
 
-- Jëfekaay, diine, ay mbind ak taxawaayu preview dañuy saxandoo bu ñuy xëy; ñu ngi ko def rekk ci saa su ñu koy bàyyi, te boo faalee jëfekaay bi dinañ delloosi
-- Bu ñu tànn Auto, dawal bi dafa am solo te du jàppale ak Auto bu samp yi; suñ tànn niwër bu dëgër dina delloo ay ndigal yuy jëmale
-- 4 yëfi xëpp (jëf-jëf/puur/puur-puur/buux bu rafet), 3 dégradé yu bari, 4 melos yi ñuy def ci ay particules ak 4 jëf yu ñu mën a dajale
-- Jëfandikoo ci jëfekaay bi (yërmande, njàngat/ñeew); ay tànneef yu ñu tëjoor-bëccëg yi dañuy jëfandikoo ci saa si te sax ci kliin bu mujj bi
+- Jëfandikukat j-:Jëfandikukaay bi mooy j-:
+- Bu ñu tànn Auto, dawal bi dafay am solo te du jàppale ak Auto bu samp gi; tànn ci benn wàll bu dëgër dina delloo kilifteef
+- 4 yëngu-yëngu (juutu/puur/pànn/bu baax), 3 dégradé yu bari, 4 melokaanu partikulee ak 4 jëf yu ñu mën a dajale
+- Jëfandikukat bi mu mën a jëfandikoo (péey, Dëkkaan/Dexal); saytukat yu jub yi dañuy jëfandikoo ci saa si te sax ci client bi nekk
 
 ## Jëfandikukat bu mucc
 
 DSH Desktop: Settings → Plugins → Add Plugin, dugal `dsh-codex-effort-slider`, ba noppi génn bu mat sëkk te ubbiwaat DSH.
 Windows ZIP: génne ZIP bi ñu bàyyi ci ab folder bu sax, tàmbalee `install.cmd`, ba noppi ubbiwaat DSH.
 CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; ay nattu: `npm test` (Node 22+).
-Jëfandikukat:T.J. (Specialist)
+Jëfandikukat:S-Click-Right (Jëfandikukaay bi) ngir togg; di ko dugal bu yàgg ci taabal walla Shift+F10 ak jëfekaay bi.
 
 ## Yëfandikukat yi
 
-DeepSeek Harness (Desktop walla beneen profile) ak benn modil bu xëy jëfandikoo xalaat; Node.js 22+ ngir njariñ.
+DeepSeek Harness (Desktop walla beneen profile) ak benn modil bu soppeeku jéem-jéem yi; Node.js 22+ ngir jëfekaay.
 
 ## Xët yi ci wàll gi
 
-- Jëfandikoo DSH ba noppi mu tàggook ubbiwaat ko; jëfekaay bi dina feeñ ci suuf si ay misaal yuy taxawal jéem-néeg.
-- Dëkkaani-dëkkaani yii di ci wàllu Microqian2th/dsh-codex-effort-slider (MIT).
+- Jëfandikoo DSH bu mat sëkk te ubbiwaat ko, bu ñu ko defee; jëfekaay bi dina feeñ ci suuf si ay misaal yuy taxawal jëfandikoo xalaat.
+- Jëfandikukat bii mooy daara / daara bu nekk ci Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Lisans ak cox-cox
 
-[MIT](../../../LICENSE); ci kaw Microqian2th/dsh-codex-effort-slider mooy MIT itam, seet CONTRIBUTORS.md.
+[MIT](../../../LICENSE); ba ca kanam Microqian2th/dsh-codex-effort-slider itam mooy MIT, xool CONTRIBUTORS.md.
 
 ---
 

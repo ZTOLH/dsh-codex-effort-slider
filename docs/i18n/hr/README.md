@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# DSH Reasoning Effort Slider (samostalan u stilu Codexa)
+# Slajder za djelovanje razmišljanja DSH (stil Codex)
 
-Dodaje klizač za pokušaj zaključivanja u stilu Codexa u izbornik modela DeepSeek Harness. Boje, zvjezdana prašina i prikazana razina prate gumb dok povlačite, a samo prikazana razina primjenjuje se pri otpuštanju. Desnom tipkom miša prilagodite teme, čestice i osjećaj povlačenja. Ovaj repo sadrži samostalni split od dsh-think-speed.
+Dodaje slajder za djelovanje razmišljanja u stilu Codex u meniju modela DeepSeek Harness. Boje, zvijezde i prikazani nivo slijede kazaljku dok je pritisnuti, a samo prikazani nivo se primjenjuje pri izlasku. Desno-klik za prilagođavanje tema, čestica i osjećaja pomicanja. Ovaj repozitorij sadrži samostalni dio iz dsh-think-speed.
 
 ## Označenja
 
-- Položaj, boja, čestice i razina pregleda ažuriraju se zajedno tijekom povlačenja; počinje samo pri otpuštanju, s povratom ako se pokret otkaže
-- Kada je odabrano Automatski, povlačenje je samo dekorativno i nikada ne poništava Automatski dostavljen modelom; odabir betonske razine vraća ručnu kontrolu
-- 4 osjećaja povlačenja (brzo/čisto/puno/glatko snimanje), 3 gradijenta boja, 4 oblika čestica i 4 efekta koja se mogu složiti
-- Dostupna tipkovnica (strelice, Home/End); Postavke desnog klika primjenjuju se trenutno i ostaju u trenutnom klijentu
+- Posisija, boja, čestice i prikazani nivo se ažuriraju zajedno dok je pritisnut; ažuriranje se vrši samo pri izlasku, s povratkom ako se gesto prekinuo
+- Ako je odabran Automatski, pomicanje je samo vizuelno i nikad ne mijenja automatski nivo koji je dostupan modelom; odabir konkretnog nivoa vraća ručni kontrolu
+- 4 osjećaja pomicanja (brzo/cijeli/potpun/široki snop), 3 bojne gradijente, 4 oblika čestica i 4 skladištena efekta
+- Dostupno preko ključnice (strelice, Home/End); postavke s desno-klikom se odmah primjenjuju i održavaju u trenutnom korisniku
 
 ## Brz početak
 
-DSH Desktop: Postavke → Dodaci → Dodaj dodatak, unesite `dsh-codex-effort-slider`, zatim potpuno zatvorite i ponovno otvorite DSH.
-Windows ZIP: izvucite ZIP izdanja u trajnu mapu, pokrenite `install.cmd`, zatim ponovno otvorite DSH.
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; testovi: `npm test` (čvor 22+).
-Desnom tipkom miša kliknite klizač za postavke; dugi pritisak na dodir ili Shift+F10 s fokusom tipkovnice također radi.
+DSH Desktop: Postavke → Plugini → Dodaj plugin, unesite `dsh-codex-effort-slider`, zatvori potpuno i ponovo otvori DSH.
+Windows ZIP: izvučite izdanje ZIP u trajnu mapu, pokrenite `install.cmd`, zatim ponovno otvori DSH.
+CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; testiranja: `npm test` (Node.js 22+).
+Desetite kliknite na slajder za postavke; dugmalo pritisnite na dodir ili Shift+F10 s fokusom na tastaturi također funkcioniše.
 
 ## Zahtjevi
 
-DeepSeek Harness (Desktop ili neki drugi profil) s modelom koji podržava napore rasuđivanja; Node.js 22+ za razvoj.
+DeepSeek Harness (stolac ili druga profil) sa modelom koji podržava razmišljanje; Node.js 22+ za razvoj.
 
 ## Unimka
 
-- Potpuno zatvorite i ponovno otvorite DSH nakon instalacije; klizač se pojavljuje ispod modela koji podržavaju pokušaj razmišljanja.
-- Ovo spremište je fork/samostalni split Microqian2th/dsh-codex-effort-slider (MIT).
+- Potpuno izuzmite i ponovno otvorite DSH nakon instalacije; slajder se pojavljuje ispod modela koji podržava razmišljanje.
+- Ovaj repozitorij je fork / odvojena verzija Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Licencje i krediti
 
-[MIT](../../../LICENSE); uzvodno Microqian2th/dsh-codex-effort-slider također je MIT, pogledajte CONTRIBUTORS.md.
+[MIT](../../../LICENSE); izvorni Microqian2th/dsh-codex-effort-slider također ima MIT, pogledajte CONTRIBUTORS.md.
 
 ---
 
