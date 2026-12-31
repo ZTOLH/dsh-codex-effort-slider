@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Sandale ya kosala makasi mpo na kokanisa (na ndenge ya codex)
+# DSH Reasoning Effort Slider (Codex-style standalone)
 
-Lisalisi ya kokoma na ndenge ya Codex ekomi na menu ya ba modèles ya DeepSeek Harness. Ba coloris, poussière et star et niveau oyo emonisami liboso elandaka bouton wana ozali kobenda, mpe bobele niveau oyo elakisami nde esalelami ntango obimisi yango.
+Azali kobakisa codex-style ya raisonnement effort slider na menu ya modèle DeepSeek Harness. Ba couleurs, poussière d'étoiles mpe niveau prévisualisé ezali kolanda bouton wana ozali kobenda, mpe kaka niveau oyo elakisami nde ekosalelama na libération.
 
 ## Bizaleli
 
-- Ndimbola, langi, biteni ya particule mpe niveau ya avant-premiere elongo na tango ya kobenda; esimbami kaka na ntango ya libido, na kozonga nsima soki ekomi te
-- Ntango moto aponi motuka, kokenda ezali kaka mpo na kobongisa mpe ekoboya te motuka oyo etyami na modɛlɛ; kopona esika ya malamu ezongisaka lisusu kotambwisa yango na mabɔkɔ
-- 4 sens ya kobenda (epeli/epɛtoli/ekɔti mobimba/ezali pete), 3 ba gradients ya langi, 4 forme ya biteni mpe 4 effects stackable
-- Kilo ya ordinatɛrɛ oyo ezali na likoki ya kokɔta (bansinga, Home/End); bapoti ya kokoma na lobɔkɔ ya mobali ekotinda mbala moko mpe ekotikala kaka na kati ya client ya sika
+- Position, couleur, ba particules na niveau ya prévisualisation ekomi sika nzela moko ntango ozali ko traîner; kaka soki otiki yango, na rollback soki geste esuki
+- Ntango Auto eponami, kobenda ezali kaka mpo na kokembisa mpe ekoleka te oyo elakisami na modèle ya Auto; kopona niveau ya béton ezongisaka contrôle manuel
+- 4 emonani ete ezali kopusa (mbala moko/mpɛmbɛ/motindo mobimba/esengeli), ba gradients ya langi 3, balolenge ya biteni-biteni 4, mpe ba effets oyo ekoki kobakisama
+- Keyboard accessible (ba flèches, Home/End); ba réglages ya clic droit ekosalelama mbala moko mpe ekotikala na client ya sika
 
 ## Kobanda mbangu
 
-DSH Desktop: Settings → Plugins → Add Plugin, kota `dsh-codex-effort-slider`, na sima tika yango mobimba mpe fungola lisusu DSH.
-Windows ZIP: longolá ZIP oyo ebimi na folda moko ya libela, lancé `install.cmd`, mpe kangolá lisusu DSH.
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; ba essais: `npm test` (Node 22+).
-Na loboko ya mobali, tyá na slider mpo na kozwa ba paramètres; long press touch to Shift+F10 na keyboard focus esalaka mpe.
+DSH Desktop: Settings → Plugins → Add Plugin, koma `dsh-codex-effort-slider`, na sima kobima mobimba mpe kofungola lisusu DSH.
+Windows ZIP: kolongola ZIP ya libération na folder moko ya libela, kosala `install.cmd`, mpe kofungola lisusu DSH.
+CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; baekzame: `npm test` (Node 22+).
+Fungola na loboko ya mobali na slider mpo na ba paramètres; kofina ntango molayi likolo ya touche to Shift+F10 na focus ya clavier mpe esalaka.
 
 ## Masɛngami
 
-DeepSeek Harness (Desktop to profile mosusu) na modèle oyo ezali kopesa lisungi mpo na kokanisa; Node.js 22+ mpo na kobimisa yango.
+DeepSeek Harness (Desktop to profil mosusu) na modele oyo esungaka misala ya kokanisa; Node.js 22+ mpo na bokóli.
 
 ## Ba notes
 
-- Kobima mpe kofungola lisusu DSH nsima ya kotya yango; motambwisi-mpunda emonanaka na nse ya ba modele oyo ezali kopesa mabɔkɔ na mayele ya kokanisa.
-- Esika oyo ya kobomba mikanda ezali na bokabwani moko (fork/standalone split) ya Microqian2th/dsh-codex-effort-slider (MIT).
+- Botika DSH mobimba mpe bofungola yango lisusu sima ya kotia yango; slider emonani na nse ya ba modèles oyo esungaka makasi ya kokanisa.
+- Esika oyo ya kobomba biloko ezali na biteni mibale ya Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Licence & Credits
 
-[MIT](../../../LICENSE); na likoló ya Microqian2th/dsh-codex-effort-slider ezali mpe MIT, tala CONTRIBUTORS.md.
+[MIT](../../../LICENSE); Microqian2th/dsh-codex-effort-slider ezali mpe MIT, talá CONTRIBUTORS.md.
 
 ---
 
