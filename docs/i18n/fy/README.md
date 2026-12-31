@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# DSH Reeksing Effort Slider (Codex-stil standalone)
+# DSH Reasoning Effort Slider (Codex-styl selsstannich) Name
 
-Voeg ‘n Codex-stil reeksing effort slider toe in de DeepSeek Harness model menu. Kleuren, stardust en de voorbeeldniveau volgje de knop wiede je trekt, en sjeuwe de weergegeven niveau op de uitvoering. Recht-klik om thema’s, deeltjes en trekgevoel te personaliseren. Deze repo houde ‘t standalone deel vaan dsh-think-speed.
+Foeget in Codex- styl redenearring ynspannings slider ta oan it DeepSeek Harness modelmenu. Kleuren, stjerrestof en de foarbyldnivo folgje de knop as jo slepe, en allinne it sjen litten nivo wurdt tapast by loslitten. Rjochtsklikke om tema' s, dieltsjes en sleepgefoel oan te passen. Dizze repository befettet de standalone split fan dsh- think- speed.
 
 ## Funksjes
 
-- Positie, kleur, deeltjes en voorbeeldniveau updatere gezamenlijk wiede je trekt; sjeuwe sjeuwe op de uitvoering, met terugkeer as de beweging geannuleerd is.
-- Wiede ‘Auto’ is geselecteerd, is trekken sjerlje en oonderdriek de model-gegeven ‘Auto’; de keuze vaan ‘n konkrete niveau herstel ‘t manuele controle.
-- 4 trekgevoel (snel/leeg/vol/soepele snap), 3-kleurige gradaties, 4 deeltjesvormen en 4 stapbare effecten
-- Toeganklik op ‘t toetsenbord (punt, Home/End); rechtklik instellingen werke oonder ‘t moment en blijve in ‘t huidige client.
+- Posysje, kleur, dieltsjes en foarbyldnivo wurde tegearre bywurke ûnder it slepen; allinne fêststeld as loslitten wurdt, mei weromsetten at it stjoeringsteken annulearre is
+- As Auto selektearre is, dan wurdt allinnich dekoratyf slepen en wurdt it model- oanbeane Auto nea oerskreaun; as in konkrete nivo keazen wurdt, komt de hânmjittige kontrôle werom
+- 4 slepe-gefoelens (flink/opskjinne/fol/glêd knippe), 3 kleurferrin, 4 dieltsjefoarmen en 4 stapelbere effekten
+- Toetseboerd tagonklik (pylken, Home/End); rjochter mûsklikke ynstellings wurde direkt tapast en bliuwt bestean yn de aktive kliïnt
 
 ## Snelstart
 
-DSH Desktop: Instellingen → Plugins → Plugin toevoegen, voer `dsh-codex-effort-slider` in, dan sluit DSH volledig af en start opnieuw op.
-Windows ZIP: Trek de release ZIP uit in ‘n permanente map, start `install.cmd`, dan start DSH opnieuw.
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; tests: `npm test` (Node 22+).
-Klikk op de slider foar instellingen; langdruk op touch of Shift+F10 mei keyboardfocus werke ook.
+De stêd leit oan de rivier de Oder, en is it sintrum fan 'e Dútske dielsteat Beieren.
+Windows ZIP: pak de release-ZIP út nei in permanente map, stjoer it programma `install.cmd` út en iepenje DSH opnij.
+De stêd hat sa'n 1.200 ynwenners (31 desimber 2014).
+Rjochtsklik op de slider foar ynstellings; lang drukken by oanreitsje of Shift+F10 mei toetseboerdfokus wurket ek.
 
 ## Fersiken
 
-DeepSeek Harness (Desktop of ‘n oonderwier profile) mei ‘n model wat reekens inzichte steunt; Node.js 22+ foar ontwikkeling.
+De stêd hat in eigen universiteit (Universidad de la Ciudad de México) en is it sintrum fan 'e ekonomy.
 
 ## Notysje
 
-- Gehele quit en opneem DSH naan installatie; de slider is zjèr in de modellen die reekens inzichte steun.
-- Dizze repository is ‘n fork / standalone splijt vaan Microqian2th/dsh-codex-effort-slider (MIT).
+- DSH folslein ôfslute en opnij iepenje nei de ynstallaasje; de slider ferskynt ûnder modellen dy't redenearjende besykjen stypje.
+- De stêd is in sintrum fan 'e produksje en ferwurking fan koalstofdiokside (CO2).
 
 ## Lisinsje en tankbewiis
 
-[MIT](../../../LICENSE); de upstream Microqian2th/dsh-codex-effort-slider is oonder MIT, zien CONTRIBUTORS.md.
+[MIT](../../../LICENSE); de opstream Microqian2th/dsh-codex-effort-slider is ek fan MIT, sjoch CONTRIBUTORS.md.
 
 ---
 
