@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Desliador d'esfòrç de rasonament DSH (independent a l'estil del còdix)
+# DSH Reasoning Effort Slider (coma dins lo Codex)
 
-Aumenta un deslizador d'esfòrç de racionament al estil Codex al menú del modèl DeepSeek Harness. Las colors, la polvera estelara e lo nivèl preview seguisson lo boton quand se tira, e solament lo nivèl mostrat es aplicat en liberant. Clicatz amb la dreta per personalizar los tèmas, las particulas e la sensacion de arrassa. Aqueste repo mantén la separacion autonòma de dsh-think-speed.
+Ajusta un corredor d'esfòrç de rasonament al biais del Codex dins lo menú del modèl DeepSeek Harness. Las colors, la polvera estelar e lo nivèl previsat seguisson lo boton mentre que trassatz, e sonque lo nivèl mostrat es aplicat a l'enregistrament. Clic drech per personalizar los tèmas, las particulas e la sensacion de trassa.
 
 ## Caracteristicas
 
-- La posicion, la color, las particulas e lo nivèl d'aperçu actualizats ensemble pendent lo trach; se realizèron solament al liberament, amb un ròtle en retorn se lo gest es annulat
-- Quand Auto es seleccionat, arrèsta es solament decorativa e mai sovent superada per lo modèl-provesit Auto; causir un nivèl de beton restaura lo contraròtle manual
-- 4 sensacions de traccion (rapida/purifica/plena/slicada), 3 gradients de colors, 4 formas de particulas e 4 efèctes empachables
-- Claviatura accessibla (arrows, Home/End); las configuracions de clic drech s'aplicavan instantaneament e persistisson dins lo client actual
+- Posicion, color, particulas e nivèl d'aperitiu son actualizats ensems pendent lo trencament; solament comprometut al moment de la liberacion, amb revirada se lo gèst es anullat
+- Quand Auto es seleccionat, lo trencament es decoratiu e mai sovròtla l'Auto provesit pel modèl; causir un nivèl de beton torna al contraròtle manual
+- 4 sens de traccion (rapid/clean/full/smooth snap), 3 gradients de colors, 4 formas de particulas e 4 efièchs apilables
+- Lo teclat accessible (flèchas, Home/End); los ajustes del clic drech s'aplican instantanèament e demoran dins lo client actual
 
 ## Començament rapid
 
-DSH Desktop: Ajustaments → Plugins → Ajustar Plugin, inserir `dsh-codex-effort-slider`, puèi quitar e tornar obrir DSH.
-Windows ZIP: extrachètz lo ZIP de liberar dins un carregador permanent, executatz `install.cmd`, puèi tornaretz obrir DSH.
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; provesiments: `npm test` (nòde 22+).
-Clicatz a drecha sul slider per las configuracions; pressionar longament sus la tòca o Shift+F10 amb accent de teclado tanben fonciona.
+DSH Desktop: Settings → Plugins → Add Plugin, inserissètz `dsh-codex-effort-slider`, puèi quitament e tornatz dobrir DSH.
+Windows ZIP: extraire lo ZIP de la version a un cartilh permanent, executar `install.cmd`, puèi tornar dobrir DSH.
+CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; tèst: `npm test` (nòde 22+).
+Clic drech sul rodet per los ajustes; pression longa sus tòca o Shift+F10 amb teclat de foc fonciona tanben.
 
 ## Requèstas
 
-DeepSeek Harness (Desktop o un autre perfil) amb un modèl que sosten los esfòrces de racionalizacion; Node.js 22+ per lo desvolopament.
+DeepSeek Harness (Desktop o un autre perfil) amb un modèl que sosten los esfòrces de rasonament; Node.js 22+ pel desvolopament.
 
 ## Notas
 
-- Totalament descartar e tornar obrir DSH après l'installacion; lo slider apareis jos los modèls que sostenon l'esfòrç de racionalizacion.
-- Aqueste repositòri es una division forca / autonòma de Microqian2th/dsh-codex-effort-slider (MIT).
+- Quitatz e tornatz dobrir DSH après l'installacion; lo corredor apareis jos los modèls que sostenon l'esfòrç de rasonament.
+- Aqueste repertòri es un forquet / separada de Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Licéncia e credits
 
-[MIT](../../../LICENSE); en amont del Microqian2th/dsh-codex-effort-slider es tanben MIT, veire CONTRIBUTORS.md.
+[MIT](../../../LICENSE); en amont Microqian2th/dsh-codex-effort-slider es tanben MIT, veire CONTRIBUTORS.md.
 
 ---
 
