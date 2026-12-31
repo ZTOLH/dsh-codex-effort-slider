@@ -2,21 +2,21 @@
 
 # DSH Reasoning Effort Slider (ekya codex-style eky'enjawulo)
 
-Ayongerako akawayiro ak'engeri ya Codex mu ndagiriro y'empisa ku DeepSeek Harness model menu. Langi, enfuufu y'emmunyeenye n'omutindo ogulabiddwa mu maaso giddako ekikondo nga bw'osika, era omutindo gwokka ogulabiddwako gwe gukolerwako ng'oteekebwawo. Kkakkkanya ku ddyo okusobola okukyusa emboozi, obutundutundu n'okuwulira okw'okusika. Ekiwandiiko kino kiyimirizawo okwawukana okuva ku dsh-think-speed.
+Engoye ey'ekika kya Codex eyongera ku ssukaali w'okulowooza mu DeepSeek Harness. Langi, enfuufu y'emmunyeenye n'omutendera gw'ebiragiddwa bigoberera ekikondo nga bw'osindika, era omutendera ogulabiddwako gokka gwe gukolerwako ng'oguggya. Kkakkakanya ku ddyo okusobola okukyusa emboozi, obutundutundu n'engeri gy'owuliramu.
 
 ## Ebintu
 
-- Ekifo, langi, obutundutundu n'omutendera gw'okulaba mu maaso bikyusibwa wamu ng'osindika; byokka ebikwatiddwa nga bifulumiziddwa, n'okudda emabega singa akabonero kaggibwako
-- Bw'osalawo Auto, okuwalula kuba kwekusiiga kyokka era tekukoma ku mutindo gwa Auto; okulondawo omutindo gw'ekikondo kizzaawo obufuzi bw'omukono
-- 4 drag feels (fast/clean/full/smooth snap), 3-color gradients, 4 particle shapes and 4 stackable effects
-- Ekipande ekisobola okuvvuunulwa (obusaale, Home/End); entegeka z'okukubako omukono ogwa ddyo zikozesebwa amangu ddala era zibeera mu kkalaanti eyaliwo
+- Ekifo, langi, obutundutundu n'omutendera gw'okulaba mu maaso bikyusibwa wamu nga bisengekebwa; byokka ebikwatiddwa ku kusumulula, n'okudda emabega singa akabonero kaggibwako
+- Bwe Auto alondebwa, okusika kuba kwa kwekongoletsa kwokka era tekusuulirira ku Auto eyaweebwa mu kifaananyi; okulondawo omutindo gw'ekikomo kuddawo okufuga omukono
+- 4 drag feels (fast/clean/full/smooth snap), 3-color gradients, 4 particle shapes and 4 stackable effects (Okwagala okukwata amangu/okulongoosa/okusaala obulungi), 3 colour gradients, ebitundu by'ennyingo 4 n'ebikolwa 4 ebiyinza okukolebwa
+- Ekikoola kiyingirwamu (obusaale, Home/End); entegeka z'okukubako n'omuggo ogwa ddyo zikolerawo amangu ago era zibeera mu kkalaanti eyaliwo
 
 ## Okutandika Amangu
 
-DSH Desktop: Settings → Plugins → Add Plugin, yingiza `dsh-codex-effort-slider`, olwo oggyemu ddala era oddemu okuggulawo DSH.
-Windows ZIP: ggyamu ZIP ey'okufulumya mu fayiro ya lubeerera, tandikawo `install.cmd`, oluvannyuma ogule DSH.
+DSH Desktop: Settings → Plugins → Add Plugin, yingiza `dsh-codex-effort-slider`, oluvannyuma oggyemu ddala era oddemu okuggulawo DSH.
+Windows ZIP: ggyamu ZIP ey'okufulumya mu foodiyo eya bulijjo, ddira `install.cmd`, oluvannyuma ogule DSH.
 CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; ebigezo: `npm test` (Node 22+).
-Okukwata ku ddyo mu slider okusobola okuteekawo; okukwata okumala ebbanga oba Shift+F10 nga essira liri ku keyboard nakyo kikola.
+Kikka ku ddyo mu slider okusobola okuteekawo; okukwata oba Shift+F10 nga essira liri ku keyboard nakyo kikola.
 
 ## Ebisaanyizo
 
@@ -25,7 +25,7 @@ DeepSeek Harness (Desktop oba profaili endala) n'omuze oguyamba okuteesa; Node.j
 ## Ebimu ku byo
 
 - Fully quit and reopen DSH after installation; the slider appears under models that support reasoning effort.
-- Ekiwandiiko kino ky'ekika kya Microqian2th/dsh-codex-effort-slider (MIT).
+- Ekifo kino kyawufu / kyekimu ku Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## License & Credits
 
