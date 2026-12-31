@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# DSH Reasoning Effort Slider (e e ikemetseng ya go dirisa mokgwa wa Codex)
+# DSH Reasoning Effort Slider (Codex-style standalone)
 
-O oketsa slide ya go akanya ka mokgwa wa Codex mo menu ya mofuta wa DeepSeek Harness. Mebala, lerole la dinaledi le maemo a a bontshitsweng a latela konopo fa o ntse o goga, mme ke maemo fela a a bontshiwang a a dirisiwang fa o golola. Tlanya ka letsogo la moja go dira gore ditlhogo, dikarolwana le maikutlo a go goga di nne tsa gago.
+E oketsa ka Codex-style reasoning effort slider go DeepSeek Harness model menu. Mebala, stardust le previewed level di sala morago konopo fa o ntse o goga, mme ke fela level e e bontshitsweng e e dirisiwang fa e gololwa. Tobetsa kwa mojeng go fetola themes, particles le drag feel. This repo holds the standalone split from dsh-think-speed
 
 ## Dikarolo
 
-- Go nna le seabe mo go direng gore go nne le thulaganyo e e siameng ya go tsamaisa dilo ka tsela e e tshwanetseng;
-- Fa go tlhophiwa Auto, go goga ke selo sa go kgabisetsa fela mme ga go ise go ke go fetoge Auto e e neetsweng ke modelo; fa o tlhopha maemo a a tlhomameng o tla kgona go laola ka seatla
-- 4 go kgweetsa (go potlaka/go phepafatsa/go tlala/go nna boreledi), mebala e meraro, dibopego tse 4 tsa dikarolwana le ditlamorago tse 4 tse di ka tshwaraganang
-- Go ka bonwa ditsenyeledi (di-arrows, Home/End); go tobetsa ka fa molemeng go dira gore di nne teng ka bonako mme di sa ntse di le gone mo motlhanking wa jaanong
+- Boemo, mmala, dikarolwana le maemo a ponelopele di ntšhwafadiwa mmogo fa o ntse o goga; fela go itlama ka kgololo, ka go busetsa morago fa letsogo le phimotswe
+- Fa Auto e tlhophilwe, go goga ke ga mokgabiso fela mme ga go ke go tlola Auto e e tlametsweng ke mmotlolo; go tlhopha maemo a konkoreite go busetsa taolo ya seatla
+- 4 kgweetsa ikutlwe (ka bonako/phepa/tletse/smooth snap), 3-mala gradients, 4 phatsa dibopego le 4 stackable diphelelo
+- Khiboto e kgona go fitlhelelwa (metsu, Home/End); di-setting tsa right-click di dira ka gangwe fela mme di nnela ruri mo modirising wa jaanong
 
 ## Simolola ka Bonako
 
-DSH Desktop: Settings → Plugins → Add Plugin, tsenya `dsh-codex-effort-slider`, go tswa foo o tlogele gotlhelele mme o bule DSH gape.
-Windows ZIP: ntsha ZIP ya go gololwa mo foldareng e e nnelang ruri, tsamaisa `install.cmd`, mme o bule DSH gape.
+DSH Desktop: Settings → Plugins → Add Plugin, tsenya `dsh-codex-effort-slider`, o tswa ka botlalo mme o bule gape DSH.
+Windows ZIP: ntsha ZIP ya kgatiso go e tsenya mo foloding ya leruri, tsamaisa `install.cmd`, mme o bule gape DSH.
 CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; diteko: `npm test` (Node 22+).
-Tobetsa ka fa mojeng mo slideshow go bona di-setting; tobetsa touch kgotsa Shift+F10 e e nang le keyboard focus gape e a bereka.
+Tobetsa ka fa mojeng mo sedirisiweng sa go tsenya diseting; tobetsa thata fa o ama kgotsa Shift+F10 fa o tlhoma mogopolo mo sekwalelong se segolo sa keyboard le gone go a bereka.
 
 ## Ditlhokego
 
-Go Batla go go Boteng (Desktop kgotsa porofilo e nngwe) ka mokgwa o o tshegetsang maiteko a go akanya; Node.js 22+ ya tlhabololo.
+DeepSeek Harness (Desktop kgotsa porofilo e nngwe) ka mokgwa o o tshegetsang maiteko a go akanya; Node.js 22+ ya tlhabololo.
 
 ## Dintlha
 
-- Tlogela gotlhelele go dirisa DSH le go e bula gape morago ga fa o sena go e tsenya; slide e bonala mo diseleng tse di tshegetsang maiteko a go akanya.
-- Lefelo leno la polokelo ke segopotso sa Microqian2th/dsh-codex-effort-slider (MIT).
+- Tlogela DSH ka botlalo mme o e bule gape morago ga go e tsenya; sekgomaretsi se tlhagelela fa tlase ga dimotlelara tse di tshegetsang maiteko a go akanya.
+- Polokelo e ke foroko / kgaogano ya Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Laesense & Dikadimo
 
-[MIT](../../../LICENSE); go ya kwa godimo ga Microqian2th/dsh-codex-effort-slider le yone ke MIT, bona CONTRIBUTORS.md.
+[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider le yone ke MIT, bona CONTRIBUTORS.md.
 
 ---
 

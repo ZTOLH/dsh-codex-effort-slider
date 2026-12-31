@@ -2,34 +2,34 @@
 
 # DSH Reasoning Effort Slider (Codex-style standalone)
 
-Wedzera Codex-style kufunga nesimba slider kuna DeepSeek Harness muenzaniso menyu. mavara, nyeredzi guruva uye previewed pamwero kutevera bhatani sezvo iwe kudhonza, uye chete yakaratidzwa pamwero anoshandiswa pakusunungurwa. Right tinya customizing themes, zvidimbu uye kudhonza kunzwa. repo ichi anochengeta standalone kuparadzaniswa kubva dsh-kufunga-nokukurumidza.
+Wedzera Codex-maitiro kufunga nesimba slider kuti DeepSeek Harness womuenzaniso Muterere. Colors, stardust uye previewed pamwero kutevera mubato sezvo iwe kudhonza, uye chete akaratidza pamwero rinoshandisirwa pakusunungurwa. Right tinya kuti gadzirisa misoro, nezvimedu uye kudhonza vanonzwa. repo ichi akabata Standalone paradzanisa kubva dsh-kufunga-nokukurumidza.
 
 ## Zvinhu
 
-- Nzvimbo, ruvara, zvidimbu uye preview level update pamwe chete panguva yekudhonza; yakagadzwa chete pakusunungurwa, nekudzokorora kana chiratidzo chakabviswa
-- Kana Auto yasarudzwa, kudhonza kunongova kwekushongedza chete uye hakumboperi iyo yakapiwa nemhando yeAuto; kusarudza nhanho yekongiri kunodzorera kudzora kwemaoko
-- 4 kutsemuka kunzwa (kukurumidza / yakachena / yakazara / kumeso snap), 3-mavara gradients, 4 zvakapetwa uye 4 stackable effects
-- Keyboard inowanika (miseve, Home/End); kurudyi-tinya marongero anoshanda pakarepo uye kuramba ari kuitika mutengi
+- Position, ruvara, nezvimedu uye pfupiso pamwero update pamwe chete apo kudhonza; chete vakazvipira pamusoro kusunungura, pamwe rollback kana chiratidzo iri akadzima
+- Apo Auto anosarudzwa, vanokwevera ndiyo yokushongedza chete uye haamboregi pamusoro muenzaniso-anopiwa Auto; kusarudza kongiri pamwero anodzorera Chinyorwa kuzvidzora
+- 4 kudhonza anonzwa (kukurumidza / yakachena / zvizere / kumeso snap), 3-ruvara gradients, 4 PARTICIPLE zvitarisiko uye 4 stackable migumisiro
+- Keyboard inowanikwa (miseve, Home/End); kurudyi-click marongero anoshanda pakarepo uye anoramba ari mutengi aripo
 
 ## Kutanga Nokukurumidza
 
-DSH Desktop: Settings → Plugins → Add Plugin, kupinda `dsh-codex-effort-slider`, ipapo kurega zvachose uye kuvhurazve DSH.
-Windows ZIP: tora kuburitswa kweZIP kune yakasimba faira, kumhanya `install.cmd`, wobva wavhurazve DSH.
+DSH Desktop: Zvirongwa → Plugins → Wedzera Plugin, pinda `dsh-codex-effort-slider`, wobva wabuda zvachose wozarurazve DSH.
+Windows ZIP: bvisa ZIP yekusunungurwa kuenda kufolda isingaperi, mhanya `install.cmd`, wobva wavhurazve DSH.
 CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; bvunzo: `npm test` (Node 22+).
-Right-tinya ari slider nokuda Settings; Long-press pamusoro touch kana Shift+F10 pamwe kiibhodhi pfungwa anoshandawo.
+Dzvanya kurudyi pane chinotsvedza kuti uone zvigadziriswe; kudzvanya kwenguva refu pakubata kana Shift+F10 nekutarisa kwekhibhodi kunoshandawo.
 
 ## Zvinodikanwa
 
-DeepSeek Harness (Desktop kana imwe mbiri) ine modhi inotsigira kufunga kwekuedza; Node.js 22+ yekusimudzira.
+DeepSeek Harness (Desktop kana chimwe chimiro) nemuenzaniso unotsigira kufunga kwekuedza; Node.js 22+ yekusimudzira.
 
 ## Mashoko
 
-- Kurega zvachose uye kuvhurazve DSH mushure mekuiswa; iyo slider inoonekwa pasi pemamodeli anotsigira kufunga kwekuedza.
-- Izvi repository ari fork / standalone kupatsanurwa Microqian2th/dsh-codex-kuedza-slider (MIT).
+- Zvizere kurega uye kuzarurazve DSH pashure kugadzwa; chinotsvedza rinowanika pasi mienzaniso kuti kutsigira kufunga nesimba.
+- Iyi nzvimbo yekuchengetera ndeyefork / yakazvimiririra kupatsanurwa kweMicroqian2th/dsh-codex-effort-slider (MIT).
 
 ## Zviremera & Credits
 
-[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-kuedza-slide iriwo MIT, ona CONTRIBUTORS.md.
+[MIT](../../../LICENSE); kumusoro Microqian2th/dsh-codex-effort-slider zvakare MIT, ona CONTRIBUTORS.md.
 
 ---
 

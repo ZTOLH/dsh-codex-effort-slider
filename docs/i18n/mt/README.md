@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# DSH Reasoning Effort Slider (mod indipendenti tal-Kodex)
+# DSH Reasoning Effort Slider (Codex-style standalone)
 
-Żid slider ta 'motivazzjoni tal-isforzi tal-istil Codex għall-menu tal-mudell DeepSeek Harness. Il-kuluri, it-trab tal-istaġun u l-livell preview isegwu l-buttuna hekk kif tirrabgħu, u biss il-livell muri jiġi applikat meta titrilaxxa. Ikklikkja fuq id-dritt biex tikkustomizza t-temati, il-partiċelli u s-sens tat-trakk. Dan ir-repo jżomm is-sparta indipendenti mill-veloċità tad-dsh-ħsieb.
+Jkun il-karri Codex-style reasoning effort slider fil-menu tal-DeepSeek Harness model. Il-kolori, il-stardust u il-level prezentat jikbru b’kabbar, u l-level li jirriħa jkunu jkunu fil-karri. Jekk jkun kien kliq, jkunu jkunu il-them, il-particles u il-feel tal-drag. Il-repo jkun il-karri standalone li jkunu jkunu minn dsh-think-speed.
 
 ## Karatteristiċi
 
-- Il-pożizzjoni, il-kulur, il-partiċelli u l-livell ta' previżjoni jiġu aġġornati flimkien waqt it-traċċar; ikkompletati biss meta jitneħħew, b'rollback jekk il-ġest jiġi annullat
-- Meta Auto huwa magħżul, it-traċċar huwa dekorattiv biss u qatt ma jneħħi l-Auto provdut mill-mudell; li jagħżel livell konkretu jirrestawra kontroll manwali
-- 4 sensaturi ta' trażżin (rapidu/naddfu/full/smooth snap), gradienti ta' 3 kuluri, 4 forom tal-partiċelli u 4 effetti stackable
-- Klawżatur aċċessibbli (arrows, Home/End); impostazzjonijiet ta' tikklikk tad-dritt japplikaw istantanejament u jibqgħu fil-klient attwali
+- Il-posizzjoni, il-kolor, il-particles u il-level prezentat jikbru b’kabbar; jkunu jkunu jkunu fil-karri, u jkunu jkunu jkunu jkunu jekk il-gesture jkunu jkunu.
+- Jekk “Auto” jkunu jkunu, il-drag jkunu jkunu b’kabbar u jkunu jkunu jkunu jkunu il-Auto li jkunu jkunu fil-model; il-karri ta’ level konkret jkunu jkunu il-karri tal-karri.
+- 4 drag feels (fast/clean/full/smooth snap), 3-color gradients, 4 particle shapes u 4 stackable effects
+- Jkunu jkunu fil-karri (arrows, Home/End); il-settins ta’ right-click jkunu jkunu fil-karri u jkunu jkunu fil-karri tal-karri.
 
 ## Bidu malajr
 
-DSH Desktop: Settings → Plugins → Add Plugin, iddaħħal `dsh-codex-effort-slider`, imbagħad jitlaq kompletament u jerġa' jinfetaħ DSH.
-Windows ZIP: estratta l-ħruġ ZIP għal folda permanenti, tmexxi `install.cmd`, imbagħad irriftaħ DSH.
-L-Iċ-ĊNG: `dsh plugin --profile tui add dsh-codex-effort-slider`; testijiet: `npm test` (Nodu 22+).
-Ikklikkja fuq is-slider għal settings; ikklikkja twila fuq it-tgħallem jew Shift+F10 bil-punt ta 'tbassir jaħdem ukoll.
+DSH Desktop: Settings → Plugins → Add Plugin, enter `dsh-codex-effort-slider`, then fully quit and reopen DSH.
+Windows ZIP: extract the release ZIP to a permanent folder, run `install.cmd`, then reopen DSH.
+CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; tests: `npm test` (Node 22+).
+Klikk il-kar kollu jekk il-ġewwa tal-kar; il-kar kollu jew Shift+F10 b’fokus tal-kar tajjeb.
 
 ## Rekwiżiti
 
-DeepSeek Harness (Desktop jew profil ieħor) b'mudell li jappoġġja l-isforzi ta' raġunament; Node.js 22+ għall-iżvilupp.
+DeepSeek Harness (Desktop jew profił all-ħajt) bil-modell li jgħid il-ġieħ tal-ħaġġ; Node.js 22+ għal ġieħ.
 
 ## Noti
 
-- Tneħħi u tiftaħ mill-ġdid DSH għal kollox wara l-installazzjoni; il-slider jidher taħt mudelli li jappoġġjaw sforz ta' raġunament.
-- Dan ir-repożitorju huwa diviżjoni fork / standalone ta ' Microqian2th/dsh-codex-effort-slider (MIT).
+- Qiegħu kollu u b’kunu DSH; il-ġewwa jikbru fil-kar tal-modelli li jgħid il-ġieħ tal-ħaġġ.
+- Il-karriżi jew ħajt tal-ħajt tal-Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Il-liċenzja u l-krediti
 
-[MIT](../../../LICENSE); il-maltempja Microqian2th/dsh-codex-effort-slider huwa wkoll MIT, ara CONTRIBUTORS.md.
+[MIT](../../../LICENSE); il-karriżi tal-Microqian2th/dsh-codex-effort-slider li jkunu il-karriżi għal ħajt, jkunu MIT, jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu jkunu j
 
 ---
 

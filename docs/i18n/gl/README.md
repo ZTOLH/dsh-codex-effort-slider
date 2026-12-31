@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Deslizador de esforzo de razonamento DSH (a forma autónoma do Código)
+# Gliso de esforro de razonamento DSH (estilo Codex)
 
-Engade un deslizador de esforzo de razonamento no estilo Codex ao menú do modelo DeepSeek Harness. As cores, a polvo estelar e o nivel previamente seguen o botón mentres arrastra, e só se aplica o nivel mostrado ao lanzar.
+Engade un gliso de esforro de razonamento de estilo Codex no menú do modelo DeepSeek Harness. Os cores, a estrela de areia e o nivel previsualizado actualizan se arrastra o gliso, e só o nivel mostrado se aplica na publicación. Clicando con o botón direito podes personalizar temas, partículas e o sentido do arrastre. Este repositorio contén a versión autónoma extraída de dsh-think-speed.
 
 ## Características
 
-- A actualización da posición, cor, partículas e nivel de vista previa durante o arrastrado; só se realiza na liberación, con retroceso se o gesto é cancelado
-- Cando se selecciona Auto, arrastrar é só decorativo e nunca supera o modelo de Auto; escoller un nivel concreto restaura o control manual
-- 4 sensacións de arrasto (rapido/limpo/pleno/smooth snap), gradientes de 3 cores, 4 formas de partículas e 4 efectos empilháveis
-- Dispoñible de teclado (arrows, Home/End); as configuracións de clic dereito aplican instantáneamente e persisten no cliente actual
+- A posición, cor, partículas e nivel previsualizado actualizan se arrastra; só se comiten na publicación, con rollback se o gesto se cancela.
+- Cando se selecciona "Automático", o arrastre é meramente decorativo e nunca sobrescreve o "Automático" proporcionado polo modelo; a selección dun nivel concreto restablece o control manual.
+- 4 sentidos de arrastre (rápido/limpo/completo/snap suave), 3 gradientes de cor, 4 formas de partículas e 4 efectos acumulables.
+- Acesible mediante teclado (flechas, Home/End); as configuracións obtidas cun clic direito aplican instantáneamente e permanecen no cliente actual.
 
 ## Comezo rápido
 
-DSH Desktop: Configuracións → Plugins → Adición de Plugin, inserir `dsh-codex-effort-slider`, entón deixar completamente e reabrir DSH.
-Windows ZIP: extraer o ZIP de liberación para unha carpeta permanente, executar `install.cmd`, e despois reabrir DSH.
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; probas: `npm test` (nodo 22+).
-Fai clic dereito no deslizador para as configuracións; pulsación longa en toque ou Shift+F10 con teclado foco tamén funciona.
+DSH Desktop: Configuración → Plugins → Engadir Plugin, introduce `dsh-codex-effort-slider`, seguidamente ciña completamente e abre de novo DSH.
+Windows ZIP: extrae o ZIP da versión a un directorio permanente, executa `install.cmd`, e abre de novo DSH.
+CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; probas: `npm test` (Node 22+).
+Clicade con o botón direito no deslizador de configuración; un long press en toque ou Shift+F10 cun foco de teclado tamén funciona.
 
 ## Requisitos
 
-DeepSeek Harness (Desktop ou outro perfil) con un modelo que apoie os esforzos de razoamento; Node.js 22+ para desenvolvemento.
+DeepSeek Harness (escritorio ou outro perfil) con un modelo que ten soporte para esforzos de raciocinio; Node.js 22+ para desenvolvemento.
 
 ## Notas
 
-- Deixar completamente e reabrir DSH despois da instalación; o deslizador aparece baixo modelos que apoian o esforzo de razoamento.
-- Este repositorio é unha división fork / standalone de Microqian2th/dsh-codex-effort-slider (MIT).
+- Ciña completamente e abre de novo o DSH despois da instalación; o deslizador aparece entre os modelos que teñen soporte para esforzos de raciocinio.
+- Este repositorio é un fork / división autónoma de Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Licencias e créditos
 
-[MIT](../../../LICENSE); a montante Microqian2th/dsh-codex-effort-slider é tamén MIT, ver CONTRIBUTORS.md.
+[MIT](../../../LICENSE); o Microqian2th/dsh-codex-effort-slider de orixe tamén é MIT, vea CONTRIBUTORS.md.
 
 ---
 
