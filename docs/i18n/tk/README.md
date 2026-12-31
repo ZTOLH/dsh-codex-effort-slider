@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# DSH pikirlenme çalyşmasy (kodeks üsti bilen aýratyn)
+# DSH Reasoning Effort Slider (Codex-style standalone)
 
-DeepSeek Harness modeli menyusyna Codex ünsüli pikirlenme çalyşma süýji goşýar. Renkler, ýyldyz toz we öňünden seredilen seviyeler çekýänçäňiz düýäniň yzyna düşýär we çykyşda diňe görkezilen derejä eýerilýär. Temalary, bölekleri we sürükleýşi ýaly duýgulary özgerdirmek üçin sag basyň. Bu repo dsh-tüşünje tizliginden aýrylyşmagy saklaýar.
+DeepSeek Harness model menüsine Codex stilinde pikirlenmek üçin bir slaýdary ekleýär. Renkler, ýyldyz tozygy we öňden görilen dereje sürüşirişiňizde tuwulgasyna eýerýär we diňe görkezilen dereje çykarylanda ulanylýar. Temalary, bölekleri we sürüşiriş duýgusyny özelleştirmek üçin sag klik et. Bu repo dsh-think-speed'den aýrylyşan bölümi saklaýar.
 
 ## Öňki aýratynlyklar
 
-- Ýüklenýänçä, ýerleşme, reňk, bölekler we öňünden seretmek derejesini bir ýere geçir; diňe boşatylýan wagty edilýär, eger hereket togtalansa, yzyna dolanmak bilen
-- Auto saýlanlarynda, çekmek diňe dekoratif we hiç haçan modeldäki Auto-y ýok eder; beton düýşüni saýlamak manyly kontrolni gaýdyp getirýär
-- 4 çekilmegiň duýgusy (çawul/saýyl/täzele/süýek çakmak), 3 sany garaş, 4 bölek şekli we 4 ýapynjaly effekt
-- Klaýordaky (oýaklar, Baş/Öň) açylýan; sag klik goýular häzirki klientde gijä galýar
+- Durum, reňk, bölekler we öňbaşa seretme derejesi bir wagtyň özünde yañartylýar; diňe goýberilende baglanar, eger hereket yzda galsa yzalyş bilen
+- Otomatik saýlananda, sürtüş diňe dekoratýordyr we hiç haçan nusga bilen berilýän Otomatikden üstün çykmaýar; konkret düýbi saýlamak el bilen ideme baglaýyşy dikeldýär
+- 4 sürüklenme duýgusy (gyzgyn/ arassa/ doly/ tekiz sap), 3 reňk gradýantlary, 4 bölek şekilleri we 4 üpjün edilýän effektler
+- Klawizator elýeterli (suwlar, Başga/Daglam); sag klik bilen düzümler derrew ulanylýar we häzirki klientde dowam edýär
 
 ## Tizden başlamak
 
-DSH Desktop: Settings → Plugins → Add Plugin, `dsh-codex-effort-slider` gir, soňra doly goýup, DSH-ni ýene aç.
-Windows ZIP: boşatylýan ZIP-i hemişelik galpanyň içine çykaryp, `install.cmd`-i ylgaň we soňra DSH-ni ýene açyň.
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; synalyşlar: `npm test` (Noda 22+).
-Saýlamalar üçin süýrenişde sag bas; manyly ýa-da klaviatordan ünsli Shift+F10 hem hereket edýär.
+DSH Desktop: Settings → Plugins → Add Plugin, enter `dsh-codex-effort-slider`, then fully quit and reopen DSH.
+Windows ZIP: Çykarylýan ZIP-i hemişelik bir haltara çykar, `install.cmd` başla, soňra DSH-y ýene aç.
+CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; synlar: `npm test` (Node 22+).
+Durumlar üçin slaýderi sag klik et; tuşda uzak wagtlyk çap etmek ýa-da klaviaturada fokus bilen Shift+F10 hem işleýär.
 
 ## Çykgytlar
 
-DeepSeek Harness (desktop ýa-da başga profily) pikiriň kömegi bilen; Node.js 22+ -niň ösüşi üçin.
+DeepSeek Harness (Desktop ýa-da başga bir profil) model bilen pikirlenmek çalyşmagy goldaýar; Node.js 22+ öriliş üçin.
 
 ## Ýapyklamalar
 
-- DSH-ni täzeden goýup, montajdan soň ýene aç; seretgiç pikiriň kömegi bilen modeldäki görünýär.
-- Bu depot Microqian2th/dsh-codex-effort-slider (MIT) şarj / aýratyn bölümi.
+- Öndürilensoň DSH-i doly gutar we aç; slaýdder düşündiriş çäresini goldaýan nusgalaryň aşagynda görünýär.
+- Bu depo Microqian2th/dsh-codex-effort-slider (MIT) -iň bir bölegi.
 
 ## Lisans we kreditler
 
-[MIT](../../../LICENSE); üst tarap Microqian2th/dsh-codex-effort-slider hem MIT, CONTRIBUTORS.md serediň.
+[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider hem MIT, CONTRIBUTORS.md seret.
 
 ---
 
