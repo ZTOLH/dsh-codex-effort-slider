@@ -1,31 +1,31 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# DSH Reasoning Effort Slider (Codex-style standalone)
+# Cursor d'esfòrç de rasonament DSH (autonòm d'estil Codex)
 
-Ajusta un corredor d'esfòrç de rasonament al biais del Codex dins lo menú del modèl DeepSeek Harness. Las colors, la polvera estelar e lo nivèl previsat seguisson lo boton a mesura que trassa, e sonque lo nivèl mostrat es aplicat a la sortida. Clic drech per personalizar los tèmas, las particulas e la sensacion de tresa.
+Apond un cursor d'esfòrç de rasonament d'estil Codex al menú del modèl DeepSeek Harness. Las colors, la posca estelada e lo nivèl previsualizat seguisson lo boton del temps que l'arrossegatz, e sonque lo nivèl mostrat es aplicat al moment de la sortida. Clicatz amb lo boton drech per personalizar los tèmas, las particulas e la sensacion d'arrossegament. Aqueste repo ten la division autonòma de dsh-think-speed.
 
 ## Caracteristicas
 
-- La posicion, la color, las particulas e lo nivèl d'aperitiu son actualizats ensems pendent l'arrestatge; s'engatja pas qu'a la liberacion, amb revirada se lo gèst es anullat
-- Quand Auto es seleccionat, lo tresaire es decoratiu e jamai suprimís l'Auto provesit pel modèl; causir un nivèl concret torna al contraròtle manual
-- 4 sensacions de traccion (rapid/clean/full/smooth snap), 3 gradients de colors, 4 formas de particulas e 4 efièchs apilables
-- Lo teclat accessible (flèchas, Home/End); los ajustes del clic drech s'aplican instantanèament e demoran dins lo client actual
+- La posicion, la color, las particulas e lo nivèl d'apercebut se meton ensems del temps que s'arrossega; solament engatjat al moment de la sortida, amb un retorn se lo gèst es anullat
+- Quand Auto es seleccionat, l'arrossegament es sonque decoratiu e substituís pas jamai l'Auto provesit pel modèl; causir un nivèl de beton restablís lo contraròtle manual
+- 4 sensacions d'arrossegament (snap rapid/net/plen/lis), de degradats de 3 colors, 4 formas de particulas e 4 efièches empilables
+- Clavièr accessible (flèchas, Acuèlh/Fin); los paramètres del clic drech s'aplican instantanèament e persistan dins lo client actual
 
 ## Començament rapid
 
-DSH Desktop: Settings → Plugins → Add Plugin, inserissètz `dsh-codex-effort-slider`, puèi quitament e tornatz dobrir DSH.
-Windows ZIP: extraire lo ZIP de desliurança dins un cartilh permanent, executar `install.cmd`, puèi tornar dobrir DSH.
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; ensais: `npm test` (Nòde 22+).
-Clic drech sus lo rodet per los ajustes; pression longa sul tòc o Shift+F10 amb teclat fonciona tanben.
+Burèu DSH: Paramètres → Ensambladors → Apondre un ensamblador, picatz `dsh-codex-effort-slider`, puèi abandonatz completament e tornatz dobrir DSH.
+Windows ZIP: extraire lo ZIP de version dins un dorsièr permanent, executar `install.cmd`, puèi tornar dobrir DSH.
+CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; tèsts: `npm test` (Node 22+).
+Clicatz amb lo boton drech sul cursor pels paramètres; una pression longa en tòca o Maj+F10 amb l'enfocament del clavièr fonciona tanben.
 
 ## Requèstas
 
-DeepSeek Harness (Desktop o un autre perfil) amb un modèl que sosten los esfòrces de rasonament; Node.js 22+ pel desvolopament.
+DeepSeek Harness (Burèu o un autre perfil) amb un modèl que pren en carga los esfòrces de rasonament; Node.js 22+ per desvolopament.
 
 ## Notas
 
-- Acabatz totalament e tornatz dobrir DSH après l'installacion; lo corredor apareis jos los modèls que sostenon l'esfòrç de rasonament.
-- Aqueste repertòri es una forqueta / separada de Microqian2th/dsh-codex-effort-slider (MIT).
+- Quitar completament e tornar dobrir DSH après l'installacion; lo cursor apareis jos de modèls que prenon en carga l'esfòrç de rasonament.
+- Aqueste depaus es una division fork / autonòma de Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Licéncia e credits
 

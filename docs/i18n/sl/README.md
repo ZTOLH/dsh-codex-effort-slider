@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# DSH Vzorek sprostitev (v stilu Codex)
+# DSH Reasoning Effort Slider (samostojen v slogu Codexa)
 
-Dodaja vzorek sprostitev v stilu Codex v meniju modela DeepSeek Harness. Barve, zvezdice in predvideno nivoj izpostavijo se skupaj, ko se premikate, in le pri izvajanju se uporabi pokazano nivoj. Z desno klikom lahko prilagodite teme, čestice in občutek premikanja. Tega repozitorija vsebuje samostojni del iz dsh-think-speed.
+V meni modela DeepSeek Harness doda drsnik za razmišljanje v slogu Codexa. Barve, zvezdni prah in predogledna raven sledijo gumbu, ko povlečete, in ob sprostitvi se uporabi samo prikazana raven. Z desnim klikom prilagodite teme, delce in občutek vlečenja. Ta repo vsebuje samostojno ločitev od dsh-think-speed.
 
 ## Značilnosti
 
-- Posisacija, barva, čestice in predvideno nivoj se posodobijo skupaj med premikanjem; posodobitev se izvede le pri izvajanju, z vrnitvijo, če je gesto prekinjeno
-- Ko je izbrano "Avto", premikanje ni funkcionalno in nikoli ne nadomesti Avta, ki ga ponuja model; izbor konkretnega nivoja obnovi ročno upravljanje
-- 4 občutek premikanja (hitro/cisti/polno/široko), 3 barvne gradnje, 4 oblike čestic in 4 skladiščne vplive
-- Dostopno z ključi (strele, Dom/End); nastavitve s desno klikom se odražajo neposredno in ohranjajo v trenutnem klientu
+- Položaj, barva, delci in raven predogleda se posodabljajo skupaj med vlečenjem; potrjen samo ob sprostitvi, s povrnitvijo, če je poteza preklicana
+- Ko je izbrano Samodejno, je vlečenje samo okrasno in nikoli ne preglasi Samodejno, ki je na voljo v modelu; izbira betonskega nivoja obnovi ročni nadzor
+- 4 občutki vlečenja (hiter/čist/poln/gladek posnetek), 3-barvni prelivi, 4 oblike delcev in 4 učinki, ki jih je mogoče zlagati
+- Dostopna tipkovnica (puščice, Home/End); nastavitve z desnim klikom veljajo takoj in ostanejo v trenutnem odjemalcu
 
 ## Hitro začetek
 
-DSH Desktop: Nastavitve → Plugini → Dodaj plugin, vnesite `dsh-codex-effort-slider`, nato popolnoma izključite in ponovno odprite DSH.
-Windows ZIP: izvlečite ZIP datoteko izvornega izvora v stalni mapo, izvedite `install.cmd`, nato ponovno odprite DSH.
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; testi: `npm test` (Node.js 22+).
-Zadnji klik na glavni glasovnik za nastavitve; dolgo pritiskanje s dotikom ali Shift+F10 s ključem tudi deluje.
+Namizje DSH: Nastavitve → Vtičniki → Dodaj vtičnik, vnesite `dsh-codex-effort-slider`, nato popolnoma zaprite in znova odprite DSH.
+Windows ZIP: ekstrahirajte izdajo ZIP v trajno mapo, zaženite `install.cmd` in nato znova odprite DSH.
+CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; testi: `npm test` (vozlišče 22+).
+Z desno miškino tipko kliknite drsnik za nastavitve; deluje tudi dolg pritisk na dotik ali Shift+F10 s fokusom tipkovnice.
 
 ## Zahteve
 
-DeepSeek Harness (na računalniku ali drugem profilu) z modelom, ki podpira razmišljanje; Node.js 22+ za razvoj.
+DeepSeek Harness (namizni ali drug profil) z modelom, ki podpira poskuse razmišljanja; Node.js 22+ za razvoj.
 
 ## Opombe
 
-- Popolnoma izključite in ponovno odprite DSH po namestitvi; glasovnik se pojavi med modeli, ki podpirajo razmišljanje.
-- To repozitorij je razdelitev / samostojna različica Microqian2th/dsh-codex-effort-slider (MIT).
+- Po namestitvi popolnoma zaprite in znova odprite DSH; drsnik se prikaže pod modeli, ki podpirajo razmišljanje.
+- To skladišče je fork/samostojna razdelitev Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Licenca in krediti
 
-[MIT](../../../LICENSE); izvorni Microqian2th/dsh-codex-effort-slider je tudi MIT, glej CONTRIBUTORS.md.
+[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider je tudi MIT, glejte CONTRIBUTORS.md.
 
 ---
 

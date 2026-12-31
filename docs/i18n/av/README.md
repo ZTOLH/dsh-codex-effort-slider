@@ -15,7 +15,7 @@
 
 DSH Desktop: Параметрал → Плагинал → ХIажатаб плагин, цIалун `dsh-codex-effort-slider`, хадуб цоцада жаниб ваххун ва ДШХ-ги рагьун.
 Windows ZIP: яги, букIинесеб папкаялде бахъинабун, `install.cmd` тIобитIун, хадуб DSH рагьун.
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; тестал: ZPT1Z (Нод 22+).
+CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; тестал `npm test`: ZPT1Z (Нод 22+).
 Элементал чIезариялъул учуна яги клавиатураялда фокус бук1арабго, Shift+F10 цIунизе ккола.
 
 ## Требования

@@ -15,7 +15,7 @@ IэщIагъэлIхэр
 
 DSH Desktop: Settings → Plugins → Add Plugin, тхэздз `dsh-codex-effort-slider`, ауэ абыкIэ къигъэзэжри дгъэкIуэкI DSH.
 Windows ZIP: здыщIэхъуэ релизым и ЗИП-р фокIадэм щызыхуэкIуэ папкэ, екIуэкIыу `install.cmd`, ауэ дэмыкIыу ДШХ-м ебгъэрыкIуэжу.
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; тестхэр: ZT1Z (Нод 22+).
+CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; тестхэ `npm test` р: ZT1Z (Нод 22+).
 КIуэцIыпIэ 1
 
 ## Iэмалхэр

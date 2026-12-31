@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Slajder za napornost razmišljanja DSH (stil Codex)
+# DSH Reasoning Effort Slider (samostalno u stilu Codexa)
 
-Dodaje slajder za napornost razmišljanja u stilu Codex u meni modela DeepSeek Harness. Boje, zvijezde i prikazana razina se mijenjaju sako kada ga pomerate, a samo prikazana razina se primjenjuje pri izlasku. Desno-kliknite za prilagođavanje tema, čestica i osjećaja pomaka. Ovaj repo sadrži samostalni dio iz dsh-think-speed.
+Dodaje klizač napora za razmišljanje u stilu Codexa u meni modela DeepSeek Harness. Boje, zvjezdana prašina i prikazani nivo prate dugme dok prevlačite, a samo prikazani nivo se primenjuje pri otpuštanju. Kliknite desnim tasterom miša da prilagodite teme, čestice i osećaj povlačenja. Ovaj repo drži samostalni odvojak od dsh-think-speed.
 
 ## Karakteristike
 
-- Pozicija, boja, čestice i prikazana razina se ažuriraju zajedno dok se pomaže; ažuriranje se vrši samo pri izlasku, s povratkom ako je gestura otkazana.
-- Kada je odabran automatski, pomak je samo dekorativan i nikad ne preuzima automatsku vrijednost koju daje model; odabir konkretnog nivoa vraća ručnu kontrolu.
-- 4 osjećaja pomaka (brz/čist/potpun/smooth snap), 3 bojne gradacije, 4 oblika čestica i 4 skladištena efekta
-- Pristupno preko klavature (strelice, Home/End); postavke prilikom desnog klikanja se odmah primjenjuju i održavaju u trenutnom klijentu.
+- Položaj, boja, čestice i nivo pregleda se ažuriraju zajedno tokom prevlačenja; predaje se samo pri puštanju, s vraćanjem unatrag ako je pokret otkazan
+- Kada je odabrano Auto, prevlačenje je samo dekorativno i nikada ne poništava automatski model; odabir nivoa betona vraća ručnu kontrolu
+- 4 osjećaja povlačenja (brzo/čisto/potpuno/glatko snimanje), gradijenti u 3 boje, 4 oblika čestica i 4 efekta koji se mogu slagati
+- Pristup tastaturi (strelice, Početna/Kraj); Postavke desnog klika primjenjuju se trenutno i ostaju u trenutnom klijentu
 
 ## Brz početak
 
-DSH Desktop: Postavke → Plugini → Dodaj plugin, unesite `dsh-codex-effort-slider`, zatvori potpuno i ponovo otvori DSH.
-Windows ZIP: izvučite izdavanje ZIP u trajni folder, pokrenite `install.cmd`, zatim ponovo otvori DSH.
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; testiranja: `npm test` (Node.js 22+).
-Desetite kliknite na glađa za postavke; dugmire pritisnute na dodir ili Shift+F10 s fokusom na tastaturi takođe funkcioniše.
+DSH Desktop: Postavke → Dodaci → Dodaj dodatak, unesite `dsh-codex-effort-slider`, zatim potpuno zatvorite i ponovo otvorite DSH.
+Windows ZIP: izvucite ZIP izdanja u trajnu fasciklu, pokrenite `install.cmd`, a zatim ponovo otvorite DSH.
+CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; testovi: `npm test` (čvor 22+).
+Kliknite desnim tasterom miša na klizač za podešavanja; dugi pritisak na dodir ili Shift+F10 sa fokusom tastature takođe radi.
 
 ## Zahtjevi
 
-DeepSeek Harness (na računaru ili drugom profilu) sa modelom koji podržava razmišljanje; Node.js 22+ za razvoj.
+DeepSeek Harness (Desktop ili neki drugi profil) sa modelom koji podržava napore u zaključivanju; Node.js 22+ za razvoj.
 
 ## Uznake
 
-- Potpuno izuzmite i ponovo otvorite DSH nakon instalacije; glađa se pojavljuje ispod modela koji podržava razmišljanje.
-- Ova repozitorijum je fork / odvojena verzija Microqian2th/dsh-codex-effort-slider (MIT).
+- Potpuno zatvorite i ponovo otvorite DSH nakon instalacije; klizač se pojavljuje ispod modela koji podržavaju napore razmišljanja.
+- Ovo spremište je fork/samostalna podjela Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Licencje i krediti
 
-[MIT](../../../LICENSE); originalni Microqian2th/dsh-codex-effort-slider takođe ima MIT licencu, pogledajte CONTRIBUTORS.md.
+[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider je takođe MIT, pogledajte CONTRIBUTORS.md.
 
 ---
 

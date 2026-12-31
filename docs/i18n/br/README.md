@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Sylwad DSH ar gyfer y gweithredu (gweithredu Codex)
+# DSH Reasoning Effort Slider (Codex-style standalone)
 
-Gwnewch sylwad ar gyfer y gweithredu Codex ar y menu ar gyfer y model DeepSeek Harness. Mewd, stardust a'r level ar gyfer y gweithredu doez y gweithredu, ac mae gwnaeth y level ar gyfer y gweithredu yn cael ei ddefnyddio ar y gweithredu. Gwnewch ar gyfer y thema, y partikl a'r gweithredu ar gyfer y gweithredu. Hynny doez y gweithredu ar gyfer y dsh-think-speed.
+Ouzhpennañ a ra ur gliser striv reizhañ e doare Codex d'al lañser patrom DeepSeek Harness. Al livioù, ar poultrenn stered hag al live rakwelet a heuilh ar bouton e-pad ma riklañ, ha n'eus nemet al live diskouezet a vez arveret pa vez embannet. Klikit gant ar stokell dehou evit personelaat an temoù, ar rannigoù hag ar santimant riklañ. Ar repo-mañ a zalc'h ar rannadur dizalc'h eus dsh-think-speed.
 
 ## Perzhioù
 
-- Mewd, colr, partikl a'r level ar gyfer y gweithredu doez yn gyflwr; mae'n cael ei ddefnyddio ar y gweithredu, ac mae'n cael ei ddefnyddio os yw'r gweithredu ar gyfer y gweithredu.
-- Os ydych chi'n gweithredu "Auto", mae'r gweithredu yn gweithredu ar gyfer y gweithredu a'r gweithredu ar gyfer y gweithredu; y gweithredu ar gyfer y gweithredu doez yn cael ei ddefnyddio ar gyfer y gweithredu.
-- 4 gweithredu ar gyfer y gweithredu (gyffred, gweithredu, full, gweithredu ar gyfer y gweithredu), 3 gradd o colr, 4 form o partikl a 4 effeith ar gyfer y gweithredu
-- Gwnewch ar gyfer y gweithredu (gweithredu, Home/End); y gweithredu ar gyfer y gweithredu doez yn cael ei ddefnyddio a'r gweithredu ar gyfer y gweithredu.
+- Hizivaat al lec'hiadur, al liv, ar rannigoù hag al live rakwelet asambles e-pad ma vez riklañ; embreget pa vez embannet hepken, gant distreiñ ma vez nullet ar jestr
+- Pa vez diuzet Auto, n'eo ket an riklañ evit kinklañ hepken ha ne dreuzkas ket an Auto kinniget gant ar patrom; dibab ul live betoñs a adlaka ar c'hontrol dre zorn
+- 4 santad riklañ (snap buan/glan/leun/eeun), 3 liv, 4 stumm rannigoù ha 4 efed stagañ
+- Aes da gaout gant ar c'hlavier (biroù, Degemer/Dibenn); arventennoù ar c'hlik dehou a vez arveret diouzhtu ha padout a reont er c'hlient bremanel
 
 ## Loc' hañ buan
 
-DSH Desktop: Gwnewch → Pluggyn → Gwnewch Pluggyn, gweithredu `dsh-codex-effort-slider`, trwyddo a gweithredu DSH.
-ZIP ar Windows: gweithredu y ZIP ar gyfer y gweithredu i gynghor, gweithredu `install.cmd`, trwyddo a gweithredu DSH.
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; gweithredu: `npm test` (Node 22+).
-Klik ar eusker ar diwer a bennet; eusker ar eusker ar diwer a bennet, eusker ar eusker ar diwer a bennet, eusker ar eusker ar diwer a bennet.
+Burev DSH: Arventennoù → Enlugelladoù → Ouzhpennañ enlugellad, lakait `dsh-codex-effort-slider`, ha kuitaat penn-da-benn ha digeriñ DSH en-dro.
+Windows ZIP: tennit ZIP an embannadur en ur renkell peurbadus, lakait `install.cmd` da vont en-dro, ha digorit DSH en-dro.
+CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; testoù: `npm test` (Nodenn 22+).
+Klikit gant ar stokell dehou war ar gliser evit an arventennoù; pouezañ hir war an touch pe Shift+F10 gant ar c'hlavier a ya en-dro ivez.
 
 ## Reoù ret
 
-DeepSeek Harness (Desktop ed lo profile) a gant un model ki souten ekizit ar eusker; Node.js 22+ a gant ar develop.
+DeepSeek Harness (Burev pe ur profil all) gant ur patrom a skoazell ar strivoù poellek; Node.js 22+ evit an diorren.
 
 ## Notenn
 
-- Klik ar eusker ar diwer a bennet a gant ar DSH, eusker ar eusker ar diwer a bennet, eusker ar eusker ar diwer a bennet, eusker ar eusker ar diwer a bennet.
-- Kevit ar brezhoneg a gant Microqian2th/dsh-codex-effort-slider (MIT).
+- Paouez penn-da-benn ha digeriñ DSH en-dro goude ar staliañ; ar gliser a zeu war wel dindan ar patromoù a skoazell ar strivoù poellek.
+- Ur rannadur fork / standalone eus Microqian2th/dsh-codex-effort-slider (MIT) eo an diaz roadennoù-mañ.
 
 ## Aotre & titouroù
 
-[MIT](../../../LICENSE); Microqian2th/dsh-codex-effort-slider a gant ar MIT, ve kouz CONTRIBUTORS.md.
+[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider zo MIT ivez, gwelit CONTRIBUTORS.md.
 
 ---
 

@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-#  ⁇ DSH Reasoning Effort Slider (Codex style standalone)
+# DSH Reasoning Effort Slider (Codex-style standalone)
 
- ⁇ Add a Codex-style reasoning effort slider to the DeepSeek Harness model menu. Colors, stardust and the previewed level follow the knob as you drag, and only the shown level is applied on release. Right-click to customize themes, particles and drag feel. This repo holds the standalone split from dsh-think-speed.
+Энэнь Codex-Style оньһото бодомжолхо оролдолгын слайдерые DeepSeek Harness модель менюдо нэмэнэ. Нүүдэлнүүд, одон ороной шэрээнүүд болон харуулагдаһан хэмжээннууд дайнай үеэр хабаадуулагдаха. Уран зөгнөлдөөр сэдвэнүүдые, бүһэтэнүүдтэй ба татаха мэдэрэлүүдые тохируулаха. Энэ репо доро dsh-think-speed-эй тусгаарлалтатай хуваагдашанхай байна.
 
 ## Түнхэнэй
 
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ ♀️ ⁇ ️
--  ⁇ When Auto is selected, dragging is decorative only and never overrides the model-provided Auto; choosing a concrete level restores manual control. When Auto is chosen, drag is decorative alone and never overrides the model-supplied Auto; selecting a concrete level restores manual control.
--  ⁇ ️ 4 drag feels (fast/clean/full/smooth snap), 3-color gradients, 4 particle shapes and 4 stackable effects
--  ⁇ ️ Keyboard accessible (arrows, Home/End); right-click settings apply instantly and persist in the current client
+- Бүхы дүрэ, саhан, атомууд ба харуулха хэмжээнүүд нэгэтэшье хубилагдаагүй; буусахада бэшэгдэнэ, харин данса бусаабал
+- Хэри Auto шэлэгдэхэдэ, татахань дэгэл бэшэ, харин загалмайн харуулһан Auto-ые заатагүй оршуулна; тодорхой түвшиень шэмэглэхэ һаа, гараар хэдэг ажалаа сэргээнэ.
+- 4 drag feels (шэнэ/тахир/тоон/могой),3-hангар gradients, 4 hаряалһан дүрэ ба 4 stackable effects
+- Keyboard accessible (arrows, Home/End); баруун гараар дабаха хэмжүүрүүднь шууд хэрэглэгдэнэ ба мүнөөнэй клиентдэ хадгалагдана
 
 ## Шэнэхээн
 
- ⁇ DSH Desktop: Settings → Plugins → Add Plugin, enter `dsh-codex-effort-slider`, then fully quit and reopen DSH.
- ⁇ Windows ZIP: extract the release ZIP to a permanent folder, run `install.cmd`, then reopen DSH.
- ⁇ CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; tests: `npm test` (Node 22+).
- ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ 🏼 ⁇ 🏼 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 💪 ⁇ 🇪 ⁇ 
+DSH Desktop: Settings → Plugins → Add Plugin, абажа `dsh-codex-effort-slider`, дайнай һүүлээр бүтэн ябажа, DSH нээдэг.
+Windows ZIP: буулгажа абаха ZIP-файлые данса руугаа, `install.cmd` хэрэглүүлжэ, дараань DSH нээдэг.
+1980) 201 `dsh plugin --profile tui add dsh-codex-effort-slider` 3 - Цветана Никольская `npm test`, буряад-монгол литератор (б. 1874)
+Үбэр талын слайдерые дабаха, тохируулгын түлөө; тоншоһоноор удаан даража болохо ба Shift+F10 клавиатурада хүдэлхэ.
 
 ## Бүтэгдэл
 
- ⁇ DeepSeek Harness (Desktop or other profile) with a model that supports reasoning efforts; Node.js 22+ for development.
+DeepSeek Harness (Desktop эсвэл бусад профайл) онсо аргаар бодожо шадаха загалмайтай; Node.js 22+ хүгжөөлгын түлөө.
 
 ## Номууд
 
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ 🏼 ⁇ 🏼 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ 🏼 ⁇ ️ ⁇ 🏼 ⁇ 🏼 ⁇ ♀️ ⁇ 🏼
+- Үхибүүнэй ниитын болон гэр бүлын байдалай талаар, тэдэнэй хүсэн шадал дээшэлүүлхэ зорилготойгоор олон арга хэмжээнүүд бэелүүлэгдэнэ.
+- Энэ репозиториин fork/standalone split-нь Microqian2th/dsh-codex-effort-slider (MIT) юм.
 
 ## Лиценз ба шагналнууд
 
- ⁇ LICENSE); upstream Microqian2th/dsh-codex-effort-slider is also MIT, see CONTRIBUTORS.md.
+[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-sliderшье MIT, харагшадай.md үзэхэ.
 
 ---
 

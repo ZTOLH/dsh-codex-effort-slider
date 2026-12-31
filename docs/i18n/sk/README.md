@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Slider pre úsilie rozvoja (štýl Codex, samostatný)
+# Posuvník DSH Reasoning Effort (samostatný v štýle Codex)
 
-Pridá slider pre úsilie rozvoja v štýle Codex do menu modelu DeepSeek Harness. Barvy, zrúdené častice a zobrazený úroveň sa aktualizujú pri pohybe ovládacej kôlky a len zobrazená úroveň sa používa pri vydaní. Pravý klik umožní prispôsobenie tém, častíc a pohybového vzhľadu. Tento repo obsahuje samostatnú verziu od dsh-think-speed.
+Do ponuky modelu DeepSeek Harness pridáva jazdec na uvažovanie v štýle Codex. Farby, hviezdny prach a zobrazená úroveň sa pri ťahaní riadia ovládačom a pri uvoľnení sa použije iba zobrazená úroveň. Kliknutím pravým tlačidlom myši prispôsobíte motívy, častice a ťahanie. Toto repo obsahuje samostatné rozdelenie od dsh-think-speed.
 
 ## Vytváranie
 
-- Pozícia, farba, častice a zobrazená úroveň sa aktualizujú spolu pri pohybe; aktualizujú sa iba pri vydaní, s vrátením stavu v prípade odmietnutia gestu.
-- Keď je vybraná možnosť „Automaticky“, pohyb je len dekoratívny a nikdy nezastupuje automatickú hodnotu poskytnutú modelom; výber konkrétnej úrovne obnoví ručnú kontrolu.
-- 4 druhy pohybov (rychle, čisté, plné, hladké zatiahnutie), 3 farbové gradienty, 4 tvarov častíc a 4 zložiteľné efekty
-- Prijateľná pre klávesnicu (šípky, Domov/Koniec); nastavenia pravého kliknutia sa prihlásia okamžite a udržia v aktuálnom kliente.
+- Pozícia, farba, častice a úroveň náhľadu sa aktualizujú počas ťahania; vykonaná iba pri uvoľnení, s návratom späť, ak je gesto zrušené
+- Keď je vybratá možnosť Auto, ťahanie je len dekoratívne a nikdy neprepíše režim Auto, ktorý poskytuje model; výber konkrétnej úrovne obnoví manuálne ovládanie
+- 4 ťahy (rýchle/čisté/plné/hladké zachytenie), 3-farebné prechody, 4 tvary častíc a 4 stohovateľné efekty
+- Prístupná klávesnica (šípky, Home/End); Nastavenia po kliknutí pravým tlačidlom myši sa použijú okamžite a zostanú v aktuálnom klientovi
 
 ## Rýchly začiatok
 
-DSH Desktop: Nastavenia → Pluginy → Pridať plugin, zadajte `dsh-codex-effort-slider`, potom úplne ukončite a znovu spustite DSH.
-Windows ZIP: extrahujte ZIP súbor pre výstup do trvalého adresára, spustite `install.cmd`, potom znovu otvoríte DSH.
-Priklad: `dsh plugin --profile tui add dsh-codex-effort-slider`; testy: `npm test` (Node.js 22+).
-Kliknite pravý tlačidlo na škálu pre nastavenia; dlhý stlačenie pri dotyku alebo Shift+F10 s fokusom klávesnice funguje aj tak.
+Pracovná plocha DSH: Nastavenia → Doplnky → Pridať doplnok, zadajte `dsh-codex-effort-slider`, potom úplne ukončite a znova otvorte DSH.
+Windows ZIP: rozbaľte archív vydania do trvalého priečinka, spustite `install.cmd` a potom znova otvorte DSH.
+CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; testy: `npm test` (Node 22+).
+Kliknite pravým tlačidlom myši na posúvač pre nastavenia; funguje aj dlhé stlačenie dotyku alebo Shift+F10 so zameraním klávesnice.
 
 ## Požiadavky
 
-Profil DeepSeek Harness (stolový alebo iný profil) s modelom, ktorý podporuje úsilie výpočtu; Node.js 22+ pre vývoj.
+DeepSeek Harness (Desktop alebo iný profil) s modelom, ktorý podporuje snahu o uvažovanie; Node.js 22+ pre vývoj.
 
 ## Poznámky
 
-- Zavriete DSH úplne a znova ho otvoríte po inštalácii; škála sa objaví medzi modelmi, ktoré podporujú úsilie výpočtu.
-- Táto repozitária je odvodená / samostatná verzia Microqian2th/dsh-codex-effort-slider (MIT).
+- Po inštalácii úplne zatvorte a znova otvorte DSH; posuvník sa zobrazí pod modelmi, ktoré podporujú snahu o uvažovanie.
+- Toto úložisko je rozvetvené / samostatné rozdelenie Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Licencia a kreditné prostriedky
 
-[MIT](../../../LICENSE); pôvodný Microqian2th/dsh-codex-effort-slider je tiež MIT, pozrite si CONTRIBUTORS.md.
+[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider je tiež MIT, pozri CONTRIBUTORS.md.
 
 ---
 

@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# DSH Reeksing Effort Slider (Codex-stil standalone)
+# DSH Reasoning Effort Slider (Codex-styl standalone)
 
-Voeg ‘n Codex-stil reeksing effort slider toe in de DeepSeek Harness model menu. Kleuren, stardust en de voorbeeldniveau volgje de knop wiede je trekt, en sjeuwe de weergegeven niveau op de uitvoering. Recht-klik om thema’s, deeltjes en trekgevoel te personaliseren. Deze repo houde ‘t standalone deel vaan dsh-think-speed.
+Foeget in skúfbalke foar redenearring yn Codex-styl ta oan it DeepSeek Harness-modelmenu. Kleuren, stardust en it foarbyldnivo folgje de knop as jo slepe, en allinich it werjûn nivo wurdt tapast by frijlitting. Rjochts-klikke om tema's, dieltsjes en slepegefoel oan te passen. Dizze repo hâldt de standalone split fan dsh-think-speed.
 
 ## Funksjes
 
-- Positie, kleur, deeltjes en voorbeeldniveau updatere gezamenlijk wiede je trekt; sjeuwe sjeuwe op de uitvoering, met terugkeer as de beweging geannuleerd is.
-- Wiede ‘Auto’ is geselecteerd, is trekken sjerlje en oonderdriek de model-gegeven ‘Auto’; de keuze vaan ‘n konkrete niveau herstel ‘t manuele controle.
-- 4 trekgevoel (snel/leeg/vol/soepele snap), 3-kleurige gradaties, 4 deeltjesvormen en 4 stapbare effecten
-- Toeganklik op ‘t toetsenbord (punt, Home/End); rechtklik instellingen werke oonder ‘t moment en blijve in ‘t huidige client.
+- Posysje, kleur, dieltsjes en foarbyldnivo aktualisearje tegearre by it slepen; allinich ynsette by frijlitting, mei weromdraaien as it gebeart wurdt annulearre
+- Wannear't Auto is selektearre, is slepen dekorative allinnich en nea oerskriuwt it model-levere Auto; it kiezen fan in betonnen nivo herstelt manuele kontrôle
+- 4 sleepgefoelens (snelle / skjinne / folsleine / glêde snap), 3-kleurige gradiënten, 4 partikelfoarmen en 4 stapelbere effekten
+- Toetseboerd tagonklik (pylken, Thús / Ein); rjochts-klik ynstellings jilde direkt en oanhâlde yn de hjoeddeiske client
 
 ## Snelstart
 
-DSH Desktop: Instellingen → Plugins → Plugin toevoegen, voer `dsh-codex-effort-slider` in, dan sluit DSH volledig af en start opnieuw op.
-Windows ZIP: Trek de release ZIP uit in ‘n permanente map, start `install.cmd`, dan start DSH opnieuw.
+DSH Desktop: Ynstellings → Plugins → Add Plugin, fier `dsh-codex-effort-slider` yn, dan folslein ôfslute en DSH opnij iepenje.
+Windows ZIP: ekstrahearje de release ZIP nei in permaninte map, rinne `install.cmd`, iepenje dan DSH opnij.
 CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; tests: `npm test` (Node 22+).
-Klikk op de slider foar instellingen; langdruk op touch of Shift+F10 mei keyboardfocus werke ook.
+Rjochts-klikke op de skúf foar ynstellings; lang drukke op oanrekking of Shift + F10 mei toetseboerdfokus wurket ek.
 
 ## Fersiken
 
-DeepSeek Harness (Desktop of ‘n oonderwier profile) mei ‘n model wat reekens inzichte steunt; Node.js 22+ foar ontwikkeling.
+DeepSeek Harness (Desktop of in oar profyl) mei in model dat stipet redenearring ynspannings; Node.js 22+ foar ûntwikkeling.
 
 ## Notysje
 
-- Gehele quit en opneem DSH naan installatie; de slider is zjèr in de modellen die reekens inzichte steun.
-- Dizze repository is ‘n fork / standalone splijt vaan Microqian2th/dsh-codex-effort-slider (MIT).
+- Folslein ôfslute en opnij iepenje DSH nei ynstallaasje; de slider ferskynt ûnder modellen dy't stypje redenearring ynspannings.
+- Dit repository is in gabel / standalone split fan Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Lisinsje en tankbewiis
 
-[MIT](../../../LICENSE); de upstream Microqian2th/dsh-codex-effort-slider is oonder MIT, zien CONTRIBUTORS.md.
+[MIT](../../../LICENSE); streamop Microqian2th / dsh-codex-ynspannings-slider is ek MIT, sjoch CONTRIBUTORS.md.
 
 ---
 
