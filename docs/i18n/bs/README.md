@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# DSH Reasoning Effort Slider (Codex-style standalone)
+# Slajder za napornost razmišljanja DSH (stil Codex)
 
-Dodaje klizalo u stilu Codex-a za pokušaj razmatranja u meniju modela DeepSeek Harness. Boje, zvjezdana prašina i pregledani nivo prate dugme dok vučete, a samo prikazani nivo se primenjuje pri puštanju. Desnim klikom prilagodi teme, čestice i osjećaj vučenja. Ovaj repo drži samostalni podjel od dsh-think-speed.
+Dodaje slajder za napornost razmišljanja u stilu Codex u meni modela DeepSeek Harness. Boje, zvijezde i prikazana razina se mijenjaju sako kada ga pomerate, a samo prikazana razina se primjenjuje pri izlasku. Desno-kliknite za prilagođavanje tema, čestica i osjećaja pomaka. Ovaj repo sadrži samostalni dio iz dsh-think-speed.
 
 ## Karakteristike
 
-- Pozicija, boja, čestice i nivo pregleda se zajedno ažuriraju dok se vuče; obavezuje se samo pri puštanju, s povratkom ako je gest otkazan
-- Kada je izabran Auto, vučenje je samo dekorativno i nikada ne nadjačava model koji je obezbeđen Auto; odabir konkretnog nivoa vraća ručnu kontrolu
-- 4 osjećaja otpora (brzo/čisto/potpuno/glatko pucanje), 3 boja gradijenta, 4 oblika čestica i 4 efekte koji se mogu složiti
-- Klavira dostupna (strelice, Home/End); postavke desnim klikom se odmah primenjuju i ostaju u trenutnom klijentu
+- Pozicija, boja, čestice i prikazana razina se ažuriraju zajedno dok se pomaže; ažuriranje se vrši samo pri izlasku, s povratkom ako je gestura otkazana.
+- Kada je odabran automatski, pomak je samo dekorativan i nikad ne preuzima automatsku vrijednost koju daje model; odabir konkretnog nivoa vraća ručnu kontrolu.
+- 4 osjećaja pomaka (brz/čist/potpun/smooth snap), 3 bojne gradacije, 4 oblika čestica i 4 skladištena efekta
+- Pristupno preko klavature (strelice, Home/End); postavke prilikom desnog klikanja se odmah primjenjuju i održavaju u trenutnom klijentu.
 
 ## Brz početak
 
-DSH Desktop: Settings → Plugins → Add Plugin, unesite `dsh-codex-effort-slider`, zatim potpuno izađete i ponovo otvorite DSH.
-Windows ZIP: izvadite ZIP za puštanje u stalnu fasciklu, pokrenite `install.cmd`, a zatim ponovo otvorite DSH.
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; ispitivanja: `npm test` (čvor 22+).
-Desnim klikom glisera za postavke; dug pritisak na dodir ili Shift+F10 sa fokusom tastature takođe radi.
+DSH Desktop: Postavke → Plugini → Dodaj plugin, unesite `dsh-codex-effort-slider`, zatvori potpuno i ponovo otvori DSH.
+Windows ZIP: izvučite izdavanje ZIP u trajni folder, pokrenite `install.cmd`, zatim ponovo otvori DSH.
+CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; testiranja: `npm test` (Node.js 22+).
+Desetite kliknite na glađa za postavke; dugmire pritisnute na dodir ili Shift+F10 s fokusom na tastaturi takođe funkcioniše.
 
 ## Zahtjevi
 
-DeepSeek Harness (desktop ili drugi profil) sa modelom koji podržava napore razmatranja; Node.js 22+ za razvoj.
+DeepSeek Harness (na računaru ili drugom profilu) sa modelom koji podržava razmišljanje; Node.js 22+ za razvoj.
 
 ## Uznake
 
-- U potpunosti isključite i ponovo otvorite DSH nakon instalacije; klizalo se pojavljuje ispod modela koji podržavaju napore razmatranja.
-- Ovaj repozitorij je fork/standalone podela Microqian2th/dsh-codex-effort-slider (MIT).
+- Potpuno izuzmite i ponovo otvorite DSH nakon instalacije; glađa se pojavljuje ispod modela koji podržava razmišljanje.
+- Ova repozitorijum je fork / odvojena verzija Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Licencje i krediti
 
-[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider je takođe MIT, pogledajte CONTRIBUTORS.md.
+[MIT](../../../LICENSE); originalni Microqian2th/dsh-codex-effort-slider takođe ima MIT licencu, pogledajte CONTRIBUTORS.md.
 
 ---
 

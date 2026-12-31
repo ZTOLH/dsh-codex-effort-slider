@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# DSH Whakamātautau Whakaaro (Whakaahua-a-ringa)
+# Whakauru o te Tāwhai (Codex-style, standalone)
 
-Ka tāpiri i te kōpaki taikaha-style whakaaro pūngao ki te DeepSeek Harness tauira tahua. tae, puehu whetu me te taumata mātakitaki whai i te papanga rite e koe toia, a anake te taumata whakaaturia e tonoa i runga i tuku. Pāwhiri matau ki te whakarite kaupapa, matūriki me te tarai ite. tenei repo pupuri motuhake wehe i dsh-whakaaro tere.
+He whakauru o te whakauru tētahi o te tāwhai Codex ki te whakauru o te model DeepSeek. Kī ia te wāhi, te wāhi, me te wāhi tūhono e hāngai ana i te whakauru, me te wāhi tūhono e hāngai ana i te whakauru. Tīmata kia tūhono te tāwhai, me te wāhi tūhono e hāngai ana i te whakauru. Kī ia te tāwhai, me te wāhi tūhono e hāngai ana i te whakauru.
 
 ## Ngā āhuatanga
 
-- Te whakatikatika, te tae, nga waahanga me te taumata tirohanga i roto i te whakahoutanga i te wa e taraiwa ana; ka mahia anake i te tuku, me te whakaheke ki te whakakore i te mahi
-- Ka tohua te Auto, ko te taarua he whakapaipai anake ka kore e whakarereke i te Auto e whakaratohia ana e te tauira; ka whakahoki mai i te taumata raima te kōwhiri
-- 4 te taimaha o te taiepa (tere / ma / tino / mokemoke), nga gradients 3-tae, 4 ngā āhua o ngā rākau me te pānga whakakii e 4
-- Te papapātuhi e wātea ana (pū, Kāinga / Whakamutunga); ka tono tonu nga tautuhinga pāwhiri matau me te noho tonu i roto i te kaihoko o naianei
+- He whakauru tētahi o te wāhi, te wāhi, te wāhi, me te wāhi tūhono e hāngai ana i te whakauru; he whakauru tētahi i te whakauru, me te whakauru i te whakauru.
+- Kua tīmata kia tūhono, ka tīmata kia tūhono i te whakauru, me te whakauru tētahi e hāngai ana i te whakauru; kua tīmata kia tūhono te wāhi, ka tīmata kia tūhono te whakauru.
+- 4 wāhi tīmata (kātata/whakapāwhara/tāwhai/whakapāwhara), 3 wāhi tūhono, 4 wāhi tūhono, me 4 wāhi tūhono
+- He whakauru tētahi (whakauru, Home/End); kua tīmata kia tūhono te tāwhai, me te whakauru tētahi e hāngai ana i te whakauru.
 
 ## Te Tīmata Tere
 
-DSH Papamahi: Te tautuhinga → Plugins → Tāpiri Plugin, tomo `dsh-codex-effort-slider`, ka mutu katoa te whakamutu me te whakatuwhera anō DSH.
-Windows ZIP: tango i te putanga ZIP ki te kōpaki tūmau, rere `install.cmd`, ka whakatuwherahia ano DSH.
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; whakamātautau: `npm test` (Kōpeke 22+).
-Pāwhiritia te pāwhiri matau i te kōpaki mō ngā tautuhinga; pēhi roa i runga i paanga ranei Shift + F10 ki te arotahi papapātuhi mahi ano hoki.
+DSH Desktop: Whakauru → Tāwhai → Whakauru Tāwhai, ā, whakauru `dsh-codex-effort-slider`, kua whakauru kia tūhono me te whakauru kia tūhono DSH.
+Windows ZIP: Whakauru te ZIP e hāngai ana i te whakauru ki te wāhi whakauru, whakauru `install.cmd`, kua whakauru kia tūhono DSH.
+CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; whakauru: `npm test` (Node 22+).
+Tīmua te pātai mō te whakauru; tīmua e hāngai ana i te pātai, ā, i te whakapā ki te kōrero kia tūhono i te hāngai.
 
 ## Ngā whakaritenga
 
-DeepSeek Harness (Desktop, tetahi atu tohu) me te tauira e tautoko ana i nga mahi whakaaro; Node.js 22+ mo te whanaketanga.
+DeepSeek Harness (Desktop ō te whakaahua, ā, he whakaahua āhua) me te model e hāngai ana i te tīmata; Node.js 22+ mō te whakauru.
 
 ## Ngā mōhiohio
 
-- Whakamutua katoa me te whakatuwhera ano i te DSH i muri i te tāutanga; ka puta te kaitirotiro i raro i nga tauira e tautoko ana i te kaha whakaaro.
-- Ko tēnei putunga pūrere he kōpae / tūmataiti o Microqian2th/dsh-codex-effort-slider (MIT).
+- Whakauru kia tūhono i te DSH, rānei, kua whakauru i te pātai; he pātai e hāngai ana i te whakauru mō te tīmata.
+- Kētia tētahi kōrero e hāngai ana i Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Raihana & Ngā Kaupapa
 
-[MIT](../../../LICENSE); te Upstream Microqian2th/dsh-codex-effort-slider ko MIT hoki, tirohia CONTRIBUTORS.md.
+[MIT](../../../LICENSE); kua hāngai te kōrero o Microqian2th/dsh-codex-effort-slider i te whakauru, ā, kua tūhono i te CONTRIBUTORS.md.
 
 ---
 

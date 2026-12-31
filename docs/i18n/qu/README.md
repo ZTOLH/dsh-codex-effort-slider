@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# DSH Reasoning Effort Slider (Codex-jina qhaway)
+# DSH Reasoning Effort Slider (Codex-style standalone)
 
-Kay rapitaqa, ch'akiypi rikch'aq p'anqakunata, t'ikraynin t'ikrasqantawan, t'inkisqa p'anqankuta ima.
+DeepSeek Harness model menu nisqaman Codex-style reasoning effort slider nisqawan yapaykun. Color, stardust and the previewed level follow the knob as you drag, and only the shown level is applied on release. Right click to customize themes, particles and drag feel. Kay repoqa dsh-think-speed nisqamanta t'aqasqa kachkan.
 
 ## Imaynatan
 
-- Rurana antacha Yapasqa: cf.
-- Auto nisqa ajllasqa kaptinqa, chayman hayk'aqllaña rikch'akunku, chaymi modelota serviq Auto nisqawan mana allinchu kanman; chaymantaqa, imamantachus precisan chaymanta wakmantachus chayman chayasqanta qhawananpaq.
-- 4 ch'akiy (chayri/manchayri/llaq/llik'i), 3 k'achilla, 4 kaq ch'akiyachiy (particula) hinaspa 4 kaq chʼakiy
-- Keyboard (arrows, Home/End) nisqapi; makipi k'anchayta hap'iykuyta atipayta atin
+- P'anqa, color, partículas y nivel de vista preliminar junt'aña kayku; llanqhayta qallaykusqa, mana chaymanta kutimuyta atispa.
+- Auto nisqa akllasqa kaptinqa, qatirikuyqa decoracionpaqmi kachkan, manataq maypipas auto nisqamanta aswan allinchu.
+- 4 ch'aqway rikch'ay (yachay/sumaj/tukuy/k'achilla), 3 color gradientes, 4 partícula forma y 4 estampable efectos
+- Keyboard accesible (flechas, Home/End); right-click settings chayllaraq churakun, kunan clientpipas.
 
 ## Imaynatataq qallariy
 
-DSH Desktop: Settings → Plugins → Add Plugin, `dsh-codex-effort-slider` sutiyuq p'anqaman t'inkimuqkuna
-Windows ZIP: huk p'anqa p'anqanman kacharichisqa ZIP-ta ch'ichichiy, `install.cmd`-ta ruwakun, chaymantataq DSH-ta kutirichiy.
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; pruebakuna: `npm test` (node 22+).
-Imaynatataq qhawayku:
+DSH Desktop: Settings → Plugins → Add Plugin, enter `dsh-codex-effort-slider`, then fully quit and reopen DSH.
+Windows ZIP: kay ZIP nisqamanta lluqsinanpaq, wiñaypaq folderman, `install.cmd` runanapaq, chaymantataq DSH-ta kicharinapaq.
+CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; prueba: `npm test` (Nodo 22+).
+Kaypi k'itiy, kaypi t'ikray, chaymanta qhaway.
 
 ## Imaynanchus
 
-DeepSeek Harness (Desktop icha huk profilo) nisqaqa yuyayniyoq kananpaq yanapakunapaq modelo; Node.js 22+ nisqapaq.
+DeepSeek Harness (Desktop utaq huk profile) allin yuyaywan llamk'anapaq; Node.js 22+ wakichinapaq.
 
 ## Qelqasqa
 
-- Q'ipisqa kasqanmantapacha DSH-ta ch'iñichiy, chaymanta p'anchayniykita qhaway.
-- Kay libropiqa Microqian2th/dsh-codex-effort-slider (MIT) nisqaqa huk ch'aki / kikinchasqa kaq.
+- DSH nisqamanta tukuymanta lluqsin, chaymantataq kicharin; kay sliderqa rikhurin yuyaychaykuna llamk'anapaq modelo nisqapi.
+- Microqian2th/dsh-codex-effort-slider (MIT) nisqamanta huk t'aqa.
 
 ## Licenciakuna & Creditos
 
-[MIT](../../../LICENSE); Microqian2th/dsh-codex-effort-slider nisqaqa MIT nisqam, qhaway CONTRIBUTORS.md.
+[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider nisqaqa MIT, qhaway CONTRIBUTORS.md.
 
 ---
 
