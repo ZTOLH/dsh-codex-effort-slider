@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# DSH Díol Chlár (Codex-stáilte)
+# DSH Reasoning Effort Slider (Standalone sa stíl Códaic)
 
-Cuirtear díol chlár Codex-stáilte ar an módul DeepSeek Harness. Tá an cinn, an stárdust agus an lúth ar fáil ag cur síos leis an cín ag cur síos, agus tá an lúth ina bhunaithe ar fáil. Cuirtear an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-íomhá chun a bheith i gceart agus tá an t-
+Leagtar sleamhnán iarrachta réasúnaithe stíl Codex leis an roghchlár mhúnla DeepSeek Harness.Leanann dathanna, stardust agus an leibhéal réamhfhéachta an cnaipe agus tú ag tarraingt, agus ní chuirtear ach an leibhéal a léirítear i bhfeidhm nuair a scaoiltear é.Cliceáil ar dheis chun téamaí, cáithníní agus mothú tarraingt a shaincheapadh.Coinníonn an repo seo an scoilt neamhspleách ó dsh-think-speed.
 
 ## Features
 
-- Tá an chúis, an cear, an t-éagóir agus an scéim ag iarraidh i nGael; do tháinig ar fáil i nGael, agus do tháinig ar fáil i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael i nGael
-- Ach when é an Auto, é sin de dhéanamh agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí agus d'fhéachtaí ag
-- 4 fáiltean drag (fáilte/clean/fáilte/naír snap), 3-ghraifteanna chun, 4 shúilteanna partíche agus 4 fáilteanna stáilte
-- Tá gceist agus (sgrúd, Home/End); tá an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-á
+- Déanfar an suíomh, an dath, na cáithníní agus leibhéal réamhamhairc a nuashonrú le chéile agus tú ag tarraingt; ní dhéanfar ach gealltanais nuair a scaoiltear é, le casadh ar ais má cheadaítear an ghné
+- Nuair a roghnaítear Auto, tá an tarraingt ach maisiúil agus ní dhéanann sé aon ní thar a bheith ar Auto a sholáthraítear sa mhúnla; ag roghnú leibhéal coincréite déantar rialú láimhe a athbhunú
+- 4 bhraitheann drag (tapa / glan / iomlán / snap réidh), 3 gradients dathanna, 4 cruthanna cáithníní agus 4 éifeachtaí stackable
+- Cláirchlár inrochtana (sliabháin, Tús/Deireadh); cuirtear socruithe cliceáil ar dheis i bhfeidhm láithreach agus maireann siad sa chliant reatha
 
 ## Tosaíocht Ceart
 
-DSH Deisce: Settings → Plugins → Add Plugin, céad `dsh-codex-effort-slider`, agus baint agus baint agus DSH.
-ZIP Windows: cainteach an ZIP ar fórsaí agus iompair `install.cmd`, agus d'fháil DSH.
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; tests: `npm test` (Node 22+).
-Bainteach an sláinte chun súil ar fáilte; agus go leor, iad agus Shift+F10 leis an fós agus an fós.
+Deasc DSH: Suímh → Plugins → Plugin a chur leis, cuir `dsh-codex-effort-slider` isteach, ansin scoir go hiomlán agus athoscail DSH.
+ZIP Windows: an ZIP scaoilte a bhaint chuig foldair bhuan, rith `install.cmd`, agus ansin DSH a athoscailt.
+CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; tástálacha: `npm test` (Nód 22+).
+Cliceáil ar dheis ar an sleamhnáin le haghaidh socruithe; tá brú fada ar chnaipe nó Shift+F10 le fócas eochairchlár ag obair freisin.
 
 ## Requirements
 
-DeepSeek Harness (Desktop nó fáilte ór) le model chun a bheith ag an t-éiríochta; Node.js 22+ le fáilte.
+DeepSeek Harness (Desctop nó próifíl eile) le samhail a thacaíonn le hiarrachtaí réasúnaíochta; Node.js 22+ don fhorbairt.
 
 ## Nótaí
 
-- Bainteach agus d'fheidhmiú DSH; an sláinte ar fáilte i gcomharáin leis an t-éiríochta.
-- Tá an t-éad seo ina fórsa / fáilte ór de Microqian2th/dsh-codex-effort-slider (MIT).
+- D'fhág DSH go hiomlán agus d'oscail arís tar éis é a shuiteáil; tá an sleamhnán le feiceáil faoi mhúnlaí a thacaíonn le hiarracht réasúnaithe.
+- Is é an stór seo forc / scoilt neamhspleách de Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Ceadúnas & Creidtí
 
-[MIT](../../../LICENSE); tá Microqian2th/dsh-codex-effort-slider i gcomharáin leis an t-éad seo, agus tá an t-éad seo i gcomharáin leis an t-éad seo, bain trí CONTRIBUTORS.md.
+[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider is MIT é freisin, féach CONTRIBUTORS.md.
 
 ---
 

@@ -2,21 +2,21 @@
 
 # DSH Reasoning Effort Slider (Codex-style standalone)
 
-Kwongerako uburyo bwa Codex bwo gutanguza imyumvire ku mpapuro z'ibikoresho. Amabara, ivu ry'inyenyeri hamwe n'urugero rw'ivyerekanwa imbere y'igihe bikurikira akajambo igihe uriko urazana, kandi urwego rwerekanywe gusa ni rwo rukoreshwa mu kurekura. Kanda iburyo kugira uhindure insanganyamatsiko, ibihimba be n'ukwegera. Iki repo gifise ukwitandukanya kwa dsh-think-speed.
+Yongera iyindi myimenyerezo y'ukwihweza mu buryo bwa Codex ku rutonde rw'ibikoresho vya DeepSeek Harness. Amabara, umukungugu w'inyenyeri n'urugero rw'ivyerekanwa imbere y'igihe bikurikira akajisho igihe uriko urazana, kandi urwego rwerekanwe gusa ni rwo rukoreshwa igihe irekuwe. Kanda iburyo kugira uhindure insanganyamatsiko, ibice hamwe no gukwega. Iki repo gifise ukwahukana kwigenga kuva kuri dsh-think-speed.
 
 ## Ibimenyetso
 
-- Ihagarikwa, ibara, utubumbe n'urugero rwo kuraba imbere y'igihe hamwe mugihe ukwegera; gusa yiyemeje kurekura, hamwe no gusubiza inyuma niba ico kigereranyo gihagaritswe
-- Igihe hitwa "Auto", kurungika n'ukurungika ni ugushariza gusa kandi ntibigera bisubirira "Auto" yatanzwe na moderi; guhitamwo urwego rw'ibiterasoni birasubizaho igenzura ry'intoki
+- Ihagarikwa, ibara, ibice n'urugero rw'ivyerekana imbere y'igihe biguma bivuguruzwa hamwe mu gihe ukwegera; gusa ku kurekura, hamwe no gusubira inyuma niba ico kiganza gihagaritswe
+- Igihe hitwa Auto, kurungika ni ugushariza gusa kandi ntibisubirira ivyo bitangwa na moderi Auto; guhitamwo urwego rw'ibitereko bisubira kugenzura iminwe
 - 4 drag feels (fast/clean/full/smooth snap), 3-color gradients, 4 particle shapes and 4 stackable effects
-- Ibikoresho vy'imashini (imyampi, Intangamarara/ Iherezo); amahitamwo yo gufyonda iburyo y'urutonde rw'ibikoresho biratangura guhinduka ako kanya nyene kandi bigumaho mu mugwi w'abakoresha ubu
+- Imashini y'ugupfundikira (imyampi, Intangamarara/Iherezo); amahitamwo yo gufyonda iburyo y'urutonde rw'ibanga aca akoreshwa ako kanya nyene kandi aguma mu mugwi w'abakoresha ubu
 
 ## Gutangura ningoga
 
 DSH Desktop: Settings → Plugins → Add Plugin, enter `dsh-codex-effort-slider`, then fully quit and reopen DSH.
-Windows ZIP: gukura ZIP yo gufungura ku mpapuro zihoraho, utanguze `install.cmd`, hanyuma wugurure DSH.
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; ibipimo: `npm test` (Node 22+).
-Fyonda kw'iburyo kuri slider kugira ushireho; gukomanga umwanya muremure ku gukoraho canke Shift+F10 hamwe na keyboard focus navyo nyene birakora.
+Windows ZIP: kura ZIP yo kubohora mu mpapuro zisanzwe, utanguze `install.cmd`, hanyuma wongere ufungure DSH.
+CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; ibigeragezo: `npm test` (Node 22+).
+Fyonda iburyo kuri slider kugira ushireho; gukomanga umwanya muremure ku gukoraho canke Shift+F10 hamwe n'iboneza ry'imashini yo mu gisata c'imvugo na vyo nyene birakora.
 
 ## Ibisabwa
 
@@ -24,12 +24,12 @@ DeepSeek Harness (Desktop canke iyindi profile) ifise imiterere ishigikira utwig
 
 ## Amanota
 
-- Guhagarika burundu no kwugurura DSH nyuma yo kuyishiraho; igitereko kiraboneka munsi y'ibishushanyo bifasha kwiyumvira.
-- Ubu bubiko ni igabura ryigenga rya Microqian2th/dsh-codex-effort-slider (MIT).
+- Guhagarika burundu no kwugurura DSH nyuma yo kuyishiraho; agace kagaragara munsi y'ibikoresho bifasha kwiyumvira.
+- Ubu bubiko ni ububiko bw'ubuhinga bwa Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Urutonde rw'ibitabu vy'umutsindo
 
-[MIT](../../../LICENSE); imbere ya Microqian2th/dsh-codex-effort-slider nayo ni MIT, raba CONTRIBUTORS.md.
+[MIT](../../../LICENSE); imbere y'uruganda Microqian2th/dsh-codex-effort-slider na rwo nyene ni MIT, raba CONTRIBUTORS.md.
 
 ---
 

@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Sylwad DSH ar gyfer y gweithredu (gweithredu Codex)
+# Name=Restr eskemm vCalendarName
 
-Gwnewch sylwad ar gyfer y gweithredu Codex ar y menu ar gyfer y model DeepSeek Harness. Mewd, stardust a'r level ar gyfer y gweithredu doez y gweithredu, ac mae gwnaeth y level ar gyfer y gweithredu yn cael ei ddefnyddio ar y gweithredu. Gwnewch ar gyfer y thema, y partikl a'r gweithredu ar gyfer y gweithredu. Hynny doez y gweithredu ar gyfer y dsh-think-speed.
+Ouzhpennañ a ra ur c'heflusker arventennoù en doare Codex d'ar meuziad gouloù DeepSeek Harness. Livioù, stered hag al live alberzet o redek war-lerc'h an nozel pa riklañs, ha n'eo arloet nemet al live sklaer e vez digoret. Klikañ dre ziouer evit diorroiñ gizoù, partikuloù ha riklerezh. An depo-mañ a zo gant ar rannadenn dizalc'h eus dsh-think-speed.
 
 ## Perzhioù
 
-- Mewd, colr, partikl a'r level ar gyfer y gweithredu doez yn gyflwr; mae'n cael ei ddefnyddio ar y gweithredu, ac mae'n cael ei ddefnyddio os yw'r gweithredu ar gyfer y gweithredu.
-- Os ydych chi'n gweithredu "Auto", mae'r gweithredu yn gweithredu ar gyfer y gweithredu a'r gweithredu ar gyfer y gweithredu; y gweithredu ar gyfer y gweithredu doez yn cael ei ddefnyddio ar gyfer y gweithredu.
-- 4 gweithredu ar gyfer y gweithredu (gyffred, gweithredu, full, gweithredu ar gyfer y gweithredu), 3 gradd o colr, 4 form o partikl a 4 effeith ar gyfer y gweithredu
-- Gwnewch ar gyfer y gweithredu (gweithredu, Home/End); y gweithredu ar gyfer y gweithredu doez yn cael ei ddefnyddio a'r gweithredu ar gyfer y gweithredu.
+- Lec'hiadur, liv, partikuloù hag alberz live ar berradennoù a-hed an riklañ; kemmet e vez gant al lezel hepken, gant dizober ma vo nullet an taol
+- Pa vez diuzet Emgefreek, an riklañ a zo sklaer hepken ha ne ra ket dave d'ar c'hefluniadur dre zorn; pa vez dibabet ul live konkret e vo adsavet ar ren gant an dorn
+- 4 riklañ (buan/naonus/leun/splaen), ilrezennoù 3 liv, 4 lunioù partikul ha 4 efed steuñvus
+- Haezadusted ar stokellaoueg (biroù, Kentañ/Dibenn); al lec'hiadur a-dreñv a vez implijet war un dro hag e chom da vat er c'hliant bremanel
 
 ## Loc' hañ buan
 
-DSH Desktop: Gwnewch → Pluggyn → Gwnewch Pluggyn, gweithredu `dsh-codex-effort-slider`, trwyddo a gweithredu DSH.
-ZIP ar Windows: gweithredu y ZIP ar gyfer y gweithredu i gynghor, gweithredu `install.cmd`, trwyddo a gweithredu DSH.
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; gweithredu: `npm test` (Node 22+).
-Klik ar eusker ar diwer a bennet; eusker ar eusker ar diwer a bennet, eusker ar eusker ar diwer a bennet, eusker ar eusker ar diwer a bennet.
+DSH Desktop: Dibarzhoù → Enlugelladoù → Ouzhpennañ un enlugellad, enankit `dsh-codex-effort-slider`, ha mont kuit a-bezh hag adkrouiñ DSH.
+Windows ZIP: eztennañ ar ZIP embannet d'ur renkell da viken, seveniñ `install.cmd`, ha digeriñ DSH adarre.
+1902: Jean-Jacques Rousseau, skrivagner gall († 1837).
+Klikit a-zehou war ar reolennoù evit dibarzhoù; ur vouetadur hir war an douch pe Pennliz.+F10 gant fokus ar stokellaoueg a labour ivez.
 
 ## Reoù ret
 
-DeepSeek Harness (Desktop ed lo profile) a gant un model ki souten ekizit ar eusker; Node.js 22+ a gant ar develop.
+DeepSeek Harness (Desktop pe un aelad all) gant ur mod evit skoazellañ ar c'hinnigoù; Node.js 22+ evit an diorren.
 
 ## Notenn
 
-- Klik ar eusker ar diwer a bennet a gant ar DSH, eusker ar eusker ar diwer a bennet, eusker ar eusker ar diwer a bennet, eusker ar eusker ar diwer a bennet.
-- Kevit ar brezhoneg a gant Microqian2th/dsh-codex-effort-slider (MIT).
+- Kuitaat ha digorañ adarre DSH goude ar staliadur; an diuzer a zo sklaer dindan ar gouloù o skorañ ar c'hoant da zisplegañ.
+- Un daveiñ-mañ eo ur fork / rannañ dizalc'h eus Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Aotre & titouroù
 
-[MIT](../../../LICENSE); Microqian2th/dsh-codex-effort-slider a gant ar MIT, ve kouz CONTRIBUTORS.md.
+[MIT](../../../LICENSE); MIT eo ivez ar c'heflusker Microqian2th/dsh-codex-effort-slider, gwelit CONTRIBUTORS.md
 
 ---
 

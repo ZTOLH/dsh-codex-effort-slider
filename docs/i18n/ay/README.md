@@ -2,34 +2,34 @@
 
 # DSH Reasoning Effort Slider (Codex-style standalone)
 
-DeepSeek Harness model menu ukanx Codex-style reasoning effort slider ukampiw yapxatata. Jisk'a t'unanaka, stardust ukat nayrir uñtawinakax kunjamtix apkatk ukjamarjamaw k'ipinakamp arkti, ukatx uñacht'ayat nivel ukakiw antutat uñjaski. Themes, particles ukat drag feel ukanak ajllintañatakix kupi tuqipamp apaqt'am. Aka repo ukax dsh-think-speed uksat jaljtayatawa.
+Janchi'a:
 
 ## Características
 
-- Posicion, color, partículas ukat nivel de vista previa ukanaka wakichata ukjamaraki apaqasina; jaytawayki ukjax mäkiw phuqhatäni, maysar kutt'ayxaspa ukhamakipanxa lurawixa chhaqtayatarakiwa
-- Kunapachati Auto satäk ukjax, drag ukax decorativo ukjamawa ukat janiw kunapachas modelo-tuqit Auto ukar yanqhachkiti; mä nivel concreto uka ajlliñax control manual ukaruw kut'ayi
-- 4 jan walt'awinaka (jank'aki/suma/t'iqi/suma ch'allxtayasiña), 3 color gradientes, 4 partícula ukanakan formas ukhamarak 4 efectos apilables
-- Keyboard accesible (flechas, Home/End); derecho ukjamak ajustawinakax jank'akiw apkatasi ukatx jichha cliente ukankaskarakiwa
+- Posición, color, partículas y nivel de vista previa actualizan juntos mientras arrastran; solo se confirma al soltarlo, con rollback si el gesto es cancelado
+- Ukampirusa, uka nivel-ax mä jayp'u jan walt'äwinwa. Jayp'utaxa janiw kunas utjquiti, ukatx aka jach'a nivel-arux wali ch'amachatäniwa
+- 4 arrepentimiento (rapido/limpi/full/smooth snap), 3-color gradientes, 4 partícula formas ukat 4 efectos apilados
+- Teclado accessible (flechas, Inicio/Fin); click derecho ajustes aplican instantáneamente y persisten en el cliente actual
 
 ## Inicio Rápido
 
-DSH Desktop: Settings → Plugins → Add Plugin, `dsh-codex-effort-slider` uksan mantam, ukatx tukt'ayam ukat wasitat DSH jist'aram.
-Windows ZIP: unch'ukiyaña ZIP mä folder permanente ukar apsuña, `install.cmd` apnaqaña, ukatx wasitat DSH jist'araña.
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; yant'äwinaka: `npm test` (Nodo 22+).
-P'iqi ch'iqäxat k'uchirt'aña ukjamarak askicht'añataki; wali jaypach llamkt'asa, Shift+F10 teclado ukamp chika.
+DSH Desktop: Ajustes → Plugins → Añadir plugin, ingrese `dsh-codex-effort-slider`, ukatx satäke ukampix ch'amachawayi.
+Windows ZIP: extirpa ukata zip archivon uka arunak mä carpeta permanenter, uxt'a `install.cmd`, ukatx jalluy DSH.
+CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; tests: ZPT1Z (Node 22+).
+Qhepaña mayt'a arupa ukata, uka slider-ar apañwa yanapt'i; ukat Shift+F10 teclado apsutäki ukhajja, aka arupaxa jan walt'ayiri.
 
 ## Requerimientos
 
-DeepSeek Harness (desktop jan ukax yaqha perfil) mä modelo ukamp yanapt'ir amuyt'aw ch'amachawinaka; Node.js 22+ desarrollo ukataki.
+DeepSeek Harness (Desktop u jan walt'äwin) uka modelox yanapt'awayi; Node.js 22+ desarrollo-rjam.
 
 ## Nota
 
-- DSH wakichäwimpix phuqhatapuniw jaytjaña ukat wasitat jist'araña; deslizador ukax uñacht'ayatawa kunjams amuyt'awinakax yanapt'aski ukjama.
-- Aka imañ utax Microqian2th/dsh-codex-effort-slider (MIT) ukan mä ch'iqaw / jaljtawipawa.
+- Qhanaqt'awayi ukatx uxt'ayawi DSH instalacin qalltan; slider uka apakiriwa modelos ukata, aka modelojj argumentación jan walt'äwinak apsuyi.
+- Ukampirusa, aka repositorioax fork/standalone split de Microqian2th/dsh-codex-effort-slider (MIT) sasaw sawayi.
 
 ## Licencia & Créditos
 
-[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider ukax MIT ukjamarakiwa, CONTRIBUTORS.md uñxatt'ama.
+[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider ukaxa mä MIT, jikxata CONTRIBUTORS.md.
 
 ---
 
