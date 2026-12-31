@@ -2,34 +2,34 @@
 
 # DSH Reasoning Effort Slider (Codex-style standalone)
 
-DeepSeek Harness model menu ukanx Codex-style reasoning effort slider ukampiw yapxatata. Jamuqa, stardust ukat nayrir uñtañ nivel ukax drag ukarjamaw k'ipinakar arkatawa, ukatx uka uñacht'ayat nivel ukakiw askimp apkatata. Themes, partículas ukat drag ukamp kustumizaraki. Aka repo ukax dsh-think-speed uksat jaljtayatapuniwa.
+DeepSeek Harness model menu ukanx Codex-style reasoning effort slider ukampiw yapxatata. Jisk'a t'unanaka, stardust ukat nayrir uñtawinakax kunjamtix apkatk ukjamarjamaw k'ipinakamp arkti, ukatx uñacht'ayat nivel ukakiw antutat uñjaski. Themes, particles ukat drag feel ukanak ajllintañatakix kupi tuqipamp apaqt'am. Aka repo ukax dsh-think-speed uksat jaljtayatawa.
 
 ## Características
 
-- P'iqut apaqaña, uñch'ukiña, uñakipañani, uñakipt'añani.
-- Auto ukamp chhijllatax, drag ukax decorativo ukakikiwa ukat janiw kunapachas modelo ukan auto ukarux yanqhachkiti; mä nivel concreto uk ajlliñax control manual ukar kut'ayatawa
-- 4 drag amuy (jank'ak/suma/q'al/suma ch'allxtayasiña), 3 color gradientes, 4 partícula formadas ukat 4 efectos apilables
-- Tastaturar mantata (flechas, Inicio/Tamachaña); chiqpach k'umintat ajustäwinakax jank'akiw apkatasi ukatx jichha cliente ukankaskarakiwa
+- Posicion, color, partículas ukat nivel de vista previa ukanaka wakichata ukjamaraki apaqasina; jaytawayki ukjax mäkiw phuqhatäni, maysar kutt'ayxaspa ukhamakipanxa lurawixa chhaqtayatarakiwa
+- Kunapachati Auto satäk ukjax, drag ukax decorativo ukjamawa ukat janiw kunapachas modelo-tuqit Auto ukar yanqhachkiti; mä nivel concreto uka ajlliñax control manual ukaruw kut'ayi
+- 4 jan walt'awinaka (jank'aki/suma/t'iqi/suma ch'allxtayasiña), 3 color gradientes, 4 partícula ukanakan formas ukhamarak 4 efectos apilables
+- Keyboard accesible (flechas, Home/End); derecho ukjamak ajustawinakax jank'akiw apkatasi ukatx jichha cliente ukankaskarakiwa
 
 ## Inicio Rápido
 
-DSH Desktop: Setting → Plugins → Add Plugin, `dsh-codex-effort-slider` ukaru mantam, ukatx tukt'ayam ukatx wasitat jist'aram DSH.
-Windows ZIP: apsuña ZIP mä folder permanente ukar apaqaña, `install.cmd` apnaqaña, ukatx DSH wasitat jist'araña.
+DSH Desktop: Settings → Plugins → Add Plugin, `dsh-codex-effort-slider` uksan mantam, ukatx tukt'ayam ukat wasitat DSH jist'aram.
+Windows ZIP: unch'ukiyaña ZIP mä folder permanente ukar apsuña, `install.cmd` apnaqaña, ukatx wasitat DSH jist'araña.
 CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; yant'äwinaka: `npm test` (Nodo 22+).
-Sustitución ukanx slider ukaruw k'umamp ch'amancht'ma; llamkt'äwimp jach'a prensas ukat Shift+F10 teclado uksan qhanstayañax yanapt'arakispawa.
+P'iqi ch'iqäxat k'uchirt'aña ukjamarak askicht'añataki; wali jaypach llamkt'asa, Shift+F10 teclado ukamp chika.
 
 ## Requerimientos
 
-DeepSeek Harness (desktop jan ukax yaqha perfil) mä modelo ukamp yanapt'ir amuyt'aw ch'amachasiñanakamp; Node.js 22+ desarrollo ukataki.
+DeepSeek Harness (desktop jan ukax yaqha perfil) mä modelo ukamp yanapt'ir amuyt'aw ch'amachawinaka; Node.js 22+ desarrollo ukataki.
 
 ## Nota
 
-- DSH ukanx taqpach jist'artasin wasitat jist'aräta; deslizador ukax modelos de apoyo al esfuerzo razonamiento uksan uñsti.
-- Aka imañ utax Microqian2th/dsh-codex-effort-slider (MIT) uka jaljtayatawa.
+- DSH wakichäwimpix phuqhatapuniw jaytjaña ukat wasitat jist'araña; deslizador ukax uñacht'ayatawa kunjams amuyt'awinakax yanapt'aski ukjama.
+- Aka imañ utax Microqian2th/dsh-codex-effort-slider (MIT) ukan mä ch'iqaw / jaljtawipawa.
 
 ## Licencia & Créditos
 
-[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider ukax MIT ukjamarakiwa, uñjt'am CONTRIBUTORS.md.
+[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider ukax MIT ukjamarakiwa, CONTRIBUTORS.md uñxatt'ama.
 
 ---
 
