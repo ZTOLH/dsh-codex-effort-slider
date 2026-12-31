@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# DSH Reasoning Effort Slider (Codex-stil lëtzebuergesch)
+# DSH Reasoning Effort Slider (Codex-Stil Standalone)
 
-Fügt e Codex-stil Reasoning Effort Slider an der DeepSeek Harness Modellmenü. Farben, Stärdust an d'vorspichteg Niveau folle d'Knobel beim Ziehen, an nur d'gezeigte Niveau ass an der Freigabel applizéiert. Rechtsklick fir Themen, Partikel an Drag-Feel zu këscht. Dës Repo huet d'standalone Version vun dsh-think-speed.
+Füügt e Codex-Stil Argumenter Effort Schieber op d'DeepSeek Harness Modell Menu. Faarwen, Stardust an der Virschau Niveau verfollegen de Knäppchen wéi Dir zitt, an nëmmen de gewisenen Niveau gëtt bei Release applizéiert. riets klickt fir Themen ze personaliséieren, Partikelen a Drag fillen.
 
 ## Features
 
-- Positioun, Farbe, Partikel an Vorspichtniveau aktualiséieren zusammen beim Ziehen; nur beim Freigabel vermerkt, mat Rollback bei Käschterung vun der Bewegung
-- Wann "Auto" gewaelt gëtt, ass d'Ziehun nur decorativ an wierkt nimmer d'Auto vun der Modell; e konkrete Niveau auswéielt, erëmmert d'Handkontroll.
-- 4 Ziehfëlle (schnell/klar/voll/glättig snap), 3-Farbe-Gradus, 4 Partikelformen an 4 stapelbarer Effekte
-- Keyboard accessible (Pfeilen, Home/End); Rechtsklick-Einstellungen wäert sofort applizéiert an huet sinn an der aktellen Client
+- Positioun, Faarf, Partikelen an Virschau Niveau aktualiséieren zesumme beim Schleifen; nëmmen engagéiert op Release, mat Rollback wann d'Geste annuléiert gëtt
+- Wann Auto ausgewielt ass, ass d'Zeechnen nëmmen dekorativ an iwwerhëlt ni de Modell-geliwwert Auto; eng konkret Niveau wielen restauréiert manuell Kontroll
+- 4 Drockgefill (schnell / propper / voll / glat Schnappschoss), 3-Faarfgradienten, 4 Partikelformen a 4 Stackable Effekter
+- Tastatur zougänglech (Pfeile, Home/End); riets-Klick-Astellungen gëllen direkt an persistent am aktuellen Client
 
 ## Schnell Start
 
-DSH Desktop: Einstellungen → Plugins → Plugin hënnen, eis `dsh-codex-effort-slider`, dann vollständig schliessen an DSH wieder öffnen.
-Windows ZIP: D'Erlechung ZIP an e pëscht Verzeichnis extrahéieren, `install.cmd` laufen, dan DSH wieder öffnen.
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; Tests: `npm test` (Node 22+).
-D'Klick d'Slider fir Einstellungen; lang drëcken an Touch oder Shift+F10 mat Tastaturfokus ass och keng Problem.
+DSH Desktop: Settings → Plugins → Add Plugin, gitt `dsh-codex-effort-slider`, dann komplett aus a fräien DSH.
+Windows ZIP: extrahéiert de Release ZIP an e permanente Ordner, leeft `install.cmd`, dann opmaacht DSH.
+CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; Tester: `npm test` (Node 22+).
+Riets-Klick op de Schieber fir d'Astellungen; laang Drécken op Touch oder Shift+F10 mat Tastaturfokus funktionnéiert och.
 
 ## D'Erfuerderunge
 
-DeepSeek Harness (Desktop oder e puer Profil) mat e Model wat Rechneverschäffnëngen supportéiert; Node.js 22+ fir Entwëssen.
+DeepSeek Harness (Desktop oder en anert Profil) mat engem Modell dat Argumenter ënnerstëtzt; Node.js 22+ fir Entwécklung.
 
 ## Notzen
 
-- D'Full quit an neie DSH öffnen, nach der Installation; d'Slider sinn unter den Modellen, déi Rechneverschäffnëngen supportéieren, a bëscht.
-- Dës Repository ass e Fork / unabhängig Split vun Microqian2th/dsh-codex-effort-slider (MIT).
+- Fëllt komplett aus a fänkt d'DSH no der Installatioun erëm op; de Slider erschéngt ënner Modeller déi Argumentatiounsaufwand ënnerstëtzen.
+- Dëse Repository ass e Fork / Standalone Split vu Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Lizenz & Kreditt
 
-[MIT](../../../LICENSE); d'Upstream Microqian2th/dsh-codex-effort-slider ass och MIT, sehe CONTRIBUTORS.md.
+[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider ass och MIT, kuckt CONTRIBUTORS.md.
 
 ---
 
