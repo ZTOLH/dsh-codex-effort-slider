@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# DSH motyvavimo pastangų skydiklis (vienas pagal kodeksą)
+# DSH motyvavimo pastangų slydiklis (Codex stiliaus savarankiškas)
 
-Į DeepSeek Harness modelio meniu pridedamas "Codex" stiliaus mąstymo pastangų sleidyklas. Žuvys, žvaigždžių dulkės ir matomas lygis sekasi šlapimo mygtuką, kai traukiate, o tik rodomas lygis yra taikomas išleidimo metu. Prašinio spustelėkite, kad pritaikytumėte temas, dalelus ir traukite jausmas. Šis repo laikosi atskirojo nuo dsh-mokslo greičio.
+"DeepSeek Harness" modelio meniu pridedamas Kodekso stiliaus mąstymo pastangų slydiklis. Spalvos, žvaigždžių dulkės ir išankstinis lygis seka mygtuką, kai traukiate, ir tik rodomas lygis taikomas paleistuvime. Dešiniuoju mygtuko mygtuvu galite pritaikyti temas, daleles ir traukti jausmą. Šis repo turi savarankišką atskyrimą nuo dsh-think-speed.
 
 ## Įvairūs požymiai
 
-- Įstatymas, spalva, dalelės ir išankstinio lygio atnaujinimas kartu traukdami; atliekamas tik paleisti, su atkūrimu, jei žestą panaikinama
-- Kai Auto yra pasirinktas, traukimas yra tik dekoratyvinis ir niekada nepasiverčia modelio pateikta Autom; pasirenkant betono lygį atkurti rankinį valdymą
-- 4 traukinio jautrumo (greitas/valgus/pilnas/plaukas), 3 spalvų gradientų, 4 dalelių formos ir 4 įpilkinami efektyvimai
-- Įstengiama klaviatūra (šlaptai, "Home/End"); dešinio spustelėjimo nustatymas taikomas iš karto ir lieka dabartiniame kliente
+- Pozicija, spalva, dalelės ir išankstinio peržiūros lygis atnaujinami kartu traukiant; patvirtinamas tik paleistuvu, su grįžimu, jei gestas atšauktas
+- Kai pasirinktas "Auto", vilkimas yra tik dekoratyvinis ir niekada nepakeičia modelio pateikto "Auto"; pasirenkant konkretų lygį atkuriamas rankinis valdymas
+- 4 sukibimo pojūčiai (greitas / švarus / pilnas / sklandus paspaudimas), 3 spalvų gradientai, 4 dalelių formos ir 4 įtempti efektai
+- Klaviatūra prieinama (strėlės, Home/End); dešiniojo mygtuko nustatymai taikomi iš karto ir išlieka dabartiniame kliente
 
 ## Greitas pradžia
 
-DSH Darbų kompiuteris: nustatymus → Plugins → Įsidėti Plugin, įvesti `dsh-codex-effort-slider`, tada visiškai atsisakyti ir vėl atidaryti DSH.
-Windows ZIP: ištraukite išleidimo ZIP į nuolatinį laptelį, paleiskite `install.cmd` ir tada atverti DSH.
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; bandymai: `npm test` (nodas 22+).
-Pažvalgykite skydiklį dešiniu klaviatūroje, taip pat galite spausdinti "Touch" arba "Shift+F10" su klaviatūros fokusu.
+DSH darbalaukio: nustatymai → įskiepiai → pridėti įskiepį, įveskite `dsh-codex-effort-slider`, tada visiškai išjunkite ir vėl atidarykite DSH.
+Windows ZIP: ištraukti išleidimo ZIP į nuolatinį aplanką, paleisti `install.cmd`, tada vėl atidaryti DSH.
+CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; bandymai: `npm test` (22+ mazgas).
+Dešiniuoju mygtuku paspauskite slenkstinį, kad galėtumėte nustatyti nustatymus; taip pat veikia ilgą spausdinimą ant liesties arba Shift+F10 su klaviatūros fokusu.
 
 ## Reikalavimas
 
-DeepSeek Harness (desktop arba kitas profilis) su modeliu, kuris palaiko mąstymo pastangas; Node.js 22+ plėtrai.
+"DeepSeek Harness" (darbo kompiuteris ar kitas profilis) su modeliu, kuris palaiko argumentavimo pastangas; Node.js 22+ plėtrai.
 
 ## Pastabos
 
-- Visiškai nutraukti ir vėl atidaryti DSH po įrengimo; sleidinis langas pasirodo pagal modelius, kurie palaiko motyvavimo pastangas.
-- Šis saugyklas yra Microqian2th/dsh-codex-effort-slider (MIT) "fork" / savarankiškas padalymas.
+- Įdiegus DSH, visiškai išjunkite ir vėl atidarykite; slydiklis rodomas po modeliais, kurie palaiko argumentavimo pastangas.
+- Ši duomenų saugykla yra "Microqian2th/dsh-codex-effort-slider" (MIT) junginys.
 
 ## Licencijos ir kreditai
 
-[MIT](../../../LICENSE); į priekį išplaukiantis Microqian2th/dsh-codex-effort-slider taip pat yra MIT, žr. CONTRIBUTORS.md.
+[MIT](../../../LICENSE); "Microqian2th/dsh-codex-effort-slider" yra taip pat MIT, žr. CONTRIBUTORS.md.
 
 ---
 

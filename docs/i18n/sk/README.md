@@ -1,31 +1,31 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# DSH Reasoning Effort Slider (samostatný v štýle kódexu)
+# DSH Reasoning Effort Slider (Codexový samostatný)
 
-Pridaje k menu modelu DeepSeek Harness posunový nástroj na rozumu v štýle Codex. Farby, hviezdny prach a predbežná úroveň sledujú tlačidlo pri ťahaní a iba zobrazený úroveň sa uplatňuje pri uvoľnení. Pravý kliknite na prispôsobenie tém, častíc a pocit ťahania. Toto repo drží samostatný rozdelenie od dsh-think-speed.
+Pridáva posuvník úsilí v štýle Codex do menu modelu DeepSeek Harness. Farby, hviezdny prach a zobrazená úroveň sledujú gombík pri presúvaní a iba zobrazená hladina sa uplatní pri uvoľnení. Pravým kliknutím na tlačidlo prispôsobiť témy, častice a pocit presunu. Toto repo drží samostatný rozdelenie od dsh-think-speed.
 
 ## Vytváranie
 
-- Pozícia, farba, častice a úroveň predbežného zobrazenia sa aktualizujú spolu počas ťahania; sú vykonané iba pri uvoľnení s spätným odbočením v prípade zrušenia gesta
-- Keď je Auto vybrané, ťahanie je len dekoratívny a nikdy neprekonáva modelom poskytnutý Auto; výber betónovej úrovne obnovuje ručnú riadenie
-- 4 pocity odtiahnutia (rýchly/čisté/plný/sladký zákrok), 3 farebné gradienty, 4 tvary častíc a 4 efekty hromaditeľné
-- Prístupná klávesnica (strely, Home/End); nastavenia pravej tlačidla sa uplatňujú okamžite a pretrvávajú v aktuálnom klientovi
+- Pozícia, farba, častice a úroveň náhľadu sa aktualizujú spoločne počas presunu; je viazaný len pri uvoľnení, s spätným spustením, ak je gesto zrušené
+- Keď je zvolené Auto, presúvanie je iba dekoratívne a nikdy nepripúšťa modelom poskytnuté Auto; výber konkrétnej úrovne obnovuje manuálne ovládanie
+- 4 odtiahnutie (rýchle/čisté/plné/hladký snap), 3 farebné gradienty, 4 tvary častíc a 4 hromaditeľné efekty
+- Prístup k klávesnici (streľky, Domov/Koniec); nastavenia kliknutím pravým tlačidlom sa uplatňujú okamžite a pretrvávajú v aktuálnom klientovi
 
 ## Rýchly začiatok
 
-DSH Desktop: Nastavenia → Pluginy → Pridať plugin, zadať `dsh-codex-effort-slider`, potom úplne ukončiť a znovu otvoriť DSH.
-Windows ZIP: vytiahnite uvoľnenie ZIP do trvalého priečinku, spustite `install.cmd` a potom znovu otvorte DSH.
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; skúšky: `npm test` (núdok 22+).
-Po nastavení kliknite na posunák pravým tlačidlom; tiež funguje stlačenie dotyk alebo Shift+F10 s klavírovým zameraním.
+DSH Desktop: Settings → Plugins → Add Plugin, zadajte `dsh-codex-effort-slider`, potom úplne ukončiť a znovu otvoriť DSH.
+Windows ZIP: extrahovať uvoľnenie ZIP do trvalého priečinka, spustiť `install.cmd` a potom znovu otvoriť DSH.
+CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; skúšky: `npm test` (základ 22+).
+Kliknite pravým tlačidlom na posuvník pre nastavenia; tiež funguje dlhé stlačenie na dotyk alebo Shift+F10 s klávesovým zameraním.
 
 ## Požiadavky
 
-DeepSeek Harness (desktop alebo iný profil) s modelom, ktorý podporuje úsilí o rozumu; Node.js 22+ pre vývoj.
+DeepSeek Harness (Desktop alebo iný profil) s modelom, ktorý podporuje úsilí o odôvodnenie; Node.js 22+ pre vývoj.
 
 ## Poznámky
 
-- Po inštalácii úplne vypnite a znovu otvorte DSH; prezerák sa zobrazí pod modelmi, ktoré podporujú úsilí o rozumu.
-- Tento repository je rozdeľovanie Microqian2th/dsh-codex-effort-slider (MIT).
+- Po inštalácii úplne ukončite a znovu otvorte DSH; posuvník sa zobrazí pod modelmi, ktoré podporujú úsilí o odôvodnenie.
+- Toto úložisko je rozdelenie Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Licencia a kreditné prostriedky
 

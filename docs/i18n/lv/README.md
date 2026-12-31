@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# DSH Reasoning Effort Slider (Codex stils standalone)
+# DSH Reasoning Effort Slider (Codex stila atsevišķs)
 
-Pievienoja Kodeksa veida pamatojumu centienu pārskats DeepSeek Harness modeļa menu. Smalki, zvaigžņu putekļi un iepriekšējais līmenis seko uz spūku, kamēr jūs izsludināt, un tikai parādīts līmenis tiek piemērots atlaišanas brīdī. Parātais klikšķiniet, lai pielāgotos temas, daļiņas un izsludinātu sajūtu. Šis repo uztur neatkarīgu sadalījumu no dsh-mēsla ātruma.
+DeepSeek Harness modeļa izvēlnē tiek pievienots Codex stila argumentācijas sliders. Spēles, zvaigžņu putekļi un iepriekš redzamais līmenis seko kustībai, kad jūs vilkāt, un tikai parādītais līmenis tiek piemērots izlaišanas laikā. Ar labāko ekrāna klavieru klikšķiniet, lai pielāgotu temas, daļiņas un vilkšanas sajūtu. Šis repo saglabā neatkarīgo sadalījumu no dsh-think-speed.
 
 ## Īpaši
 
-- Pievēršana, krāsa, daļiņas un priekšizrāde kopā atjaunina, kad tos izkrauj; tas ir veikts tikai pēc atlaišanas, ar atpakaļuzgriešanu, ja gesta tiek anulēta
-- Ja Auto ir izvēlēts, sleipšana ir tikai dekorācija un nekad neatbilst modeļa sniegtajai Auto; konkrēta līmeņa izvēle atjaunina manuālo vadības sistēmu
-- 4 izkraušanas sajūtas (lielo/smalzīgs/pilns/milds), 3 krāsas gradienti, 4 daļiņu formas un 4 uzglabājami efekti
-- Klaviatūra pieejama (piekras, Home/End); palaišanas ar kreisējo klikšanu tiek piemēroti uzreiz un saglabājas pašreizējā klientā
+- Pozīcija, krāsa, daļiņas un priekšroku līmenis tiek atjaunināti kopā, vilcinot; tas tiek veikts tikai pēc atlaišanas, ar atgriešanos atpakaļ, ja žests ir atsaukts
+- Kad ir izvēlēta Auto, vilkšana ir tikai dekoratīva un nekad neietekmē modeļa sniegto Auto; konkrēta līmeņa izvēle atjaunina manuālo kontroli
+- 4 slodzes sajūta (sāciet ātri, tīri, pilni un lēti), 3 krāsu gradienti, 4 daļiņu formas un 4 uzstājamie efekti
+- Klaviatūras pieejamība (stūres, Sākums/Beigums); ar labāko ekrāna klikšķa iestatījumi tiek piemēroti uzreiz un saglabājas pašreizējā klientā
 
 ## Spiediet ātri
 
-DSH Desktop: Parādījumi → Plugins → Pievienojiet Plugin, ievietojiet `dsh-codex-effort-slider`, tad pilnībā pārtrauc un atvērt DSH.
-Windows ZIP: izvadi izdošanas ZIP uz pastāvīgu mapju, vadīt `install.cmd` un tad atvērt DSH.
+DSH Desktop: Settings → Plugins → Add Plugin, ievadiet `dsh-codex-effort-slider`, pēc tam pilnībā izslēgties un atvērt DSH.
+Windows ZIP: izvilkt atlaišanas ZIP uz pastāvīgu mapē, iesākt `install.cmd`, tad atvērt DSH.
 CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; testi: `npm test` (nods 22+).
-Par iestatījumiem palikt pie leņķīņa ar kreisām klēpēm; tik ilgi stūres uz saspiesti vai Shift+F10 ar klaviaturas fokusu arī darbojas.
+Ar labāko ekrāna klaviatūru klikšķiniet uz slaideri, lai iegūtu iestatījumus. Tas ir iespējams arī ar ilgām nospiedumiem uz piestiprinājuma vai Shift+F10 ar klaviatūras fokusu.
 
 ## Prasības
 
-DeepSeek Harness (desktop vai cits profils) ar modeli, kas atbalsta domāšanas centienus; Node.js 22+ attīstībai.
+DeepSeek Harness (Desktop vai cits profils) ar modeli, kas atbalsta sapratnes centienus; Node.js 22+ attīstībai.
 
 ## Piezīmes
 
-- Pēc uzstādīšanas pilnībā pārtrauc un atvērt DSH; pārskats parādās modeļos, kas atbalsta domāšanas centienus.
-- Šis uzglabāšanas centrs ir Microqian2th/dsh-codex-effort-slider (MIT) forks / standalone split.
+- Pilnīgi izslēgt un atvērt DSH pēc uzstādīšanas; slaiders parādās zem modeļiem, kas atbalsta sapratnes centienus.
+- Šis repozitorijs ir Microqian2th/dsh-codex-effort-slider (MIT) nodalījums.
 
 ## Licences & Kredīti
 
-[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider ir arī MIT, skatīt CONTRIBUTORS.md.
+[MIT](../../../LICENSE); augšup Microqian2th/dsh-codex-effort-slider ir arī MIT, sk. CONTRIBUTORS.md.
 
 ---
 
