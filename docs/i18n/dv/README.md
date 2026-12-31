@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-#  ⁇ ⁇ ⁇ 
+# DSH Uso އުން އުން (Codex-style standalone)
 
- ⁇ ️ Add a Codex-style reasoning effort slider to the DeepSeek Harness model menu. Colors, stardust and the previewed level follow the knob as you drag, and only the shown level is applied on release. Right-click to customize themes, particles and drag feel. This repo holds the standalone split from dsh-think-speed.
+Codex kee ālī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kā
 
 ## ސިފަތައް
 
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ ♀️ ⁇ 🇪
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ ︎ ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ ♀️ ⁇ 🇪
--  ⁇ 4 drag feels (fast/clean/full/smooth snap), 3-color gradients, 4 particle shapes and 4 stackable effects
--  ⁇ ️ Keyboard accessible (arrows, Home/End); right-click settings apply instantly and persist in the current client.
+- Uso, kala, kudhunni ina kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu k
+- އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމު އުމ
+- 4 drag feels (fast/clean/full/smooth snap), 3-color gradients, 4 particle shapes u 4 stackable effects
+- Kebi̱d̲a̱n kārā (kārā, Home/End); kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā kārā
 
 ## އަވަސް ފެށުން
 
- ⁇ DSH Desktop: Settings → Plugins → Add Plugin, enter `dsh-codex-effort-slider`, then fully quit and reopen DSH.
- ⁇ Windows ZIP: extract the release ZIP to a permanent folder, run `install.cmd`, then reopen DSH.
- ⁇ CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; tests: `npm test` (Node 22+).
- ⁇ ️ ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🏻 ⁇ 🏼 ⁇ 🏼 ⁇ 🇪 ⁇ 🏼 ⁇ ♀️ ⁇ 🏼 ⁇ 🏼 ⁇ ♂️ ⁇ 🏼
+DSH އުންނު: Sotu → Plugin → Plugin iya, `dsh-codex-effort-slider` iya, pīn އުންނު މުން މިން DSH iya.
+Windows ZIP: އުމުން ރާއް އުމުން އުމުން އުމުން އުމުން `install.cmd`, މިން DSH އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އުމުން އ
+CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; tests: `npm test` (Node 22+).
+އުރާން ސޫ މިން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މުން މަން އުރާން މ
 
 ## ބޭނުންތެރިކަން
 
- ⁇ DeepSeek Harness (Desktop or other profile) with a model that supports reasoning efforts; Node.js 22+ for development.
+DeepSeek Harness (ދިވެހި މި މު މި މު) 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000
 
 ## ލިއުންތައް
 
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ ️ ⁇ ♀️ ⁇ ️ ⁇ ️ ⁇ ︎ ⁇ ️ ⁇ ♂️ ⁇ ️
--  ⁇ ⁇ ⁇ 
+- އުރިއް އުރިއް DSH އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އުރިއް އު
+- Kudhunni kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī k
 
 ## ހުއްދައާއި، ޘަވާބު
 
- ⁇ ⁇ ⁇ LICENSE); upstream Microqian2th/dsh-codex-effort-slider is also MIT, see CONTRIBUTORS.md.
+[MIT](../../../LICENSE); udu އުން Microqian2th/dsh-codex-effort-slider iyo MIT, hadda CONTRIBUTORS.md.
 
 ---
 

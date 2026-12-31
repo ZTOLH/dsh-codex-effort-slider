@@ -2,34 +2,34 @@
 
 # DSH Reasoning Effort Slider (Codex-style standalone)
 
-Kay DeepSeek Harness model menu nisqapiqa Codex-style reasoning effort slider nisqawan yapakun. Color, stardust and the previewed level follow the knob as you drag, and only the shown level is applied on release. Right click to customize themes, particles and drag feel. Kay repoqa dsh-think-speedmanta t'aqanakun.
+DeepSeek Harness model menu nisqaman Codex-style reasoning effort slider nisqawan yapaykun. Color, stardust and the previewed level follow the knob as you drag, and only the shown level is applied on release. Right click to customize themes, particles and drag feel. Kay repoqa dsh-think-speed nisqamanta t'aqasqa kachkan.
 
 ## Imaynatan
 
-- P'anqa, t'ikra, partículas y nivel de vista previo junt'aña kayku; llanqhayta qallaykuspa, chaymanta kutimuyman mana chayna ruwasqata ruwarispa
-- Auto nisqa akllasqa kaptin, qatiriyqa decoracionpaqmi, manataq maypipas auto nisqamantachu; chaymantapis, mana sayasqallapi atiyta kutichin
-- 4 ch'aqway rikch'ay (yachay/allin/p'utuy/q'uñi), 3 color gradientes, 4 partícula forma y 4 estampable efectos
-- Keyboard accesible (flechas, Home/End); right-click settings instantaneously apply and persist in the current client (Cliente kunanpi churasqa)
+- P'anqa, color, partículas y nivel de vista preliminar junt'aña kayku; llanqhayta qallaykusqa, mana chaymanta kutimuyta atispa.
+- Auto nisqa akllasqa kaptinqa, qatirikuyqa decoracionpaqmi kachkan, manataq maypipas auto nisqamanta aswan allinchu.
+- 4 ch'aqway rikch'ay (yachay/sumaj/tukuy/k'achilla), 3 color gradientes, 4 partícula forma y 4 estampable efectos
+- Keyboard accesible (flechas, Home/End); right-click settings chayllaraq churakun, kunan clientpipas.
 
 ## Imaynatataq qallariy
 
-DSH Desktop: Settings → Plugins → Add Plugin, enter `dsh-codex-effort-slider`, then fully quit and reopen DSH. Kaypi llamk'aymanta lluqsinaykipaq kay p'anqapi qhawayta atinki:
-Windows ZIP: kay ZIP nisqamanta lluqsinanpaq, huk folderman, `install.cmd` runanapaq, chaymanta DSH-ta kicharinapaq.
+DSH Desktop: Settings → Plugins → Add Plugin, enter `dsh-codex-effort-slider`, then fully quit and reopen DSH.
+Windows ZIP: kay ZIP nisqamanta lluqsinanpaq, wiñaypaq folderman, `install.cmd` runanapaq, chaymantataq DSH-ta kicharinapaq.
 CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; prueba: `npm test` (Nodo 22+).
-Kaypi k'itiy, kaypi k'itachiy; chaymanta qhaway, Shift+F10 nisqawan.
+Kaypi k'itiy, kaypi t'ikray, chaymanta qhaway.
 
 ## Imaynanchus
 
-DeepSeek Harness (Desktop utaq huk profile) yuyaychaykunawan yanapaq modelo; Node.js 22+ wakichiypaq.
+DeepSeek Harness (Desktop utaq huk profile) allin yuyaywan llamk'anapaq; Node.js 22+ wakichinapaq.
 
 ## Qelqasqa
 
 - DSH nisqamanta tukuymanta lluqsin, chaymantataq kicharin; kay sliderqa rikhurin yuyaychaykuna llamk'anapaq modelo nisqapi.
-- Kay repositoryqa Microqian2th/dsh-codex-effort-slider (MIT) nisqamanta huk t'ikrasqam.
+- Microqian2th/dsh-codex-effort-slider (MIT) nisqamanta huk t'aqa.
 
 ## Licenciakuna & Creditos
 
-[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider nisqaqa MIT nisqam, qhaway CONTRIBUTORS.md.
+[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider nisqaqa MIT, qhaway CONTRIBUTORS.md.
 
 ---
 

@@ -1,22 +1,22 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-#  ⁇ ⁇ ⁇ 
+# DSH- алъул хIалтIисеб гIуцIиялъул слайдер (Codex- стилалда бугеб автономияб) Name
 
- ⁇ ️ Add a Codex-style reasoning effort slider to the DeepSeek Harness model menu. Colors, stardust and the previewed level follow the knob as you drag, and only the shown level is applied on release. Right-click to customize themes, particles and drag feel. This repo holds the standalone split from dsh-think-speed.
+Кодекс- алъ гIуцIараб хIалтIисеб кIваралъул слайдерги рехсолеб буго DeepSeek Harness моделияб менюялде. Функцияби, юлдузазул тIегь ва цебеккун бихьулеб даражал рачине руго ручкаялъ сверизегIан, амма бачунеб мехалда бихьизабулеб даражалдаго рекъонкколила. Эбел бук1ана ц1ехезе темаби, кварцалги ч1ваялъул хиса-басиялги. Гьеб репозиторийалда бугеб дш- think- speed-алдаса автономияв раздел
 
 ## ФункцIиял
 
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ ♀️ ⁇ 🇪
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ ︎ ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ ♀️ ⁇ 🇪
--  ⁇ 4 drag feels (fast/clean/full/smooth snap), 3-color gradients, 4 particle shapes and 4 stackable effects
--  ⁇ ️ Keyboard accessible (arrows, Home/End); right-click settings apply instantly and persist in the current client.
+- ГIелму, цIар, релълъанхълъи ва цебеккунасеб даража цоцада гьоркьоб тIаде жубана чIезабизе квал-квал гьабун; гьеб гIуцIула махщел бахъараб мехалдаго, рецIун босизе ккола хIалтIи къотIичIого
+- Автоматикияб боси бихьидал, чIезабизе ккола декоративияб хIалтIилъун ва гьеб букIине гьечIо моделалъ кьураб авто-хIалт1иялда; конкретиял даражаби кьеялъулъ руччалъулаб контролал цIунизе бегьула
+- 4-хIалтIи (бич1араб/ц1ун/гьеч1ого/г1усл.), 3-функциял градиенталги, 4 х1арпалъул суратги ва 4 г1уц1изе рес бугеб эффектги
+- Клавиатураялда доступал (тIежу, Home/End); десанаб щуголъи цIикIкIун хадуб хIалтIаби хутIула ва букIуна жакъасеб клиенталда
 
 ## ЦIикIкIун байбихьи
 
- ⁇ DSH Desktop: Settings → Plugins → Add Plugin, enter `dsh-codex-effort-slider`, then fully quit and reopen DSH.
- ⁇ Windows ZIP: extract the release ZIP to a permanent folder, run `install.cmd`, then reopen DSH.
- ⁇ CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; tests: `npm test` (Node 22+).
- ⁇ ️ ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🏻 ⁇ 🏼 ⁇ 🏼 ⁇ 🇪 ⁇ 🏼 ⁇ ♀️ ⁇ 🏼 ⁇ 🏼 ⁇ ♂️ ⁇ 🏼
+DSH Desktop: Параметрал → Плагинал → ХIажатаб плагин, цIалун `dsh-codex-effort-slider`, хадуб цоцада жаниб ваххун ва ДШХ-ги рагьун.
+Windows ZIP: яги, букIинесеб папкаялде бахъинабун, `install.cmd` тIобитIун, хадуб DSH рагьун.
+CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; тестал: ZPT1Z (Нод 22+).
+Элементал чIезариялъул учуна яги клавиатураялда фокус бук1арабго, Shift+F10 цIунизе ккола.
 
 ## Требования
 
@@ -24,12 +24,12 @@ DeepSeek Harness (Desktop or another profile) with a model that supports reasoni
 
 ## Нужные заметки
 
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ ️ ⁇ ♀️ ⁇ ️ ⁇ ️ ⁇ ︎ ⁇ ️ ⁇ ♂️ ⁇ ️
--  ⁇ ⁇ ⁇ 
+- Цо-цо анкьго соналъ хадуб, ДШХ-ялъул хIалтIи цIикIкIун букIана.
+- Бугищ гьеб репозиторий?
 
 ## Лицензиял ва сертификациял
 
- ⁇ ⁇ ⁇ LICENSE); upstream Microqian2th/dsh-codex-effort-slider is also MIT, see CONTRIBUTORS.md.
+[MIT](../../../LICENSE); Microqian2th/dsh-codex-effort-slider яги MIT, кIалъай CONTRIBUTORS.md.
 
 ---
 

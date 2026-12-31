@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# DSH Reasoning Effort Slider (Codex-style standalone)
+# Slajder za djelovanje razmišljanja DSH (stil Codex)
 
-Dodaje klizalo za pokušaj razmišljanja u stilu Codex-a u meniju modela DeepSeek Harness. Boje, zvijezdana prašina i pregledani nivo prate gumb dok vučete, a samo prikazani nivo primjenjuje se pri puštanju. Desnim klikom prilagodite teme, čestice i osjećaj vučenja. Ovaj repo drži samostalni podjela od dsh-think-speed.
+Dodaje slajder za djelovanje razmišljanja u stilu Codex u meniju modela DeepSeek Harness. Boje, zvijezde i prikazani nivo slijede kazaljku dok je pritisnuti, a samo prikazani nivo se primjenjuje pri izlasku. Desno-klik za prilagođavanje tema, čestica i osjećaja pomicanja. Ovaj repozitorij sadrži samostalni dio iz dsh-think-speed.
 
 ## Označenja
 
-- Pozicija, boja, čestice i razina pregleda zajedno se ažuriraju tijekom vučenja; obvezuju samo pri puštanju, s povratkom ako je gesta otkazana
-- Kada je odabrano Auto, vučenje je samo dekorativno i nikada ne preovlađuje model koji je obezbeđen Auto; izbor konkretne razine vraća ručnu kontrolu
-- 4 osjećaja otpora (brzo/čisto/potpuno/glatko pucanje), 3 boja gradijenta, 4 oblika čestica i 4 efekte koji se mogu složiti
-- Klavira dostupna (strelice, Home/End); postavke desnim klikom se odmah primjenjuju i ostaju u trenutnom klijentu
+- Posisija, boja, čestice i prikazani nivo se ažuriraju zajedno dok je pritisnut; ažuriranje se vrši samo pri izlasku, s povratkom ako se gesto prekinuo
+- Ako je odabran Automatski, pomicanje je samo vizuelno i nikad ne mijenja automatski nivo koji je dostupan modelom; odabir konkretnog nivoa vraća ručni kontrolu
+- 4 osjećaja pomicanja (brzo/cijeli/potpun/široki snop), 3 bojne gradijente, 4 oblika čestica i 4 skladištena efekta
+- Dostupno preko ključnice (strelice, Home/End); postavke s desno-klikom se odmah primjenjuju i održavaju u trenutnom korisniku
 
 ## Brz početak
 
-DSH Desktop: Settings → Plugins → Add Plugin, unesite `dsh-codex-effort-slider`, zatim potpuno izađite i ponovno otvorite DSH.
-Windows ZIP: izvadite ZIP za puštanje u stalnu fasciklu, pokrenite `install.cmd`, a zatim ponovno otvorite DSH.
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; ispitivanja: `npm test` (čvor 22+).
-Kliknite desnim klikom glisera za postavke; dug pritisak na dodir ili Shift+F10 s fokusom tipkovnice također radi.
+DSH Desktop: Postavke → Plugini → Dodaj plugin, unesite `dsh-codex-effort-slider`, zatvori potpuno i ponovo otvori DSH.
+Windows ZIP: izvučite izdanje ZIP u trajnu mapu, pokrenite `install.cmd`, zatim ponovno otvori DSH.
+CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; testiranja: `npm test` (Node.js 22+).
+Desetite kliknite na slajder za postavke; dugmalo pritisnite na dodir ili Shift+F10 s fokusom na tastaturi također funkcioniše.
 
 ## Zahtjevi
 
-DeepSeek Harness (desktop ili drugi profil) s modelom koji podržava napore razmatranja; Node.js 22+ za razvoj.
+DeepSeek Harness (stolac ili druga profil) sa modelom koji podržava razmišljanje; Node.js 22+ za razvoj.
 
 ## Unimka
 
-- Potpuno isključite i ponovno otvorite DSH nakon instalacije; klizač se pojavljuje ispod modela koji podržavaju napore razmatranja.
-- Ovaj repozitorij je fork/standalone podjela Microqian2th/dsh-codex-effort-slider (MIT).
+- Potpuno izuzmite i ponovno otvorite DSH nakon instalacije; slajder se pojavljuje ispod modela koji podržava razmišljanje.
+- Ovaj repozitorij je fork / odvojena verzija Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Licencje i krediti
 
-[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider je također MIT, vidi CONTRIBUTORS.md.
+[MIT](../../../LICENSE); izvorni Microqian2th/dsh-codex-effort-slider također ima MIT, pogledajte CONTRIBUTORS.md.
 
 ---
 

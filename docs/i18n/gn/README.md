@@ -2,34 +2,34 @@
 
 # DSH Reasoning Effort Slider (Codex-style standalone)
 
-Omoĩ peteĩ deslizador de esfuerzo razonamiento estilo Codex-pe DeepSeek Harness modelo menú-pe. Umi sa'y, polvo estelar ha nivel ojehechaukáva tapykueho pe botón embohasávo, ha nivel ojehechaukava añónte ojeporu oguenohẽvo. Ejapo clic derecho eipuru hag̃ua tema, partícula ha emoambue ñanduti rapykuere. Ko repo oguereko división independiente dsh-think-speed guive.
+Ombojoapy peteĩ deslizador de esfuerzo de razonamiento estilo Codex-pe DeepSeek Harness menú modelo-pe. Umi color, polvo estelar ha nivel ojehecha'ypyva omoirũ pe botón embojurujái aja, ha nivel ojehechauka va'ekue añónte ojeporu oguenohẽvo. Ejapo clic derecho eiporavo hag̃ua temática, partícula ha emoha'ãnga. Ko repo oguereko división independiente dsh-think-speed-gui.
 
 ## Mba'eporã
 
-- Posición, sa'y, partícula ha nivel de vista previa oñemoambue oñondive ojehasa aja; oñemoneĩ jeike jave añónte, oñemboguejy jeyvo pe gesto oñembotýramo
-- Ojeiporavóramo Auto, pe ñemboguata ha'e jehechauka añónte ha araka'eve nomboykéi pe Auto ome'ẽva modelo; ojeiporavovovo peteĩ nivel concreto omyatyrõ control manual
-- 4 ñemboguata (ipya'e/ ipotĩva/ henyhẽva/ ojejopy porã), 3 sa'y, 4 partícula ha 4 efecto oñembyatykuaáva
-- Techaukaha ojeikekuaa (ku'ekavoña, Ñepyrũmby/Ñemohu'ã); umi ñemboheko eipurúva eikotevẽva pya'ete ha opyta cliente ko'ág̃aguápe
+- Posición, sa'y, partícula ha nivel de vista previa oñemoambue oñondive ojehasa aja; oñemoneĩ jeike jave añónte, oñemboguejýramo pe gesto
+- Ojeiporavóramo Auto, pe ñemboguata ha'e jehechauka añónte ha araka'eve nomboykéi pe modelo ome'ẽva Auto; ojeiporavóvo peteĩ nivel concreto omyatyrõ control manual
+- Oñeñandu 4 tracción (ipya'e/ ipotĩva/ henyhẽva/ ojopy porãva), 3 gradiente de color, 4 forma partícula ha 4 efecto apilable
+- Techaukaha ojeikekuaa (kuaa'i, Ñepyrũmby/Ñemohu'ã); umi ñemboheko ojopy akatúa gotyo ojeporu pya'ete ha opyta cliente ko'ág̃aguápe
 
 ## Oñepyrũ pya'e
 
-DSH Desktop: Settings → Plugins → Add Plugin, eike `dsh-codex-effort-slider`, upéi emboty ha emoheñóijey DSH.
-Windows ZIP: embojuehe ZIP ñemosẽ peteĩ carpeta permanente-pe, ejecutar `install.cmd`, ha upéi eikejey DSH.
+DSH Desktop: Settings → Plugins → Add Plugin, eike `dsh-codex-effort-slider`-pe, upéi emboty ha emoñepyrũjey DSH.
+Windows ZIP: embojuehe ZIP ñemosusũha peteĩ carpeta permanente-pe, emoñepyrũ `install.cmd`, ha upéi embotyjey DSH.
 CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; prueba: `npm test` (Nodo 22+).
-Eikutu akatúa gotyo mba'eñemi ñemboguataha ñemohenda hag̃ua; embohapykueho puku tapereko térã Shift+F10 teclado-pe eñemomba'évo avei.
+Eikutu akatúa gotyo mba'eñemi ñemboguatápe ehecha hag̃ua tekorosã; emboty puku tapereko térã Shift+F10 teclado-pe eñemohatãvo avei.
 
 ## Requisitos
 
-DeepSeek Harness (Desktop térã ambue perfil) peteĩ modelo oipytyvõva razonamiento esfuerzo; Node.js 22+ ñemongu'erã.
+DeepSeek Harness (Desktop térã ambue perfil) orekóva peteĩ modelo oipytyvõva esfuerzo razonamiento; Node.js 22+ desarrollo-rã.
 
 ## Ñemohenda:
 
-- Ojejoko ha ojeipe'ajey DSH ñemohenda rire; pe deslizador ojekuaa umi modelo-kuérape oipytyvõva esfuerzo razonamiento.
-- Ko kuatiañe'ẽñongatuha ha'e peteĩ ñembyaty / ñemboja'o ojejoko'ỹva Microqian2th/dsh-codex-effort-slider (MIT) -gui.
+- Emboyke ha embotyjey DSH eikekuaa rire; pe deslizador ojehecha umi modelo oykekóva esfuerzo de razonamiento.
+- Ko kuatiañe'ẽñongatuha ha'e peteĩ ñemboja'o oñembojoajúva Microqian2th/dsh-codex-effort-slider (MIT) -gui.
 
 ## Licencia & Créditos rehegua
 
-[MIT](../../../LICENSE); yvate gotyo Microqian2th/dsh-codex-effort-slider avei MIT, ehecha CONTRIBUTORS.md.
+[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider avei MIT, ehecha CONTRIBUTORS.md.
 
 ---
 

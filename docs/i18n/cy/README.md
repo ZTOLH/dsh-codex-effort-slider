@@ -1,35 +1,35 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# DSH Reasoning Effort Slider (Standalone yn steil Codex)
+# DSH Reasoning Effort Slider (Codex-style standalone)
 
-Mae'n ychwanegu sleidydd ymdrech rhesymu o arddull Codex i ddewislen model DeepSeek Harness. Mae lliwiau, gwyntoedd sêr a'r lefel rhagolwg yn dilyn y botwm wrth ichi dynnu, ac dim ond y lefel a ddangosir sy'n cael ei gymhwyso ar ryddhau. Cliciwch â'r dde i addasu themâu, gronynnau a theimlad tynnu. Mae'r repo hwn yn dal yr adran annibynnol o dsh-think-speed.
+Gwnewch y gweithredu ar gyfer y model DeepSeek Harness. Mae'r rhew, y stardust a'r level i ddod yn ymddangos yn y gweithredu, ac mae hynny yn cael ei ddefnyddio ar y gweithredu. Gwnewch y gweithredu i gynnig y threfn, y parth a'r gweithredu. Mae'r repo yn cynnig y gweithredu ar gyfer dsh-think-speed.
 
 ## Mae'r nodweddion
 
-- Mae lleoliad, lliw, gronynnau a lefel rhagolwg yn cael eu diweddaru gyda'i gilydd wrth gludo; dim ond wedi'u ymrwymo ar ôl ei ryddhau, gydag ailgychwyn os caiff yr ymgyrch ei ganslo
-- Pan fydd Auto yn cael ei ddewis, mae tynnu'n addurniadol yn unig ac nid yw byth yn ailgyflwyno'r model a ddarperir gan Auto; mae dewis lefel concrit yn adfer rheolaeth llaw
-- Mae 4 yn teimlo'n dwyn (clymach/glan/llawn/snap llyfn), 3 gradienti lliw, 4 siâp gronynnau a 4 effeithiau sy'n gallu eu gosod ar wahân
-- Mae'r bysellfwrdd yn hygyrch ( saethau, Home/End); mae gosodiadau cliciwch i'r dde yn cael eu cymhwyso ar unwaith ac yn parhau yn y cleient presennol
+- Mae'r pwysau, y rhew, y parth a'r level i ddod yn ymddangos yn y gweithredu; mae hynny yn cael ei ddefnyddio ar y gweithredu, ac mae hynny yn cael ei ddefnyddio yn y gweithredu, gyda chyflwr i'r gweithredu.
+- Os yw "Auto" yn cael ei ddefnyddio, mae'r gweithredu yn cael ei ddefnyddio ar gyfer ymddangos a mae'n niwod rhag y gweithredu; yn ddefnyddio un level, mae hynny yn cael ei ddefnyddio ar gyfer y gweithredu.
+- 4 gweithredu i ddod (gyffredig/credu/gwnewch/yn ymddangos), 3 graddau rhew, 4 fformiadau parth a 4 effeithion ar gyfer y gweithredu
+- Gweithredu ar gyfer y gweithredu (y gweithredu, Home/End); mae'r gweithredu i ddefnyddio yn cael ei ddefnyddio a chynnig yn y gweithredu.
 
 ## Dechreuad cyflym
 
-Bwrdd gwaith DSH: Gosodiadau → Plugins → Ychwanegwch Plugin, ewch i mewn i `dsh-codex-effort-slider`, yna ymadael yn llawn a ailagor DSH.
-Windows ZIP: tynnu'r ZIP rhyddhau i ffolder parhaol, rhedeg `install.cmd`, ac yna ailagor DSH.
-CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; profion: `npm test` (Nod 22+).
-Cliciwch i'r dde ar y sleidder ar gyfer gosodiadau; mae pwys hir ar gyffwrdd neu Shift+F10 gyda ffocws bysellfwrdd hefyd yn gweithio.
+DSH Desktop: Settings → Plugins → Add Plugin, dychwelyd `dsh-codex-effort-slider`, yn fwy o ddod i DSH.
+Windows ZIP: dychwelyd y ffeil ar gyfer y gweithredu i fod yn y gweithredu, dychwelyd `install.cmd`, ac yn fwy o ddod i DSH.
+CLI: `dsh plugin --profile tui add dsh-codex-effort-slider`; tests: `npm test` (Node 22+).
+Gwnewch ar gyfer y slider ar gyfer ymddangos; mae'n gweithredu i ddod o hyd ar gyfer ymddangos yn y mynegiad neu'n ddefnyddio Shift+F10 gyda'r ffocus ar gyfer y mynegiad.
 
 ## Gofynion
 
-DeepSeek Harness (Desktop neu broffil arall) gyda model sy'n cefnogi ymdrechion rhesymu; Node.js 22+ ar gyfer datblygu.
+DeepSeek Harness (Desktop neu ar gyfer ymddangos) gyda model sydd â gweithredu ar gyfer ymddangos; Node.js 22+ ar gyfer y mynegiad.
 
 ## Nodynnau
 
-- Cwblhau DSH yn llwyr a'i ailagor ar ôl ei osod; mae'r sleidder yn ymddangos o dan fodelau sy'n cefnogi ymdrech rhesymu.
-- Mae'r cronfa hon yn rhad ac am ddim o Microqian2th/dsh-codex-effort-slider (MIT).
+- Gwnewch yn fwy a chymryd DSH yn ddiweddarach ac yna gweithredu; mae'r slider yn cael ei gynnal yn y model sydd â gweithredu ar gyfer ymddangos.
+- Mae'r gweithredu hwn yn ffordd / cyfres ar gyfer Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Cyfarwydded & Credyd
 
-[MIT](../../../LICENSE); mae Microqian2th/dsh-codex-effort-slider i fyny'r afon hefyd yn MIT, gweler CONTRIBUTORS.md.
+[MIT](../../../LICENSE); mae Microqian2th/dsh-codex-effort-slider yn ymddangos yn MIT, gweithredu ar gyfer CONTRIBUTORS.md.
 
 ---
 
